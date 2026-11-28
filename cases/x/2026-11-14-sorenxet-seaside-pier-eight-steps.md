@@ -17,6 +17,10 @@ tags:
 group: x
 slug: 2026-11-14-sorenxet-seaside-pier-eight-steps
 timezone: Asia/Shanghai
+cover: preview/media/2026-11-14-sorenxet-seaside-pier-eight-steps/cover.jpg
+images:
+  - preview/media/2026-11-14-sorenxet-seaside-pier-eight-steps/cover.jpg
+video: preview/media/2026-11-14-sorenxet-seaside-pier-eight-steps/video.mp4
 ---
 
 # Blender 道具导出到 Three.js：海边码头八步

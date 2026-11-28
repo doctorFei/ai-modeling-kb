@@ -15,6 +15,11 @@
       "程序化",
       "Three.js"
     ],
+    "cover": "preview/media/2026-11-28-thirteen-opensource-3d-game-repos/cover.jpg",
+    "images": [
+      "preview/media/2026-11-28-thirteen-opensource-3d-game-repos/cover.jpg"
+    ],
+    "video": "preview/media/2026-11-28-thirteen-opensource-3d-game-repos/video.mp4",
     "markdown": "cases/x/2026-11-28-thirteen-opensource-3d-game-repos.md"
   },
   {
@@ -34,6 +39,11 @@
       "Meshy",
       "Blender"
     ],
+    "cover": "preview/media/2026-11-28-photo-to-unity-foliage-pipeline/cover.jpg",
+    "images": [
+      "preview/media/2026-11-28-photo-to-unity-foliage-pipeline/cover.jpg"
+    ],
+    "video": "preview/media/2026-11-28-photo-to-unity-foliage-pipeline/video.mp4",
     "markdown": "cases/x/2026-11-28-photo-to-unity-foliage-pipeline.md"
   },
   {
@@ -53,6 +63,11 @@
       "绑骨",
       "游戏资产"
     ],
+    "cover": "preview/media/2026-11-28-tripo-claude-blender-character-pipeline/cover.jpg",
+    "images": [
+      "preview/media/2026-11-28-tripo-claude-blender-character-pipeline/cover.jpg"
+    ],
+    "video": "preview/media/2026-11-28-tripo-claude-blender-character-pipeline/video.mp4",
     "markdown": "cases/x/2026-11-28-tripo-claude-blender-character-pipeline.md"
   },
   {
@@ -71,6 +86,9 @@
       "Codex",
       "Playwright"
     ],
+    "cover": "",
+    "images": [],
+    "video": "",
     "markdown": "cases/x/2026-11-28-threejs-agent-four-qa-checks.md"
   },
   {
@@ -89,6 +107,11 @@
       "绑骨",
       "碰撞检测"
     ],
+    "cover": "preview/media/2026-11-28-part-based-mechanical-rig-pipeline/cover.jpg",
+    "images": [
+      "preview/media/2026-11-28-part-based-mechanical-rig-pipeline/cover.jpg"
+    ],
+    "video": "preview/media/2026-11-28-part-based-mechanical-rig-pipeline/video.mp4",
     "markdown": "cases/x/2026-11-28-part-based-mechanical-rig-pipeline.md"
   },
   {
@@ -107,6 +130,11 @@
       "交互",
       "着色器"
     ],
+    "cover": "preview/media/2026-11-28-godot-interactive-kyoto-moss-garden/cover.jpg",
+    "images": [
+      "preview/media/2026-11-28-godot-interactive-kyoto-moss-garden/cover.jpg"
+    ],
+    "video": "preview/media/2026-11-28-godot-interactive-kyoto-moss-garden/video.mp4",
     "markdown": "cases/x/2026-11-28-godot-interactive-kyoto-moss-garden.md"
   },
   {
@@ -126,6 +154,9 @@
       "工具链",
       "独立游戏"
     ],
+    "cover": "",
+    "images": [],
+    "video": "",
     "markdown": "cases/x/2026-11-28-comfyui-triposr-blender-godot-chain.md"
   },
   {
@@ -146,6 +177,11 @@
       "本地模型",
       "工具链"
     ],
+    "cover": "preview/media/2026-11-28-unsloth-desktop-local-llm-mcp/cover.jpg",
+    "images": [
+      "preview/media/2026-11-28-unsloth-desktop-local-llm-mcp/cover.jpg"
+    ],
+    "video": "preview/media/2026-11-28-unsloth-desktop-local-llm-mcp/video.mp4",
     "markdown": "cases/x/2026-11-28-unsloth-desktop-local-llm-mcp.md"
   },
   {
@@ -165,6 +201,11 @@
       "提示词",
       "参考图验收"
     ],
+    "cover": "preview/media/2026-11-28-blender-mcp-sideview-desert-eagle-prop/cover.jpg",
+    "images": [
+      "preview/media/2026-11-28-blender-mcp-sideview-desert-eagle-prop/cover.jpg"
+    ],
+    "video": "preview/media/2026-11-28-blender-mcp-sideview-desert-eagle-prop/video.mp4",
     "markdown": "cases/x/2026-11-28-blender-mcp-sideview-desert-eagle-prop.md"
   },
   {
@@ -184,6 +225,11 @@
       "白膜",
       "地理数据"
     ],
+    "cover": "preview/media/2026-11-28-formulasearch-chengdu-digital-sandbox/cover.jpg",
+    "images": [
+      "preview/media/2026-11-28-formulasearch-chengdu-digital-sandbox/cover.jpg"
+    ],
+    "video": "preview/media/2026-11-28-formulasearch-chengdu-digital-sandbox/video.mp4",
     "markdown": "cases/x/2026-11-28-formulasearch-chengdu-digital-sandbox.md"
   },
   {
@@ -202,6 +248,11 @@
       "提示词",
       "验收"
     ],
+    "cover": "preview/media/2026-11-23-maxt3chno-norse-war-throne-prompt/cover.jpg",
+    "images": [
+      "preview/media/2026-11-23-maxt3chno-norse-war-throne-prompt/cover.jpg"
+    ],
+    "video": "preview/media/2026-11-23-maxt3chno-norse-war-throne-prompt/video.mp4",
     "markdown": "cases/x/2026-11-23-maxt3chno-norse-war-throne-prompt.md"
   },
   {
@@ -219,6 +270,11 @@
       "载具",
       "提示词"
     ],
+    "cover": "preview/media/2026-11-22-cfenghub-offroad-threejs-prompt/cover.jpg",
+    "images": [
+      "preview/media/2026-11-22-cfenghub-offroad-threejs-prompt/cover.jpg"
+    ],
+    "video": "preview/media/2026-11-22-cfenghub-offroad-threejs-prompt/video.mp4",
     "markdown": "cases/x/2026-11-22-cfenghub-offroad-threejs-prompt.md"
   },
   {
@@ -237,6 +293,11 @@
       "提示词",
       "多代理"
     ],
+    "cover": "preview/media/2026-11-18-muratgpt-floorplan-to-3d-tour-prompt/cover.jpg",
+    "images": [
+      "preview/media/2026-11-18-muratgpt-floorplan-to-3d-tour-prompt/cover.jpg"
+    ],
+    "video": "preview/media/2026-11-18-muratgpt-floorplan-to-3d-tour-prompt/video.mp4",
     "markdown": "cases/x/2026-11-18-muratgpt-floorplan-to-3d-tour-prompt.md"
   },
   {
@@ -256,6 +317,14 @@
       "书斋",
       "承托检查"
     ],
+    "cover": "preview/media/2026-11-16-kobataka-vibe-modeling-study-65-tips/cover.jpg",
+    "images": [
+      "preview/media/2026-11-16-kobataka-vibe-modeling-study-65-tips/cover.jpg",
+      "preview/media/2026-11-16-kobataka-vibe-modeling-study-65-tips/1.jpg",
+      "preview/media/2026-11-16-kobataka-vibe-modeling-study-65-tips/2.jpg",
+      "preview/media/2026-11-16-kobataka-vibe-modeling-study-65-tips/3.jpg"
+    ],
+    "video": "preview/media/2026-11-16-kobataka-vibe-modeling-study-65-tips/video.mp4",
     "markdown": "cases/x/2026-11-16-kobataka-vibe-modeling-study-65-tips.md"
   },
   {
@@ -275,6 +344,11 @@
       "场景",
       "模块化"
     ],
+    "cover": "preview/media/2026-11-15-hayashimon-old-station-steps/cover.jpg",
+    "images": [
+      "preview/media/2026-11-15-hayashimon-old-station-steps/cover.jpg"
+    ],
+    "video": "preview/media/2026-11-15-hayashimon-old-station-steps/video.mp4",
     "markdown": "cases/x/2026-11-15-hayashimon-old-station-steps.md"
   },
   {
@@ -293,6 +367,11 @@
       "场景",
       "道具"
     ],
+    "cover": "preview/media/2026-11-14-sorenxet-seaside-pier-eight-steps/cover.jpg",
+    "images": [
+      "preview/media/2026-11-14-sorenxet-seaside-pier-eight-steps/cover.jpg"
+    ],
+    "video": "preview/media/2026-11-14-sorenxet-seaside-pier-eight-steps/video.mp4",
     "markdown": "cases/x/2026-11-14-sorenxet-seaside-pier-eight-steps.md"
   },
   {
@@ -310,6 +389,11 @@
       "工作流",
       "手绘"
     ],
+    "cover": "preview/media/2026-11-13-rewind-handdrawn-valley-nine-steps/cover.jpg",
+    "images": [
+      "preview/media/2026-11-13-rewind-handdrawn-valley-nine-steps/cover.jpg"
+    ],
+    "video": "preview/media/2026-11-13-rewind-handdrawn-valley-nine-steps/video.mp4",
     "markdown": "cases/x/2026-11-13-rewind-handdrawn-valley-nine-steps.md"
   },
   {
@@ -329,6 +413,11 @@
       "白模",
       "材质"
     ],
+    "cover": "preview/media/2026-11-09-sorenxet-studio-apartment-seven-steps/cover.jpg",
+    "images": [
+      "preview/media/2026-11-09-sorenxet-studio-apartment-seven-steps/cover.jpg"
+    ],
+    "video": "preview/media/2026-11-09-sorenxet-studio-apartment-seven-steps/video.mp4",
     "markdown": "cases/x/2026-11-09-sorenxet-studio-apartment-seven-steps.md"
   },
   {
@@ -347,6 +436,11 @@
       "相机反求",
       "合成"
     ],
+    "cover": "preview/media/2026-11-07-trymirage-rainy-80s-kitchen/cover.jpg",
+    "images": [
+      "preview/media/2026-11-07-trymirage-rainy-80s-kitchen/cover.jpg"
+    ],
+    "video": "preview/media/2026-11-07-trymirage-rainy-80s-kitchen/video.mp4",
     "markdown": "cases/x/2026-11-07-trymirage-rainy-80s-kitchen.md"
   },
   {
@@ -366,6 +460,11 @@
       "材质",
       "场景"
     ],
+    "cover": "preview/media/2026-10-10-hayashimon-late-night-laundry/cover.jpg",
+    "images": [
+      "preview/media/2026-10-10-hayashimon-late-night-laundry/cover.jpg"
+    ],
+    "video": "preview/media/2026-10-10-hayashimon-late-night-laundry/video.mp4",
     "markdown": "cases/x/2026-10-10-hayashimon-late-night-laundry.md"
   },
   {
@@ -385,6 +484,9 @@
       "验收",
       "场景复刻"
     ],
+    "cover": "",
+    "images": [],
+    "video": "",
     "markdown": "cases/zhihu/2026-11-28-allen-blender-visual-craft-stray.md"
   },
   {
@@ -403,6 +505,9 @@
       "硬表面",
       "参考图验收"
     ],
+    "cover": "",
+    "images": [],
+    "video": "",
     "markdown": "cases/zhihu/2026-11-28-hahakity-aircraft-carrier-blender-mcp.md"
   },
   {
@@ -422,6 +527,9 @@
       "机械",
       "提示词"
     ],
+    "cover": "",
+    "images": [],
+    "video": "",
     "markdown": "cases/zhihu/2026-11-28-kazike-gpt6-astra-blender-qiniandian.md"
   }
 ]

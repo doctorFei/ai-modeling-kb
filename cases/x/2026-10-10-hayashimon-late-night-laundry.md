@@ -18,6 +18,10 @@ tags:
 group: x
 slug: 2026-10-10-hayashimon-late-night-laundry
 timezone: Asia/Shanghai
+cover: preview/media/2026-10-10-hayashimon-late-night-laundry/cover.jpg
+images:
+  - preview/media/2026-10-10-hayashimon-late-night-laundry/cover.jpg
+video: preview/media/2026-10-10-hayashimon-late-night-laundry/video.mp4
 ---
 
 # Claude + Blender MCP 做深夜洗衣店：作者原串步骤

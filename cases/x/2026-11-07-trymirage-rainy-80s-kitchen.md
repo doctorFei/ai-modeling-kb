@@ -17,6 +17,10 @@ tags:
 group: x
 slug: 2026-11-07-trymirage-rainy-80s-kitchen
 timezone: Asia/Shanghai
+cover: preview/media/2026-11-07-trymirage-rainy-80s-kitchen/cover.jpg
+images:
+  - preview/media/2026-11-07-trymirage-rainy-80s-kitchen/cover.jpg
+video: preview/media/2026-11-07-trymirage-rainy-80s-kitchen/video.mp4
 ---
 
 # Tesseract + Claude 做 80 年代雨夜厨房：作者 1–5 步

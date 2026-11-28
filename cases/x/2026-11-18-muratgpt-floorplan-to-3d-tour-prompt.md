@@ -17,6 +17,10 @@ tags:
 group: x
 slug: 2026-11-18-muratgpt-floorplan-to-3d-tour-prompt
 timezone: Asia/Shanghai
+cover: preview/media/2026-11-18-muratgpt-floorplan-to-3d-tour-prompt/cover.jpg
+images:
+  - preview/media/2026-11-18-muratgpt-floorplan-to-3d-tour-prompt/cover.jpg
+video: preview/media/2026-11-18-muratgpt-floorplan-to-3d-tour-prompt/video.mp4
 ---
 
 # 用 Fable 把平面图变成可漫游 3D 看房：代理人设提示词

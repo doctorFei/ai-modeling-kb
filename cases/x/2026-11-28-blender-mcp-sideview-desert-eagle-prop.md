@@ -18,6 +18,10 @@ tags:
 group: x
 slug: 2026-11-28-blender-mcp-sideview-desert-eagle-prop
 timezone: Asia/Shanghai
+cover: preview/media/2026-11-28-blender-mcp-sideview-desert-eagle-prop/cover.jpg
+images:
+  - preview/media/2026-11-28-blender-mcp-sideview-desert-eagle-prop/cover.jpg
+video: preview/media/2026-11-28-blender-mcp-sideview-desert-eagle-prop/video.mp4
 ---
 
 # 用一张侧视参考图，让 Blender MCP 从零建 AAA 游戏道具（完整提示词）

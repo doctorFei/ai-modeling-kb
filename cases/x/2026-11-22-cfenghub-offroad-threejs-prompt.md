@@ -16,6 +16,10 @@ tags:
 group: x
 slug: 2026-11-22-cfenghub-offroad-threejs-prompt
 timezone: Asia/Shanghai
+cover: preview/media/2026-11-22-cfenghub-offroad-threejs-prompt/cover.jpg
+images:
+  - preview/media/2026-11-22-cfenghub-offroad-threejs-prompt/cover.jpg
+video: preview/media/2026-11-22-cfenghub-offroad-threejs-prompt/video.mp4
 ---
 
 # 越野车 Three.js 程序化建模提示词

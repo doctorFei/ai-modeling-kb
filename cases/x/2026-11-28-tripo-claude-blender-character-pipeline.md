@@ -18,6 +18,10 @@ tags:
 group: x
 slug: 2026-11-28-tripo-claude-blender-character-pipeline
 timezone: Asia/Shanghai
+cover: preview/media/2026-11-28-tripo-claude-blender-character-pipeline/cover.jpg
+images:
+  - preview/media/2026-11-28-tripo-claude-blender-character-pipeline/cover.jpg
+video: preview/media/2026-11-28-tripo-claude-blender-character-pipeline/video.mp4
 ---
 
 # 三视图 + Tripo + Claude Code + Blender：可导出游戏角色的免费管线

@@ -18,6 +18,10 @@ tags:
 group: x
 slug: 2026-11-09-sorenxet-studio-apartment-seven-steps
 timezone: Asia/Shanghai
+cover: preview/media/2026-11-09-sorenxet-studio-apartment-seven-steps/cover.jpg
+images:
+  - preview/media/2026-11-09-sorenxet-studio-apartment-seven-steps/cover.jpg
+video: preview/media/2026-11-09-sorenxet-studio-apartment-seven-steps/video.mp4
 ---
 
 # Claude + Blender MCP 做影棚公寓：作者七步

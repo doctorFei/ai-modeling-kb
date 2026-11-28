@@ -17,6 +17,10 @@ tags:
 group: x
 slug: 2026-11-28-part-based-mechanical-rig-pipeline
 timezone: Asia/Shanghai
+cover: preview/media/2026-11-28-part-based-mechanical-rig-pipeline/cover.jpg
+images:
+  - preview/media/2026-11-28-part-based-mechanical-rig-pipeline/cover.jpg
+video: preview/media/2026-11-28-part-based-mechanical-rig-pipeline/video.mp4
 ---
 
 # 参考图 + Blender Python：分件建模、先查碰撞再动关节的机械体管线

@@ -17,6 +17,10 @@ tags:
 group: x
 slug: 2026-11-28-thirteen-opensource-3d-game-repos
 timezone: Asia/Shanghai
+cover: preview/media/2026-11-28-thirteen-opensource-3d-game-repos/cover.jpg
+images:
+  - preview/media/2026-11-28-thirteen-opensource-3d-game-repos/cover.jpg
+video: preview/media/2026-11-28-thirteen-opensource-3d-game-repos/video.mp4
 ---
 
 # 13 个免费仓库：按「进引擎 / 图转 3D / 绑骨 / 做世界 / 上线」分组

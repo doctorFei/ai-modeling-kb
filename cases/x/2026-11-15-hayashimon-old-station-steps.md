@@ -18,6 +18,10 @@ tags:
 group: x
 slug: 2026-11-15-hayashimon-old-station-steps
 timezone: Asia/Shanghai
+cover: preview/media/2026-11-15-hayashimon-old-station-steps/cover.jpg
+images:
+  - preview/media/2026-11-15-hayashimon-old-station-steps/cover.jpg
+video: preview/media/2026-11-15-hayashimon-old-station-steps/video.mp4
 ---
 
 # Fable + Blender MCP 做旧车站 15 秒漫游：作者步骤①–⑤
