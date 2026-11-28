@@ -14,11 +14,25 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 CASES = ROOT / "cases"
 PREVIEW = ROOT / "preview"
-TODAY = "2026-11-28"
 
 GROUP_LABEL = {"x": "X（原 Twitter）", "zhihu": "知乎", "other": "其他来源"}
 GROUP_ORDER = ["x", "zhihu", "other"]
 TZ = "Asia/Shanghai"
+
+
+def today_in_shanghai() -> str:
+    """Calendar date for the preview footer, in Asia/Shanghai."""
+    tz = datetime.timezone(datetime.timedelta(hours=8))
+    try:
+        from zoneinfo import ZoneInfo
+
+        tz = ZoneInfo(TZ)
+    except Exception:
+        pass
+    return datetime.datetime.now(tz).date().isoformat()
+
+
+TODAY = today_in_shanghai()
 
 # Prefer these tags as filter chips, then fill with the rest by frequency.
 PINNED_TAGS = [
