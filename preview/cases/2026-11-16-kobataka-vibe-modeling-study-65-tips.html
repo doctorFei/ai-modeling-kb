@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vibe Modeling vol.06：高层书房场景的 65 条工夫（方法摘要） · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>Vibe Modeling vol.06：高层书房场景的 65 条工夫（方法摘要）</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-11-16 发布</p>
+      <h1>Vibe Modeling vol.06：高层书房场景的 65 条工夫（方法摘要）</h1>
+      <p class="summary">用约 50 次提示、4 天搭出约 500 件物件的高层书房：按对象决定自建还是生成，给每个物体标注承托方式，远处城市只用背景板。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/shion_takk/status/2122269101586526213" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/shion_takk/status/2122269101586526213">X 分享帖</a></li>
+<li><strong>相关链接：</strong> <a href="https://note.com/its_kobataka/n/n67bb2f8c9ce4">作者 note 长文（65 条工夫原文所在）</a></li>
+<li><strong>相关链接：</strong> <a href="https://x.com/shion_takk/status/2110896887096369573">完成帖</a></li>
+<li><strong>作者：</strong> KOBATAKA｜Vibe Modeling（@shion_takk）</li>
+<li><strong>发布日期：</strong> 2026-11-16（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-11-25（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 助手书签整理第 14 条，并对照 2026-11-22 前后的每日精选</li>
+<li><strong>适用场景：</strong> 写实室内书斋、办公室、卧室等需要大量小物和正确承托关系的场景。主要是 Claude 实践，不要当成 Codex 搭景实测，也不要把原作耗时费用直接套过来。</li>
+<li><strong>标签：</strong> <code>Blender</code> · <code>Blender MCP</code> · <code>Claude</code> · <code>室内</code> · <code>书斋</code> · <code>承托检查</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>X 分享帖本身没有提示词。完整 65 条工夫在 note 长文里。X 助手在书签整理和每日精选里摘过方法要点，并写明：<strong>未把全部 50 次提示或 65 条工夫逐条重抄</strong>。本库不编造这些条文，只保留已经整理过的可复用做法。</p>
+<p>已记录的方法要点（来自 X 助手精读，不是对 65 条的逐条翻译）：</p>
+<ul>
+<li>建模与摆放约 98% 使用 Claude Code 的 Opus 5.5，经 Blender MCP 操作。</li>
+<li>Codex CLI 只被用来生成参考图和窗外远景。因此不要把它算成 Codex 搭景实测。</li>
+<li>作者用 50 次提示、4 天，搭出约 500 件物件的高层书房。</li>
+<li><strong>按对象决定自建还是生成。</strong> 生成的 42 件里，有 40 件网格未闭合，导致碰撞检查失效。</li>
+<li><strong>给每个对象标注承托方式</strong>，整理稿归纳为 6 类：放、挂、贴、吊、靠、固定。</li>
+<li><strong>远处城市只用一块背景板</strong>，不为远景单独建模。</li>
+<li>最值得迁到自己室内流程的，是承托检查、自建 / 生成分工，以及远景用图不建模。</li>
+</ul>
+<h2>备注</h2>
+<ul>
+<li>详细 65 条和文中提示词请直接阅读 <a href="https://note.com/its_kobataka/n/n67bb2f8c9ce4">note 原文</a>。本库没有把它们写成「已经抄全」。</li>
+<li>本地另有一份对照原作气质的书斋复刻设计规格（<code>/workspace/study-case-reference/night-study-design.md</code>），那是给王鹏飞自己做练习用的规格，<strong>不是</strong>原作者的提示词或资产，也未把原作视频或私人物件纳入本案例库。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-11-28（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

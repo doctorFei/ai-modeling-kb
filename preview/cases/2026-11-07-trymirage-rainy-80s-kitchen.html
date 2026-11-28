@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tesseract + Claude 做 80 年代雨夜厨房：作者 1–5 步 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>Tesseract + Claude 做 80 年代雨夜厨房：作者 1–5 步</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-11-07 发布</p>
+      <h1>Tesseract + Claude 做 80 年代雨夜厨房：作者 1–5 步</h1>
+      <p class="summary">用一张雨夜厨房静帧反求相机，再在 Tesseract 里脚本搭建、动画、声音和渲染，并诚实写明院子和雨是 2D 卡片。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/trymirage/status/2118749777814774248" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/trymirage/status/2118749777814774248">原帖</a></li>
+<li><strong>作者：</strong> Mirage（@trymirage）</li>
+<li><strong>发布日期：</strong> 2026-11-07（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-11-25（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 助手书签整理第 53 条</li>
+<li><strong>适用场景：</strong> 按概念图对齐三维房间、分轮对照参考图修改；适合学「3D 房间 + 2D 远景」的混合做法。不是 Codex 实测。</li>
+<li><strong>标签：</strong> <code>Tesseract</code> · <code>Claude</code> · <code>室内</code> · <code>相机反求</code> · <code>合成</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>X 助手注明：已检查的作者步骤帖里没有可复制的大段提示词，但 1–5 步本身写得很清楚。</p>
+<h3>1/ 参考</h3>
+<p><a href="https://x.com/trymirage/status/2118749779299639401">原帖</a></p>
+<pre><code class="language-text">1/ Reference. One still from GPT Image 2.6: a messy 80s kitchen, rainy night, full moon. Claude Code solved its camera from the vanishing points (21 mm lens, eye height 134 cm) so the 3D room lines up with the picture.
+</code></pre>
+<h3>2/ 搭建</h3>
+<p><a href="https://x.com/trymirage/status/2118749780478177788">原帖</a></p>
+<pre><code class="language-text">2/ Build. Claude Code wrote scripts that build the room in Tesseract: cabinets, appliances, props, materials and lights, with GPT Image 2.6 making textures to match. Two AI critic agents compared every round to the reference and sent back fix lists.
+</code></pre>
+<h3>3/ 动画</h3>
+<p><a href="https://x.com/trymirage/status/2118749781921014109">原帖</a></p>
+<pre><code class="language-text">3/ Animate. A slow push-in. The microwave turntable spins as the display counts down; at :00 it beeps three times and the lamp goes out. Rain falls at three depths. The lightning is real light in the scene, and in the close strike a creature stands in the yard.
+</code></pre>
+<h3>4/ 声音与渲染</h3>
+<p><a href="https://x.com/trymirage/status/2118749783284163023">原帖</a></p>
+<pre><code class="language-text">4/ Sound and render. Rain, thunder and the microwave hum are ElevenLabs sound effects, the beeps are synthesized, and the thunder is timed to each flash's distance. Path-traced at 128 samples per pixel in 1080p: about 45 min for 312 frames on one RTX PRO 6000.
+</code></pre>
+<h3>5/ 证明是 3D</h3>
+<p><a href="https://x.com/trymirage/status/2118749784953511975">原帖</a></p>
+<pre><code class="language-text">5/ Proof it's 3D: the shot opens as grey clay, then a wipe reveals the render. Honest cheats: the yard is a relit 2D backplate, and the rain and the creature are 2D cards. The shot is one editable Tesseract file, so you can move the camera and re-render.
+</code></pre>
+<h2>备注</h2>
+<p>流程完整，但已检查的作者步骤帖里没有可复制的提示词。作者自己写明了取巧：院子是 2D 背景板，雨和生物是 2D 卡片。不要把成片当成全部由三维实体构成。</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-11-28（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

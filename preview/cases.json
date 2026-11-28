@@ -1,0 +1,427 @@
+[
+  {
+    "slug": "2026-11-28-thirteen-opensource-3d-game-repos",
+    "title": "13 个免费仓库：按「进引擎 / 图转 3D / 绑骨 / 做世界 / 上线」分组",
+    "group": "x",
+    "author": "Flandermaxx（@Flandermaxx）",
+    "source_url": "https://x.com/Flandermaxx/status/2126395361304748284",
+    "published": "2026-11-28",
+    "collected": "2026-11-28",
+    "summary": "把 13 个开源仓库按引擎控制、图生 3D、绑骨、世界生成和上线分组，作为免费工具地图。",
+    "tags": [
+      "工具链",
+      "Blender MCP",
+      "图生3D",
+      "程序化",
+      "Three.js"
+    ],
+    "markdown": "cases/x/2026-11-28-thirteen-opensource-3d-game-repos.md"
+  },
+  {
+    "slug": "2026-11-28-photo-to-unity-foliage-pipeline",
+    "title": "一张照片到 Unity 地形植物笔刷：照片 → 风格化 → 网格 → LOD → 笔刷",
+    "group": "x",
+    "author": "bussy poy（@bussypoyx）",
+    "source_url": "https://x.com/bussypoyx/status/2126459215975715233",
+    "published": "2026-11-28",
+    "collected": "2026-11-28",
+    "summary": "转述 r/TopologyAI 上的流程：用一张照片做出可刷到 Unity 地形上的游戏植物，并说明可换成蘑菇、珊瑚等配方。",
+    "tags": [
+      "Unity",
+      "植物",
+      "LOD",
+      "环境资产",
+      "Meshy",
+      "Blender"
+    ],
+    "markdown": "cases/x/2026-11-28-photo-to-unity-foliage-pipeline.md"
+  },
+  {
+    "slug": "2026-11-28-tripo-claude-blender-character-pipeline",
+    "title": "三视图 + Tripo + Claude Code + Blender：可导出游戏角色的免费管线",
+    "group": "x",
+    "author": "Kensei（@0xKense1）",
+    "source_url": "https://x.com/0xKense1/status/2126452050410037699",
+    "published": "2026-11-28",
+    "collected": "2026-11-28",
+    "summary": "把角色三视图做成带贴图、骨骼、Mixamo 动作并导出 FBX 的 6 步流程，Claude 在后台用 Python 驱动 Blender。",
+    "tags": [
+      "Blender",
+      "Tripo",
+      "Claude Code",
+      "角色",
+      "绑骨",
+      "游戏资产"
+    ],
+    "markdown": "cases/x/2026-11-28-tripo-claude-blender-character-pipeline.md"
+  },
+  {
+    "slug": "2026-11-28-threejs-agent-four-qa-checks",
+    "title": "别让 Claude Code 在 Three.js 游戏里「假装修好了」：四项验收",
+    "group": "x",
+    "author": "Bonsai（@bonsaixbt）",
+    "source_url": "https://x.com/bonsaixbt/status/2126442906215153968",
+    "published": "2026-11-28",
+    "collected": "2026-11-28",
+    "summary": "Playwright 读到的页面树里，Three.js 游戏往往只是一个 canvas。作者要求每次改动必须同时通过截图、数字、控制台和真正走路这 4 项检查。",
+    "tags": [
+      "Three.js",
+      "验收",
+      "Claude Code",
+      "Codex",
+      "Playwright"
+    ],
+    "markdown": "cases/x/2026-11-28-threejs-agent-four-qa-checks.md"
+  },
+  {
+    "slug": "2026-11-28-part-based-mechanical-rig-pipeline",
+    "title": "参考图 + Blender Python：分件建模、先查碰撞再动关节的机械体管线",
+    "group": "x",
+    "author": "谁是藏镜人（@VedaAI00）",
+    "source_url": "https://x.com/VedaAI00/status/2126510000302645562",
+    "published": "2026-11-28",
+    "collected": "2026-11-28",
+    "summary": "转述用 Claude 在 Blender 里为多足液压机械体分件建模、绑骨和做动画，关节用 0–1 参数驱动，每步运动前做防碰撞检测。",
+    "tags": [
+      "Blender",
+      "Blender Python",
+      "机械",
+      "绑骨",
+      "碰撞检测"
+    ],
+    "markdown": "cases/x/2026-11-28-part-based-mechanical-rig-pipeline.md"
+  },
+  {
+    "slug": "2026-11-28-godot-interactive-kyoto-moss-garden",
+    "title": "在 Godot 里用代码生成可交互的京都苔庭",
+    "group": "x",
+    "author": "Vexo（@Vexo200）",
+    "source_url": "https://x.com/Vexo200/status/2126369030248243423",
+    "published": "2026-11-28",
+    "collected": "2026-11-28",
+    "summary": "Gemini 4 Carbon 把整座园子写成代码，踏石、石墙、茶室和水面都用 GDScript 与着色器完成，并让画线和走完路径去驱动场景变化。",
+    "tags": [
+      "Godot",
+      "程序化",
+      "庭园",
+      "交互",
+      "着色器"
+    ],
+    "markdown": "cases/x/2026-11-28-godot-interactive-kyoto-moss-garden.md"
+  },
+  {
+    "slug": "2026-11-28-comfyui-triposr-blender-godot-chain",
+    "title": "概念图到上架：ComfyUI → TripoSR → Blender → Godot 的开源链",
+    "group": "x",
+    "author": "章鱼爪铺（@octopusaia）",
+    "source_url": "https://x.com/octopusaia/status/2126392558431723633",
+    "published": "2026-11-28",
+    "collected": "2026-11-28",
+    "summary": "用 10 个开源工具串起「概念图转 3D、修模绑骨、搭玩法、配音、优化」的一人游戏链，并写了每个工具的第一步。",
+    "tags": [
+      "ComfyUI",
+      "TripoSR",
+      "Blender",
+      "Godot",
+      "工具链",
+      "独立游戏"
+    ],
+    "markdown": "cases/x/2026-11-28-comfyui-triposr-blender-godot-chain.md"
+  },
+  {
+    "slug": "2026-11-28-unsloth-desktop-local-llm-mcp",
+    "title": "用 Unsloth Desktop 让本地模型经 MCP 操作 Blender / UE / Unity",
+    "group": "x",
+    "author": "SuSu_酥酥（@NFT_Chen）",
+    "source_url": "https://x.com/NFT_Chen/status/2126382718783205672",
+    "published": "2026-11-28",
+    "collected": "2026-11-28",
+    "summary": "把 Unsloth Desktop 与本地 GGUF 模型接到 Blender、Unreal、Unity、Godot 的 MCP，用自然语言在本地驱动引擎。",
+    "tags": [
+      "MCP",
+      "Blender",
+      "Unreal",
+      "Unity",
+      "Godot",
+      "本地模型",
+      "工具链"
+    ],
+    "markdown": "cases/x/2026-11-28-unsloth-desktop-local-llm-mcp.md"
+  },
+  {
+    "slug": "2026-11-28-blender-mcp-sideview-desert-eagle-prop",
+    "title": "用一张侧视参考图，让 Blender MCP 从零建 AAA 游戏道具（完整提示词）",
+    "group": "x",
+    "author": "Max（@maxt3chno）",
+    "source_url": "https://x.com/maxt3chno/status/2126445523355787328",
+    "published": "2026-11-28",
+    "collected": "2026-11-28",
+    "summary": "同一张侧视参考、同一条提示词，比较 Fable 5.2、Astra 6.2、Gemini 4 Carbon 从零做 Desert Eagle 风格道具；完整提示词写在回复里。",
+    "tags": [
+      "Blender",
+      "Blender MCP",
+      "硬表面",
+      "道具",
+      "提示词",
+      "参考图验收"
+    ],
+    "markdown": "cases/x/2026-11-28-blender-mcp-sideview-desert-eagle-prop.md"
+  },
+  {
+    "slug": "2026-11-28-formulasearch-chengdu-digital-sandbox",
+    "title": "用公开地理数据复刻成都中心城区数字孪生沙盘（公开流程 + Codex 任务书）",
+    "group": "x",
+    "author": "阿哲Phil（@Formulasearch）",
+    "source_url": "https://x.com/Formulasearch/status/2125505245614891124",
+    "published": null,
+    "collected": "2026-11-28",
+    "summary": "原作是 Fable + Opus / Astra 的公开城市沙盘流程：拉公开地理数据、校准楼高、搭白膜、精做地标、夜景和交互。源码和原文提示词未公开；X 助手据此写了一份分阶段 Codex 任务书。",
+    "tags": [
+      "城市生成",
+      "数字沙盘",
+      "Three.js",
+      "Codex",
+      "白膜",
+      "地理数据"
+    ],
+    "markdown": "cases/x/2026-11-28-formulasearch-chengdu-digital-sandbox.md"
+  },
+  {
+    "slug": "2026-11-23-maxt3chno-norse-war-throne-prompt",
+    "title": "北欧战王座：Blender MCP 从零自建的完整提示词",
+    "group": "x",
+    "author": "Max（@maxt3chno）",
+    "source_url": "https://x.com/maxt3chno/status/2124625701697368556",
+    "published": "2026-11-23",
+    "collected": "2026-11-25",
+    "summary": "一条可直接粘贴的英文提示词：空场景起步、只走 Blender MCP、禁止外部资产和参考图，做约 2.2–2.8 米高的黑暗奇幻王座，并用面数与多角度渲染验收。",
+    "tags": [
+      "Blender",
+      "Blender MCP",
+      "道具",
+      "提示词",
+      "验收"
+    ],
+    "markdown": "cases/x/2026-11-23-maxt3chno-norse-war-throne-prompt.md"
+  },
+  {
+    "slug": "2026-11-22-cfenghub-offroad-threejs-prompt",
+    "title": "越野车 Three.js 程序化建模提示词",
+    "group": "x",
+    "author": "CF长风（@cfenghub）",
+    "source_url": "https://x.com/cfenghub/status/2124303853336121819",
+    "published": "2026-11-22",
+    "collected": "2026-11-25",
+    "summary": "一条较长的 Three.js 程序化建模提示词，用于在代码里生成越野车。",
+    "tags": [
+      "Three.js",
+      "程序化",
+      "载具",
+      "提示词"
+    ],
+    "markdown": "cases/x/2026-11-22-cfenghub-offroad-threejs-prompt.md"
+  },
+  {
+    "slug": "2026-11-18-muratgpt-floorplan-to-3d-tour-prompt",
+    "title": "用 Fable 把平面图变成可漫游 3D 看房：代理人设提示词",
+    "group": "x",
+    "author": "yatay zeka（@MuratGPT）",
+    "source_url": "https://x.com/MuratGPT/status/2122738893279666510",
+    "published": "2026-11-18",
+    "collected": "2026-11-25",
+    "summary": "一份把平面图转成可漫游 3D 看房流程的代理人设提示词，重点在角色分工而不是单条建模指令。",
+    "tags": [
+      "Fable",
+      "室内",
+      "平面图",
+      "提示词",
+      "多代理"
+    ],
+    "markdown": "cases/x/2026-11-18-muratgpt-floorplan-to-3d-tour-prompt.md"
+  },
+  {
+    "slug": "2026-11-16-kobataka-vibe-modeling-study-65-tips",
+    "title": "Vibe Modeling vol.06：高层书房场景的 65 条工夫（方法摘要）",
+    "group": "x",
+    "author": "KOBATAKA｜Vibe Modeling（@shion_takk）",
+    "source_url": "https://x.com/shion_takk/status/2122269101586526213",
+    "published": "2026-11-16",
+    "collected": "2026-11-25",
+    "summary": "用约 50 次提示、4 天搭出约 500 件物件的高层书房：按对象决定自建还是生成，给每个物体标注承托方式，远处城市只用背景板。",
+    "tags": [
+      "Blender",
+      "Blender MCP",
+      "Claude",
+      "室内",
+      "书斋",
+      "承托检查"
+    ],
+    "markdown": "cases/x/2026-11-16-kobataka-vibe-modeling-study-65-tips.md"
+  },
+  {
+    "slug": "2026-11-15-hayashimon-old-station-steps",
+    "title": "Fable + Blender MCP 做旧车站 15 秒漫游：作者步骤①–⑤",
+    "group": "x",
+    "author": "ハヤシモン｜AI × 個人開発（@hayashimon1）",
+    "source_url": "https://x.com/hayashimon1/status/2121943011525624151",
+    "published": "2026-11-15",
+    "collected": "2026-11-25",
+    "summary": "把旧车站拆成可单独重跑的程序来搭建，作者在原串里写了材料和参考、搭建到质感等步骤。",
+    "tags": [
+      "Blender",
+      "Blender MCP",
+      "Fable",
+      "建筑",
+      "场景",
+      "模块化"
+    ],
+    "markdown": "cases/x/2026-11-15-hayashimon-old-station-steps.md"
+  },
+  {
+    "slug": "2026-11-14-sorenxet-seaside-pier-eight-steps",
+    "title": "Blender 道具导出到 Three.js：海边码头八步",
+    "group": "x",
+    "author": "sorenxet（@sorenxet）",
+    "source_url": "https://x.com/sorenxet/status/2121370624362786932",
+    "published": "2026-11-14",
+    "collected": "2026-11-25",
+    "summary": "从 Blender 道具做到导出进 Three.js 的八步，并带一句可复制的 Three.js 指令。",
+    "tags": [
+      "Blender",
+      "Three.js",
+      "导出",
+      "场景",
+      "道具"
+    ],
+    "markdown": "cases/x/2026-11-14-sorenxet-seaside-pier-eight-steps.md"
+  },
+  {
+    "slug": "2026-11-13-rewind-handdrawn-valley-nine-steps",
+    "title": "把手绘动画电影风格山谷做成可步行的 3D 世界：九步",
+    "group": "x",
+    "author": "rewind（@rewind02）",
+    "source_url": "https://x.com/rewind02/status/2121216070375612527",
+    "published": "2026-11-13",
+    "collected": "2026-11-25",
+    "summary": "把二维手绘山谷做成可步行 3D 世界的九步流程。",
+    "tags": [
+      "风格化",
+      "场景",
+      "工作流",
+      "手绘"
+    ],
+    "markdown": "cases/x/2026-11-13-rewind-handdrawn-valley-nine-steps.md"
+  },
+  {
+    "slug": "2026-11-09-sorenxet-studio-apartment-seven-steps",
+    "title": "Claude + Blender MCP 做影棚公寓：作者七步",
+    "group": "x",
+    "author": "sorenxet（@sorenxet）",
+    "source_url": "https://x.com/sorenxet/status/2119532302846013488",
+    "published": "2026-11-09",
+    "collected": "2026-11-25",
+    "summary": "调研真实物件、锁定白模，把资产清单分开制作，再统一处理 UV、材质、相机和合成。",
+    "tags": [
+      "Blender",
+      "Blender MCP",
+      "Claude",
+      "室内",
+      "白模",
+      "材质"
+    ],
+    "markdown": "cases/x/2026-11-09-sorenxet-studio-apartment-seven-steps.md"
+  },
+  {
+    "slug": "2026-11-07-trymirage-rainy-80s-kitchen",
+    "title": "Tesseract + Claude 做 80 年代雨夜厨房：作者 1–5 步",
+    "group": "x",
+    "author": "Mirage（@trymirage）",
+    "source_url": "https://x.com/trymirage/status/2118749777814774248",
+    "published": "2026-11-07",
+    "collected": "2026-11-25",
+    "summary": "用一张雨夜厨房静帧反求相机，再在 Tesseract 里脚本搭建、动画、声音和渲染，并诚实写明院子和雨是 2D 卡片。",
+    "tags": [
+      "Tesseract",
+      "Claude",
+      "室内",
+      "相机反求",
+      "合成"
+    ],
+    "markdown": "cases/x/2026-11-07-trymirage-rainy-80s-kitchen.md"
+  },
+  {
+    "slug": "2026-10-10-hayashimon-late-night-laundry",
+    "title": "Claude + Blender MCP 做深夜洗衣店：作者原串步骤",
+    "group": "x",
+    "author": "ハヤシモン｜AI × 個人開発（@hayashimon1）",
+    "source_url": "https://x.com/hayashimon1/status/2108913484805406859",
+    "published": "2026-10-10",
+    "collected": "2026-11-25",
+    "summary": "不手操 Blender，用 Claude Opus 5.5 + Blender MCP 做雨夜洗衣店短片：先出完成图再排空间，按空间→模型→质感升级，污渍做成共用节点组。",
+    "tags": [
+      "Blender",
+      "Blender MCP",
+      "Claude",
+      "室内",
+      "材质",
+      "场景"
+    ],
+    "markdown": "cases/x/2026-10-10-hayashimon-late-night-laundry.md"
+  },
+  {
+    "slug": "2026-11-28-allen-blender-visual-craft-stray",
+    "title": "Codex + GPT-6 Astra 开 Blender 复刻《Stray》：开源 skill 与 8 条硬规矩",
+    "group": "zhihu",
+    "author": "Allen",
+    "source_url": "https://zhuanlan.zhihu.com/p/2095275835993372554",
+    "published": null,
+    "collected": "2026-11-28",
+    "summary": "开源 skill `blender-visual-craft`，把「怎么不让 AI 糊弄」写成 8 条硬规矩，并附展示模型、精细产品/建筑、场景氛围、工程返工四套请求模板。",
+    "tags": [
+      "Blender",
+      "Codex",
+      "GPT-6 Astra",
+      "Skill",
+      "验收",
+      "场景复刻"
+    ],
+    "markdown": "cases/zhihu/2026-11-28-allen-blender-visual-craft-stray.md"
+  },
+  {
+    "slug": "2026-11-28-hahakity-aircraft-carrier-blender-mcp",
+    "title": "用 AI 控制 Blender 造一艘 3D 航空母舰：参考图对照与参数化脚本",
+    "group": "zhihu",
+    "author": "hahakity",
+    "source_url": "https://zhuanlan.zhihu.com/p/2082224642601792765",
+    "published": null,
+    "collected": "2026-11-28",
+    "summary": "DeepSeek + Blender MCP 的参数化对照流程：先搭骨架再细化，正交视图和参考图叠比，并写清官方/社区 MCP 混用会连不上。",
+    "tags": [
+      "Blender",
+      "Blender MCP",
+      "DeepSeek",
+      "硬表面",
+      "参考图验收"
+    ],
+    "markdown": "cases/zhihu/2026-11-28-hahakity-aircraft-carrier-blender-mcp.md"
+  },
+  {
+    "slug": "2026-11-28-kazike-gpt6-astra-blender-qiniandian",
+    "title": "用 GPT-6 Astra 操控 Blender：天坛祈年殿与摩托车组装动画",
+    "group": "zhihu",
+    "author": "数字生命卡兹克",
+    "source_url": "https://zhuanlan.zhihu.com/p/2080660903385736479",
+    "published": null,
+    "collected": "2026-11-28",
+    "summary": "讲清 Computer Use、官方 Blender MCP、CLI 跑脚本三条路，文中有天坛祈年殿和 2026 Indian Chief 摩托车组装动画两段可抄长提示词。",
+    "tags": [
+      "Blender",
+      "GPT-6 Astra",
+      "Blender MCP",
+      "建筑",
+      "机械",
+      "提示词"
+    ],
+    "markdown": "cases/zhihu/2026-11-28-kazike-gpt6-astra-blender-qiniandian.md"
+  }
+]

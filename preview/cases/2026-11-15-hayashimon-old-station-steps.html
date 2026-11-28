@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fable + Blender MCP 做旧车站 15 秒漫游：作者步骤①–⑤ · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>Fable + Blender MCP 做旧车站 15 秒漫游：作者步骤①–⑤</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-11-15 发布</p>
+      <h1>Fable + Blender MCP 做旧车站 15 秒漫游：作者步骤①–⑤</h1>
+      <p class="summary">把旧车站拆成可单独重跑的程序来搭建，作者在原串里写了材料和参考、搭建到质感等步骤。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/hayashimon1/status/2121943011525624151" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/hayashimon1/status/2121943011525624151">原帖</a></li>
+<li><strong>相关链接：</strong> <a href="https://x.com/hayashimon1/status/2121943040764051774">步骤① 材料和参考</a></li>
+<li><strong>相关链接：</strong> <a href="https://x.com/hayashimon1/status/2121943052948545593">步骤②</a></li>
+<li><strong>相关链接：</strong> <a href="https://x.com/hayashimon1/status/2121943064688341428">步骤③</a></li>
+<li><strong>作者：</strong> ハヤシモン｜AI × 個人開発（@hayashimon1）</li>
+<li><strong>发布日期：</strong> 2026-11-15（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-11-25（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 助手书签整理第 25–26 条</li>
+<li><strong>适用场景：</strong> 室外站点、街道一段、模块化场景：按部分重建，而不是一个脚本重建整个空间。</li>
+<li><strong>标签：</strong> <code>Blender</code> · <code>Blender MCP</code> · <code>Fable</code> · <code>建筑</code> · <code>场景</code> · <code>模块化</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>下面是 X 助手从作者原串抄录的步骤①–⑤原文：</p>
+<pre><code class="language-text">① 材料
+参考画像3枚と、平面図の SVG を渡しました。平面図から寸法と配置を、参考画像から質感と光を決めています。画像生成はGPTのimgae2.6を使用。
+</code></pre>
+<pre><code class="language-text">② 部位ごとに分けて作る
+土台、屋根、駅舎、小物、森、住宅、改札、駅前、照明と、部位ごとに指示プログラムを分けました。全部で19本です。直したい部位だけ流し直せるので、シーン全体を作り直さずに済みます。
+</code></pre>
+<pre><code class="language-text">③ 素材
+木、低木、鉢植え、消火器、室外機などは Poly Haven（CC0）のモデルを使いました。床や壁、アスファルトのテクスチャも同じです。運賃表や看板、発車標の画像もプログラムで描いて貼っています。
+</code></pre>
+<pre><code class="language-text">④ 光と色
+夕方の太陽と、ホーム全体に回す暖色のエリアライト1灯、それに蛍光灯です。発色は Filmic の High Contrast。AgX だと空が白く抜けました。敷石の赤みは光ではなく石の色が原因で、彩度を下げて直しています。
+</code></pre>
+<pre><code class="language-text">⑤ カメラ
+GoPro を付けて歩く想定で、魚眼 17.5mm、24fps、360コマ。最初は揺れが大きすぎたので小さくしました。本レンダーの前にプレイブラストで動きを確認しています。
+</code></pre>
+<h2>备注</h2>
+<p>参考图管质感和光，平面图（作者未公开 SVG）管尺寸和摆放；场景拆成 19 个可单独重跑的程序；自然物和部分纹理用 Poly Haven，标牌用程序画图；灯光用晚霞、暖色区域光和荧光灯，Filmic High Contrast，石材偏红就改材质饱和度而不是继续改灯；相机按行走 GoPro 设想，17.5mm、24fps、360 帧，先减晃动并用 playblast 预览。没有一份总提示词。工具是 Fable 5.2，不是 Codex。
+X 助手在其他整理中还提到：输入包括参考图和平面图，场景可拆成多份可单独重跑的程序（地基、屋顶、站房、小物、树林、住宅、检票口、站前和照明等）。若与上面原串步骤有出入，以原串原文为准。这不是 Codex 实测。</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-11-28（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

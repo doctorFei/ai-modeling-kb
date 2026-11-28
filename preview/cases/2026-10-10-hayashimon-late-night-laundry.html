@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claude + Blender MCP 做深夜洗衣店：作者原串步骤 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>Claude + Blender MCP 做深夜洗衣店：作者原串步骤</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-10-10 发布</p>
+      <h1>Claude + Blender MCP 做深夜洗衣店：作者原串步骤</h1>
+      <p class="summary">不手操 Blender，用 Claude Opus 5.5 + Blender MCP 做雨夜洗衣店短片：先出完成图再排空间，按空间→模型→质感升级，污渍做成共用节点组。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/hayashimon1/status/2108913484805406859" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/hayashimon1/status/2108913484805406859">原帖</a></li>
+<li><strong>相关链接：</strong> <a href="https://x.com/hayashimon1/status/2108913486575411350">步骤串起点</a></li>
+<li><strong>作者：</strong> ハヤシモン｜AI × 個人開発（@hayashimon1）</li>
+<li><strong>发布日期：</strong> 2026-10-10（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-11-25（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 助手书签整理第 6 条（优先细读）</li>
+<li><strong>适用场景：</strong> 室内商业空间（洗衣店、餐厅入口等）的分阶段搭景、共用材质节点、先判断后加运动。不是游戏资产拓扑教程，也不是 Codex 实测。</li>
+<li><strong>标签：</strong> <code>Blender</code> · <code>Blender MCP</code> · <code>Claude</code> · <code>室内</code> · <code>材质</code> · <code>场景</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>制作步骤写在原串回复中。下面是 X 助手从作者原串抄录的步骤原文（按原串顺序）：</p>
+<pre><code class="language-text">Claude Code × Blender MCPで「深夜のコインランドリー」の３Dシーンの作成していきます。 大雨の夜、1台だけ回る乾燥機と、チカチカする蛍光灯。 モデリングも質感もアニメーションも、ほぼ日本語で指示しただけです。 手順をまとめます🧵
+</code></pre>
+<pre><code class="language-text">まずは、完成イメージとなる2D画像を作成します。
+画像生成ツールは何を使っても大丈夫です。今回はChatGPTを使って、最終的な見た目のイメージを生成しました。
+</code></pre>
+<pre><code class="language-text">これをClaudeに渡して「このイメージで深夜のコインランドリーをBlenderで作成」と伝えると、ガラス張りの入口、ベンチ、洗濯機と乾燥機の並びまで、レイアウトを読み取って空間を組んでくれます。
+</code></pre>
+<pre><code class="language-text">空間→モデル→質感の順で精度を上げる
+最初は箱だけのブロックアウトから始めます。
+そこから洗濯機のドラムにブーリアンで穴を開けて奥行きを出し、洗濯物は布シミュレーションで落として形を作りました。
+一度に作らず、大枠から徐々に細部へ段階を分けるのがコツです。
+</code></pre>
+<pre><code class="language-text">Substance Painter風の質感
+エッジの塗装剥げ、隙間の汚れ、上面の埃、床際の汚れ、垂れ跡、指紋。
+これらを1つのノードグループにして、全マテリアルに強さを変えて重ねています。
+画像テクスチャは使わず、すべてプロシージャルです。
+</code></pre>
+<pre><code class="language-text">看板やステッカーは「印刷物」として作る
+3D文字を並べるとどうしてもCGっぽくなります。
+そこでBlender内で2Dデザインを組み、真上からレンダリングしてテクスチャにしました。
+その上に退色、黄ばみ、ラミネートの艶、剥がれを重ねると、一気に本物っぽくなります。
+</code></pre>
+<pre><code class="language-text">ダメ出しで詰める
+「不自然なところが多い」「看板の余白が多い」「床をもっと参考画像に」と伝えると、Claudeが1つずつクローズアップで確認しながら直してくれます。
+人の仕事は、良し悪しの判断と指示です。
+</code></pre>
+<pre><code class="language-text">乾燥機の回転と洗濯物の舞い、蛍光灯の不規則な点滅、突風で揺れる窓、斜めに降る雨、ゆっくり前進するカメラ。
+これらのディティールを指示するとよりリアルに仕上がります。
+あとはレンダリングしてmp4にしてと伝えて完成。
+</code></pre>
+<h2>备注</h2>
+<p>这不是一份从头到尾的总提示词，而是可执行的分步指示。顺序是：先出完成图，再按图搭空间，从白盒推进到模型和质感，把剥漆积灰做成共用程序化节点组，招牌当印刷品做旧，用人做短句验收，最后才加运动并输出 MP4。作者给出的短指令例句包括「不自然なところが多い」。工具是 Claude，不是 Codex。</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-11-28（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

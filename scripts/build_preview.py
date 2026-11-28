@@ -1,0 +1,376 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Generate preview/ static site and refresh README.md index from case markdown."""
+from __future__ import annotations
+
+import datetime
+import json
+import html
+from pathlib import Path
+
+import markdown
+import yaml
+
+ROOT = Path(__file__).resolve().parents[1]
+CASES = ROOT / "cases"
+PREVIEW = ROOT / "preview"
+TODAY = "2026-11-28"
+
+GROUP_LABEL = {"x": "X（原 Twitter）", "zhihu": "知乎", "other": "其他来源"}
+GROUP_ORDER = ["x", "zhihu", "other"]
+TZ = "Asia/Shanghai"
+
+# Prefer these tags as filter chips, then fill with the rest by frequency.
+PINNED_TAGS = [
+    "提示词", "Blender", "室内", "建筑", "场景", "角色",
+    "Three.js", "Godot", "Unity", "工具链", "城市生成", "验收",
+]
+
+
+def load_cases() -> list[dict]:
+    items = []
+    for path in sorted(CASES.rglob("*.md")):
+        raw = path.read_text(encoding="utf-8")
+        if not raw.startswith("---"):
+            raise SystemExit(f"missing front matter: {path}")
+        _, fm, body = raw.split("---", 2)
+        meta = yaml.safe_load(fm)
+        meta["body"] = body.strip()
+        meta["path"] = path
+        meta["rel"] = path.relative_to(ROOT).as_posix()
+        meta["slug"] = meta.get("slug") or path.stem
+        items.append(meta)
+    items.sort(key=lambda m: (GROUP_ORDER.index(m["group"]) if m["group"] in GROUP_ORDER else 9,
+                              m.get("published") or "9999",
+                              m["title"]), reverse=False)
+    # actually we want newest first within a group
+    items.sort(key=lambda m: (
+        GROUP_ORDER.index(m["group"]) if m["group"] in GROUP_ORDER else 9,
+        -(int((m.get("published") or m.get("collected") or "1970-01-01").replace("-", "") or 0)),
+        m["title"],
+    ))
+    return items
+
+
+def md_to_html(text: str) -> str:
+    # Drop the duplicate H1 and the one-liner already shown in the page header.
+    lines = text.splitlines()
+    if lines and lines[0].startswith("# "):
+        lines = lines[1:]
+        if lines and lines[0].strip() == "":
+            lines = lines[1:]
+    if lines and lines[0].startswith("**一句话要点：**"):
+        lines = lines[1:]
+        if lines and lines[0].strip() == "":
+            lines = lines[1:]
+    text = "\n".join(lines)
+    return markdown.markdown(
+        text,
+        extensions=["fenced_code", "tables", "sane_lists"],
+    )
+
+
+def date_label(item: dict) -> str:
+    if item.get("published"):
+        return f"{item['published']} 发布"
+    if item.get("collected"):
+        return f"{item['collected']} 收录"
+    return ""
+
+
+def page_shell(title: str, main: str, extra_nav: str = "", is_home: bool = False) -> str:
+    prefix = "" if is_home else "../"
+    return f"""<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{html.escape(title)}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{prefix}assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="{prefix}index.html">AI 建模案例库</a>
+      <nav class="nav">
+        {extra_nav}
+        <a href="{prefix}index.html#how">怎么用</a>
+        <a href="{prefix}index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  {main}
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 {TODAY}（{TZ}）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="{prefix}assets/app.js"></script>
+</body>
+</html>
+"""
+
+
+def build_home(items: list[dict]) -> str:
+    by_group: dict[str, list] = {}
+    for it in items:
+        by_group.setdefault(it["group"], []).append(it)
+
+    tag_count: dict[str, int] = {}
+    for it in items:
+        for t in it.get("tags") or []:
+            tag_count[t] = tag_count.get(t, 0) + 1
+    chips = [t for t in PINNED_TAGS if t in tag_count]
+    rest = sorted((t for t in tag_count if t not in chips), key=lambda t: (-tag_count[t], t))
+    chips += rest[:8]
+
+    def pill(kind, value, label, on=False):
+        cls = "pill is-on" if on else "pill"
+        return f'<button type="button" class="{cls}" data-filter-kind="{kind}" data-filter="{html.escape(value)}">{html.escape(label)}</button>'
+
+    groups_html = []
+    for key in GROUP_ORDER:
+        if key not in by_group:
+            continue
+        rows = by_group[key]
+        cards = []
+        for it in rows:
+            tags = it.get("tags") or []
+            hay = " ".join([
+                it["title"], it.get("summary") or "", it.get("author") or "",
+                " ".join(tags), it.get("use_cases") or "",
+            ]).lower()
+            tag_html = "".join(f'<span class="tag">{html.escape(t)}</span>' for t in tags[:6])
+            cards.append(f"""
+            <a class="card" href="cases/{html.escape(it['slug'])}.html"
+               data-card
+               data-group="{html.escape(it['group'])}"
+               data-tags="{'|'.join(html.escape(t) for t in tags)}"
+               data-hay="{html.escape(hay)}">
+              <div class="card-meta">
+                <span class="badge badge-{html.escape(it['group'])}">{html.escape(GROUP_LABEL[it['group']])}</span>
+                <span>{html.escape(date_label(it))}</span>
+              </div>
+              <h3>{html.escape(it['title'])}</h3>
+              <p>{html.escape(it.get('summary') or '')}</p>
+              <div class="tags">{tag_html}</div>
+            </a>""")
+        groups_html.append(f"""
+        <section class="group" data-group="{html.escape(key)}">
+          <h3 class="group-title">{html.escape(GROUP_LABEL[key])} <span>{len(rows)} 条</span></h3>
+          <div class="cards">
+            {''.join(cards)}
+          </div>
+        </section>""")
+
+    n = len(items)
+    nx = len(by_group.get("x", []))
+    nz = len(by_group.get("zhihu", []))
+    main = f"""
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">提示词与流程 · 首批整理</p>
+        <h1>把能复用的建模方法，放在一起慢慢看。</h1>
+        <p class="lead">这是一个 AI 建模案例和知识库，专门收录带详细提示词或完整制作流程的 3D / AI 建模案例。来源是已经整理过的 X 帖、知乎文章和相关公开长文。每条都写明原作者和出处，方便你对照原文学习，把步骤或提示词复制到自己的 Codex、Claude 或 Blender 工作里。</p>
+      </div>
+    </section>
+
+    <section class="how" id="how">
+      <div class="wrap">
+        <h2>先看这四件事</h2>
+        <div class="how-grid">
+          <article class="how-card">
+            <h3>这是什么</h3>
+            <p>一份按案例拆开的方法库，不是效果图合集，也不是把别人的作品写成自己的。你在这里看到的是可复用的提示词、分步流程和工作流。</p>
+          </article>
+          <article class="how-card">
+            <h3>收哪些，不收哪些</h3>
+            <p>只收有方法可跟做的内容：较完整的 prompt、分步流程、建模 / 材质 / 布线 / 场景步骤。纯效果展示、空泛推荐、广告和没有方法说明的帖子不收。找不到的提示词不会被编出来。</p>
+          </article>
+          <article class="how-card">
+            <h3>怎么浏览和复制</h3>
+            <p>可以用上方来源和主题筛选，或直接搜索标题、作者和要点。点进卡片阅读全文。提示词和步骤在深色代码块里，右上角可以一键复制。</p>
+          </article>
+          <article class="how-card">
+            <h3>以后怎么更新</h3>
+            <p>X 建模帖助手和知乎助手还会按例行继续整理。新的达标案例会写成同样格式的 Markdown，再重新生成这个预览页。案例库已放在 GitHub 仓库 doctorFei/ai-modeling-kb。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog" id="catalog">
+      <div class="wrap">
+        <h2>案例目录</h2>
+        <p>当前共 {n} 条：X {nx} 条，知乎 {nz} 条。按发布或收录日期排列，新的在前。</p>
+        <div class="toolbar">
+          <input class="search" type="search" data-search placeholder="搜索标题、作者、要点或标签">
+          <div class="pills" aria-label="按来源筛选">
+            {pill('source', 'all', '全部来源', True)}
+            {pill('source', 'x', 'X')}
+            {pill('source', 'zhihu', '知乎')}
+          </div>
+        </div>
+        <div class="pills" aria-label="按主题筛选">
+          {pill('tag', 'all', '全部主题', True)}
+          {''.join(pill('tag', t, t) for t in chips)}
+        </div>
+        {''.join(groups_html)}
+        <div class="empty" data-empty>没有符合条件的案例。可以清空搜索，或换一个来源、主题再试。</div>
+      </div>
+    </section>
+  </main>
+"""
+    return page_shell("AI 建模案例库", main, is_home=True)
+
+
+def build_case(item: dict) -> str:
+    body_html = md_to_html(item["body"])
+    # The body already contains 一句话要点 and 来源信息. Lift the one-liner if present,
+    # but keep the prose intact so nothing is lost.
+    src = item.get("source_url") or ""
+    actions = []
+    if src:
+        actions.append(f'<a class="btn btn-primary" href="{html.escape(src)}" target="_blank" rel="noopener">打开原文</a>')
+    actions.append(f'<a class="btn" href="../index.html#catalog">返回目录</a>')
+    main = f"""
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">{html.escape(GROUP_LABEL.get(item['group'], item['group']))}</a>
+        <span>/</span>
+        <span>{html.escape(item['title'])}</span>
+      </nav>
+      <p class="eyebrow">{html.escape(GROUP_LABEL.get(item['group'], ''))} · {html.escape(date_label(item))}</p>
+      <h1>{html.escape(item['title'])}</h1>
+      <p class="summary">{html.escape(item.get('summary') or '')}</p>
+      <div class="case-actions">{''.join(actions)}</div>
+      <div class="prose">
+        {body_html}
+      </div>
+    </div>
+  </main>
+"""
+    return page_shell(f"{item['title']} · AI 建模案例库", main, extra_nav="")
+
+
+def write_readme(items: list[dict]) -> None:
+    by_group: dict[str, list] = {}
+    for it in items:
+        by_group.setdefault(it["group"], []).append(it)
+    n = len(items)
+
+    def bullets(rows):
+        lines = []
+        for it in rows:
+            date = it.get("published") or it.get("collected") or ""
+            date_s = f"{date}" if date else "日期未核"
+            lines.append(
+                f"- [{it['title']}]({it['rel']})  \n"
+                f"  来源：{it['author']} · [{it.get('source_label', '原文')}]({it['source_url']}) · {date_s}（{TZ}）  \n"
+                f"  {it.get('summary') or ''}"
+            )
+        return "\n".join(lines)
+
+    parts = []
+    for key in GROUP_ORDER:
+        if key not in by_group:
+            continue
+        parts.append(f"### {GROUP_LABEL[key]}（{len(by_group[key])}）\n\n{bullets(by_group[key])}")
+
+    text = f"""# AI 建模案例库
+
+这是王鹏飞的 AI 建模提示词与流程案例库。它把已经在 X、知乎等处整理过的、**带详细提示词或完整制作流程**的 3D / AI 建模案例，写成统一的 Markdown，并配一个方便阅读的预览页。
+
+案例都注明原作者和出处，**不是本库作者的原创作品**。完整原文以源链接为准。
+
+## 怎么浏览
+
+- **推荐：** 用浏览器打开 [`preview/index.html`](preview/index.html)。首页会先用白话说明这个库是做什么的、收哪些内容、怎么复制提示词；下面用卡片按来源和主题列出案例，点进去即可阅读完整提示词或步骤，并一键复制。
+- 也可以直接阅读本目录里的 Markdown。每篇都包含：标题、来源链接、作者、日期、一句话要点、可复制的提示词或关键步骤、适用场景和标签。
+- 案例库已经在这个 GitHub 仓库：[doctorFei/ai-modeling-kb](https://github.com/doctorFei/ai-modeling-kb)。本地阅读：用浏览器打开 [`preview/index.html`](preview/index.html)（可以直接双击该文件）。
+- 在线预览需要稍后手动打开 GitHub Pages：仓库 Settings → Pages，Source 选 Deploy from a branch，Branch 选 `main`，文件夹选 `/preview`，保存后站点为 `https://doctorfei.github.io/ai-modeling-kb/`。这次提交时当前环境没有 Pages 管理权限，所以还没有代为打开。另外，GitHub 的分支发布目前只接受文件夹 `/` 或 `/docs`，设置页里如果没有 `preview/`，选 `/` 后从 `https://doctorfei.github.io/ai-modeling-kb/preview/` 进入；若要让站点根目录就是 `preview/` 的内容，把 Source 改成 GitHub Actions，用 workflow 把 `preview` 目录上传为站点根。
+
+## 收录标准
+
+只收有可复用方法的内容，例如较完整的 prompt、分步流程、工作流，以及建模、材质、布线或场景搭建步骤。
+
+不收：纯效果展示、空泛推荐、没有方法说明的帖子、广告。提示词若没有在整理记录或原文中出现，本库不会编造。
+
+## 目录（首批 {n} 条）
+
+收录日期以 Asia/Shanghai 为准。下面每条都带标题、来源、日期和一句话要点。
+
+{chr(10)+chr(10).join(parts)}
+
+## 目录结构
+
+```
+ai-modeling-kb/
+  README.md                 本说明与目录
+  cases/x/                  来自 X 建模帖助手、X 助手整理的案例
+  cases/zhihu/              来自知乎助手整理的案例
+  cases/other/              其他来源（本批未使用）
+  references/               较长的衍生文档，例如成都沙盘 Codex 任务书
+  preview/                  静态预览页（打开 index.html）
+  scripts/build_preview.py  由案例 Markdown 重新生成预览页和本目录
+```
+
+文件名格式为 `YYYY-MM-DD-short-slug.md`。日期优先用原文发布日；若整理记录里没有发布日，则用收录日，并在文中注明。
+
+## 以后如何更新
+
+1. 把新的达标案例写成与现有文件相同的 Markdown（含 YAML 头信息）。
+2. 在本目录运行 `scripts/build_preview.py`（需要 PyYAML 与 Markdown），更新预览页和本 README 目录。
+3. X 建模帖助手的例行整理大约在每天 21:00（{TZ}）；知乎助手大约在每天 09:00（{TZ}）。例行交付后，再按同一标准把新案例补进来。
+
+## 本批缺口
+
+- 知乎助手已于 2026-11-28 完成首批筛选，但对话里只记下了流程要点，没有抄录原文中的长提示词或 8 条规矩全文；专栏页在本批抓取时返回 403，因此这 3 篇需要打开原文才能复制完整提示词。知乎每日例行要到 2026-11-29 上午才开始，本批没有后续每日推送。
+- X 建模帖助手已交付 2026-11-28 的首份整理。其中第 9 条（scenario-labs/skills 导览）被明确写成「不是逐步建模教程」，本批未收入。第 8 条作者声称 CLAUDE.md 在回复里，公开线程中未找到，故只保留已核对的 4 条验收标准。
+- X 助手还有多篇每日「Codex 与 3D 好文精选」（例如神社参道、医院院区、霓虹夜市等）。这些篇目在对话里主要是导读，完整提示词或逐步原文多数仍在站外文章中，本批优先收入了已经抄出原文或步骤的案例，避免写成只有链接的空页。
+- 书斋案例（[X 分享帖](https://x.com/shion_takk/status/2122269101586526213)）收录了已整理的方法要点；完整 65 条工夫仍以 [note 原文](https://note.com/its_kobataka/n/n67bb2f8c9ce4) 为准，本库没有逐条重抄。
+"""
+    (ROOT / "README.md").write_text(text, encoding="utf-8")
+    print("wrote README.md")
+
+
+def main() -> None:
+    items = load_cases()
+    if not items:
+        raise SystemExit("no cases found")
+    (PREVIEW / "cases").mkdir(parents=True, exist_ok=True)
+    (PREVIEW / "index.html").write_text(build_home(items), encoding="utf-8")
+    for it in items:
+        out = PREVIEW / "cases" / f"{it['slug']}.html"
+        out.write_text(build_case(it), encoding="utf-8")
+    # machine-readable index for later updates
+    index = [
+        {
+            "slug": it["slug"],
+            "title": it["title"],
+            "group": it["group"],
+            "author": it.get("author"),
+            "source_url": it.get("source_url"),
+            "published": it.get("published"),
+            "collected": it.get("collected"),
+            "summary": it.get("summary"),
+            "tags": it.get("tags") or [],
+            "markdown": it["rel"],
+        }
+        for it in items
+    ]
+    (PREVIEW / "cases.json").write_text(json.dumps(index, ensure_ascii=False, indent=2), encoding="utf-8")
+    write_readme(items)
+    print(f"preview built: {len(items)} cases")
+
+
+if __name__ == "__main__":
+    main()

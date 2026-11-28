@@ -1,1 +1,125 @@
-# ai-modeling-kb
+# AI 建模案例库
+
+这是王鹏飞的 AI 建模提示词与流程案例库。它把已经在 X、知乎等处整理过的、**带详细提示词或完整制作流程**的 3D / AI 建模案例，写成统一的 Markdown，并配一个方便阅读的预览页。
+
+案例都注明原作者和出处，**不是本库作者的原创作品**。完整原文以源链接为准。
+
+## 怎么浏览
+
+- **推荐：** 用浏览器打开 [`preview/index.html`](preview/index.html)。首页会先用白话说明这个库是做什么的、收哪些内容、怎么复制提示词；下面用卡片按来源和主题列出案例，点进去即可阅读完整提示词或步骤，并一键复制。
+- 也可以直接阅读本目录里的 Markdown。每篇都包含：标题、来源链接、作者、日期、一句话要点、可复制的提示词或关键步骤、适用场景和标签。
+- 案例库已经在这个 GitHub 仓库：[doctorFei/ai-modeling-kb](https://github.com/doctorFei/ai-modeling-kb)。本地阅读：用浏览器打开 [`preview/index.html`](preview/index.html)（可以直接双击该文件）。
+- 在线预览需要稍后手动打开 GitHub Pages：仓库 Settings → Pages，Source 选 Deploy from a branch，Branch 选 `main`，文件夹选 `/preview`，保存后站点为 `https://doctorfei.github.io/ai-modeling-kb/`。这次提交时当前环境没有 Pages 管理权限，所以还没有代为打开。另外，GitHub 的分支发布目前只接受文件夹 `/` 或 `/docs`，设置页里如果没有 `preview/`，选 `/` 后从 `https://doctorfei.github.io/ai-modeling-kb/preview/` 进入；若要让站点根目录就是 `preview/` 的内容，把 Source 改成 GitHub Actions，用 workflow 把 `preview` 目录上传为站点根。
+
+## 收录标准
+
+只收有可复用方法的内容，例如较完整的 prompt、分步流程、工作流，以及建模、材质、布线或场景搭建步骤。
+
+不收：纯效果展示、空泛推荐、没有方法说明的帖子、广告。提示词若没有在整理记录或原文中出现，本库不会编造。
+
+## 目录（首批 23 条）
+
+收录日期以 Asia/Shanghai 为准。下面每条都带标题、来源、日期和一句话要点。
+
+
+### X（原 Twitter）（20）
+
+- [13 个免费仓库：按「进引擎 / 图转 3D / 绑骨 / 做世界 / 上线」分组](cases/x/2026-11-28-thirteen-opensource-3d-game-repos.md)  
+  来源：Flandermaxx（@Flandermaxx） · [原帖](https://x.com/Flandermaxx/status/2126395361304748284) · 2026-11-28（Asia/Shanghai）  
+  把 13 个开源仓库按引擎控制、图生 3D、绑骨、世界生成和上线分组，作为免费工具地图。
+- [一张照片到 Unity 地形植物笔刷：照片 → 风格化 → 网格 → LOD → 笔刷](cases/x/2026-11-28-photo-to-unity-foliage-pipeline.md)  
+  来源：bussy poy（@bussypoyx） · [转述帖](https://x.com/bussypoyx/status/2126459215975715233) · 2026-11-28（Asia/Shanghai）  
+  转述 r/TopologyAI 上的流程：用一张照片做出可刷到 Unity 地形上的游戏植物，并说明可换成蘑菇、珊瑚等配方。
+- [三视图 + Tripo + Claude Code + Blender：可导出游戏角色的免费管线](cases/x/2026-11-28-tripo-claude-blender-character-pipeline.md)  
+  来源：Kensei（@0xKense1） · [原帖](https://x.com/0xKense1/status/2126452050410037699) · 2026-11-28（Asia/Shanghai）  
+  把角色三视图做成带贴图、骨骼、Mixamo 动作并导出 FBX 的 6 步流程，Claude 在后台用 Python 驱动 Blender。
+- [别让 Claude Code 在 Three.js 游戏里「假装修好了」：四项验收](cases/x/2026-11-28-threejs-agent-four-qa-checks.md)  
+  来源：Bonsai（@bonsaixbt） · [原帖](https://x.com/bonsaixbt/status/2126442906215153968) · 2026-11-28（Asia/Shanghai）  
+  Playwright 读到的页面树里，Three.js 游戏往往只是一个 canvas。作者要求每次改动必须同时通过截图、数字、控制台和真正走路这 4 项检查。
+- [参考图 + Blender Python：分件建模、先查碰撞再动关节的机械体管线](cases/x/2026-11-28-part-based-mechanical-rig-pipeline.md)  
+  来源：谁是藏镜人（@VedaAI00） · [转述帖](https://x.com/VedaAI00/status/2126510000302645562) · 2026-11-28（Asia/Shanghai）  
+  转述用 Claude 在 Blender 里为多足液压机械体分件建模、绑骨和做动画，关节用 0–1 参数驱动，每步运动前做防碰撞检测。
+- [在 Godot 里用代码生成可交互的京都苔庭](cases/x/2026-11-28-godot-interactive-kyoto-moss-garden.md)  
+  来源：Vexo（@Vexo200） · [原帖](https://x.com/Vexo200/status/2126369030248243423) · 2026-11-28（Asia/Shanghai）  
+  Gemini 4 Carbon 把整座园子写成代码，踏石、石墙、茶室和水面都用 GDScript 与着色器完成，并让画线和走完路径去驱动场景变化。
+- [概念图到上架：ComfyUI → TripoSR → Blender → Godot 的开源链](cases/x/2026-11-28-comfyui-triposr-blender-godot-chain.md)  
+  来源：章鱼爪铺（@octopusaia） · [原帖](https://x.com/octopusaia/status/2126392558431723633) · 2026-11-28（Asia/Shanghai）  
+  用 10 个开源工具串起「概念图转 3D、修模绑骨、搭玩法、配音、优化」的一人游戏链，并写了每个工具的第一步。
+- [用 Unsloth Desktop 让本地模型经 MCP 操作 Blender / UE / Unity](cases/x/2026-11-28-unsloth-desktop-local-llm-mcp.md)  
+  来源：SuSu_酥酥（@NFT_Chen） · [原帖](https://x.com/NFT_Chen/status/2126382718783205672) · 2026-11-28（Asia/Shanghai）  
+  把 Unsloth Desktop 与本地 GGUF 模型接到 Blender、Unreal、Unity、Godot 的 MCP，用自然语言在本地驱动引擎。
+- [用一张侧视参考图，让 Blender MCP 从零建 AAA 游戏道具（完整提示词）](cases/x/2026-11-28-blender-mcp-sideview-desert-eagle-prop.md)  
+  来源：Max（@maxt3chno） · [对比实验原帖](https://x.com/maxt3chno/status/2126445523355787328) · 2026-11-28（Asia/Shanghai）  
+  同一张侧视参考、同一条提示词，比较 Fable 5.2、Astra 6.2、Gemini 4 Carbon 从零做 Desert Eagle 风格道具；完整提示词写在回复里。
+- [用公开地理数据复刻成都中心城区数字孪生沙盘（公开流程 + Codex 任务书）](cases/x/2026-11-28-formulasearch-chengdu-digital-sandbox.md)  
+  来源：阿哲Phil（@Formulasearch） · [原帖](https://x.com/Formulasearch/status/2125505245614891124) · 2026-11-28（Asia/Shanghai）  
+  原作是 Fable + Opus / Astra 的公开城市沙盘流程：拉公开地理数据、校准楼高、搭白膜、精做地标、夜景和交互。源码和原文提示词未公开；X 助手据此写了一份分阶段 Codex 任务书。
+- [北欧战王座：Blender MCP 从零自建的完整提示词](cases/x/2026-11-23-maxt3chno-norse-war-throne-prompt.md)  
+  来源：Max（@maxt3chno） · [作者回复（提示词原文）](https://x.com/maxt3chno/status/2124625701697368556) · 2026-11-23（Asia/Shanghai）  
+  一条可直接粘贴的英文提示词：空场景起步、只走 Blender MCP、禁止外部资产和参考图，做约 2.2–2.8 米高的黑暗奇幻王座，并用面数与多角度渲染验收。
+- [越野车 Three.js 程序化建模提示词](cases/x/2026-11-22-cfenghub-offroad-threejs-prompt.md)  
+  来源：CF长风（@cfenghub） · [作者自回（提示词原文）](https://x.com/cfenghub/status/2124303853336121819) · 2026-11-22（Asia/Shanghai）  
+  一条较长的 Three.js 程序化建模提示词，用于在代码里生成越野车。
+- [用 Fable 把平面图变成可漫游 3D 看房：代理人设提示词](cases/x/2026-11-18-muratgpt-floorplan-to-3d-tour-prompt.md)  
+  来源：yatay zeka（@MuratGPT） · [原帖](https://x.com/MuratGPT/status/2122738893279666510) · 2026-11-18（Asia/Shanghai）  
+  一份把平面图转成可漫游 3D 看房流程的代理人设提示词，重点在角色分工而不是单条建模指令。
+- [Vibe Modeling vol.06：高层书房场景的 65 条工夫（方法摘要）](cases/x/2026-11-16-kobataka-vibe-modeling-study-65-tips.md)  
+  来源：KOBATAKA｜Vibe Modeling（@shion_takk） · [X 分享帖](https://x.com/shion_takk/status/2122269101586526213) · 2026-11-16（Asia/Shanghai）  
+  用约 50 次提示、4 天搭出约 500 件物件的高层书房：按对象决定自建还是生成，给每个物体标注承托方式，远处城市只用背景板。
+- [Fable + Blender MCP 做旧车站 15 秒漫游：作者步骤①–⑤](cases/x/2026-11-15-hayashimon-old-station-steps.md)  
+  来源：ハヤシモン｜AI × 個人開発（@hayashimon1） · [原帖](https://x.com/hayashimon1/status/2121943011525624151) · 2026-11-15（Asia/Shanghai）  
+  把旧车站拆成可单独重跑的程序来搭建，作者在原串里写了材料和参考、搭建到质感等步骤。
+- [Blender 道具导出到 Three.js：海边码头八步](cases/x/2026-11-14-sorenxet-seaside-pier-eight-steps.md)  
+  来源：sorenxet（@sorenxet） · [原帖](https://x.com/sorenxet/status/2121370624362786932) · 2026-11-14（Asia/Shanghai）  
+  从 Blender 道具做到导出进 Three.js 的八步，并带一句可复制的 Three.js 指令。
+- [把手绘动画电影风格山谷做成可步行的 3D 世界：九步](cases/x/2026-11-13-rewind-handdrawn-valley-nine-steps.md)  
+  来源：rewind（@rewind02） · [原帖](https://x.com/rewind02/status/2121216070375612527) · 2026-11-13（Asia/Shanghai）  
+  把二维手绘山谷做成可步行 3D 世界的九步流程。
+- [Claude + Blender MCP 做影棚公寓：作者七步](cases/x/2026-11-09-sorenxet-studio-apartment-seven-steps.md)  
+  来源：sorenxet（@sorenxet） · [原帖](https://x.com/sorenxet/status/2119532302846013488) · 2026-11-09（Asia/Shanghai）  
+  调研真实物件、锁定白模，把资产清单分开制作，再统一处理 UV、材质、相机和合成。
+- [Tesseract + Claude 做 80 年代雨夜厨房：作者 1–5 步](cases/x/2026-11-07-trymirage-rainy-80s-kitchen.md)  
+  来源：Mirage（@trymirage） · [原帖](https://x.com/trymirage/status/2118749777814774248) · 2026-11-07（Asia/Shanghai）  
+  用一张雨夜厨房静帧反求相机，再在 Tesseract 里脚本搭建、动画、声音和渲染，并诚实写明院子和雨是 2D 卡片。
+- [Claude + Blender MCP 做深夜洗衣店：作者原串步骤](cases/x/2026-10-10-hayashimon-late-night-laundry.md)  
+  来源：ハヤシモン｜AI × 個人開発（@hayashimon1） · [原帖](https://x.com/hayashimon1/status/2108913484805406859) · 2026-10-10（Asia/Shanghai）  
+  不手操 Blender，用 Claude Opus 5.5 + Blender MCP 做雨夜洗衣店短片：先出完成图再排空间，按空间→模型→质感升级，污渍做成共用节点组。
+### 知乎（3）
+
+- [Codex + GPT-6 Astra 开 Blender 复刻《Stray》：开源 skill 与 8 条硬规矩](cases/zhihu/2026-11-28-allen-blender-visual-craft-stray.md)  
+  来源：Allen · [知乎专栏原文](https://zhuanlan.zhihu.com/p/2095275835993372554) · 2026-11-28（Asia/Shanghai）  
+  开源 skill `blender-visual-craft`，把「怎么不让 AI 糊弄」写成 8 条硬规矩，并附展示模型、精细产品/建筑、场景氛围、工程返工四套请求模板。
+- [用 AI 控制 Blender 造一艘 3D 航空母舰：参考图对照与参数化脚本](cases/zhihu/2026-11-28-hahakity-aircraft-carrier-blender-mcp.md)  
+  来源：hahakity · [知乎专栏原文](https://zhuanlan.zhihu.com/p/2082224642601792765) · 2026-11-28（Asia/Shanghai）  
+  DeepSeek + Blender MCP 的参数化对照流程：先搭骨架再细化，正交视图和参考图叠比，并写清官方/社区 MCP 混用会连不上。
+- [用 GPT-6 Astra 操控 Blender：天坛祈年殿与摩托车组装动画](cases/zhihu/2026-11-28-kazike-gpt6-astra-blender-qiniandian.md)  
+  来源：数字生命卡兹克 · [知乎专栏原文](https://zhuanlan.zhihu.com/p/2080660903385736479) · 2026-11-28（Asia/Shanghai）  
+  讲清 Computer Use、官方 Blender MCP、CLI 跑脚本三条路，文中有天坛祈年殿和 2026 Indian Chief 摩托车组装动画两段可抄长提示词。
+
+## 目录结构
+
+```
+ai-modeling-kb/
+  README.md                 本说明与目录
+  cases/x/                  来自 X 建模帖助手、X 助手整理的案例
+  cases/zhihu/              来自知乎助手整理的案例
+  cases/other/              其他来源（本批未使用）
+  references/               较长的衍生文档，例如成都沙盘 Codex 任务书
+  preview/                  静态预览页（打开 index.html）
+  scripts/build_preview.py  由案例 Markdown 重新生成预览页和本目录
+```
+
+文件名格式为 `YYYY-MM-DD-short-slug.md`。日期优先用原文发布日；若整理记录里没有发布日，则用收录日，并在文中注明。
+
+## 以后如何更新
+
+1. 把新的达标案例写成与现有文件相同的 Markdown（含 YAML 头信息）。
+2. 在本目录运行 `scripts/build_preview.py`（需要 PyYAML 与 Markdown），更新预览页和本 README 目录。
+3. X 建模帖助手的例行整理大约在每天 21:00（Asia/Shanghai）；知乎助手大约在每天 09:00（Asia/Shanghai）。例行交付后，再按同一标准把新案例补进来。
+
+## 本批缺口
+
+- 知乎助手已于 2026-11-28 完成首批筛选，但对话里只记下了流程要点，没有抄录原文中的长提示词或 8 条规矩全文；专栏页在本批抓取时返回 403，因此这 3 篇需要打开原文才能复制完整提示词。知乎每日例行要到 2026-11-29 上午才开始，本批没有后续每日推送。
+- X 建模帖助手已交付 2026-11-28 的首份整理。其中第 9 条（scenario-labs/skills 导览）被明确写成「不是逐步建模教程」，本批未收入。第 8 条作者声称 CLAUDE.md 在回复里，公开线程中未找到，故只保留已核对的 4 条验收标准。
+- X 助手还有多篇每日「Codex 与 3D 好文精选」（例如神社参道、医院院区、霓虹夜市等）。这些篇目在对话里主要是导读，完整提示词或逐步原文多数仍在站外文章中，本批优先收入了已经抄出原文或步骤的案例，避免写成只有链接的空页。
+- 书斋案例（[X 分享帖](https://x.com/shion_takk/status/2122269101586526213)）收录了已整理的方法要点；完整 65 条工夫仍以 [note 原文](https://note.com/its_kobataka/n/n67bb2f8c9ce4) 为准，本库没有逐条重抄。

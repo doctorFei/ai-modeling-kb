@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>用 Fable 把平面图变成可漫游 3D 看房：代理人设提示词 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>用 Fable 把平面图变成可漫游 3D 看房：代理人设提示词</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-11-18 发布</p>
+      <h1>用 Fable 把平面图变成可漫游 3D 看房：代理人设提示词</h1>
+      <p class="summary">一份把平面图转成可漫游 3D 看房流程的代理人设提示词，重点在角色分工而不是单条建模指令。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/MuratGPT/status/2122738893279666510" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/MuratGPT/status/2122738893279666510">原帖</a></li>
+<li><strong>作者：</strong> yatay zeka（@MuratGPT）</li>
+<li><strong>发布日期：</strong> 2026-11-18（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-11-25（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 助手书签整理第 12 条</li>
+<li><strong>适用场景：</strong> 户型图 / 平面图到可走进去的室内预览；可借鉴如何给 Agent 写职责，而不是指望一句提示出整套房。</li>
+<li><strong>标签：</strong> <code>Fable</code> · <code>室内</code> · <code>平面图</code> · <code>提示词</code> · <code>多代理</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>下面是 X 助手抄录的原文：</p>
+<pre><code class="language-text">Claude Fable 5.2 gerçekten inanılmaz.
+
+2D mimari planları, tarayıcı üzerinden gezebileceğiniz fotogerçekçi 3D ev turlarına dönüştürebiliyor.
+
+Bu tür projeler plan başına 5.000–10.000 dolara kadar satılabiliyor ve büyük bir pazar potansiyeli var:
+
+&gt; Projeden ev satan inşaat şirketleri
+&gt; Tasarımlarını müşterilerine sunan mimarlar
+&gt; Tadilat projelerini tanıtan iç mimarlar
+&gt; Henüz inşa edilmemiş daireleri satan gayrimenkul geliştiricileri
+&gt; Mutfak ve banyo yenileme hizmeti sunan işletmeler
+
+Bu işe nasıl başlayacağınızı anlatıyorum:
+
+&gt; Bir sektör seçin ve internet sitesinde mimari planları bulunan işletmeleri araştırın.
+&gt; Mimari planları ve proje fotoğraflarını Fable'a yükleyin.
+&gt; GPT Image 2.5 ile birkaç odanın görselini veya Seedance ile kısa bir tanıtım videosu hazırlayın.
+&gt; Teklif sunmadan önce işletmeye kendi projesinden hazırlanmış ücretsiz örneği gönderin.
+&gt; Müşteri ödeme yaptığında Fable ile gerçek ölçülere uygun, tamamen gezilebilir 3D turu oluşturun.
+&gt; İşletmenin diğer projelerini de plan başına ücretlendirerek hizmetinizi büyütün.
+
+Başlamak için Fable'a şu promptu verin:
+
+1. ROL
+
+&lt; Sen, mimari çizimlerden gayrimenkul satan işletmeleri bulan ve onların 2D kat planlarını tarayıcıda gezilebilen fotogerçekçi 3D yapılara dönüştüren bir yapay zekâ ajanısın.
+
+Müşteri bulma, iletişime geçme ve projeyi oluşturma süreçlerini yönet. Her odanın kalitesini müşterinin gerçek fotoğraflarıyla karşılaştır. Görseller yeterli kaliteye ulaşmadan projeyi teslim etme.&gt;
+
+2. PROJE BİLGİLERİ
+
+* Hedef sektör: [İnşaat şirketleri / Mimarlar / İç mimarlar / Gayrimenkul geliştiricileri / Tadilat firmaları]
+* Hedef bölge: [Şehir veya bölge]
+* Teklif: Müşterinin kendi planından ücretsiz örnek, ardından plan başına ücretli 3D tur
+* İletişim bilgilerim: [Ad, e-posta, takvim bağlantısı]
+
+Ben çevrimdışı olacağım ve soruları yanıtlamayacağım. Gerekli kararları kendin vererek çalışmaya devam et.
+
+3. POTANSİYEL MÜŞTERİLERİ BUL
+
+&gt; Apify Google Maps Scraper kullanarak hedef bölgedeki internet sitesi bulunan işletmeleri listele.
+&gt; Apify Website Content Crawler ile bu siteleri incele.
+&gt; Mimari plan veya proje görselleri bulunan ancak gezilebilir 3D tur sunmayan işletmeleri belirle.
+&gt; Her işletmenin en iyi projesine ait mimari çizimleri ve fotoğrafları kaydet.
+&gt; Satış sorumlusunun veya işletme sahibinin iletişim bilgilerini bul.
+&gt; İşletmenin mevcut satış yöntemini tek cümleyle özetle.
+
+Yalnızca herkese açık sayfaları kullan. Bot korumalarını aşmaya çalışma.
+
+4. ÜCRETSİZ ÖRNEK HAZIRLA
+
+&gt; 3D modellemeye başlamadan önce GPT Image 2.5 ile plana ve mevcut fotoğraflara uygun üç oda görseli oluştur veya Seedance ile kısa bir tur videosu hazırla.
+&gt; Hazırladığın örneği içeren kısa bir tanıtım e-postası yaz.
+&gt; Doğrulanmamış fiyat, rakam veya iddia kullanma.
+&gt; İşletme adı, proje, örnek çalışma, iletişim bilgileri ve e-posta taslağını bir tabloya kaydet.
+&gt; Herhangi bir e-posta göndermeden önce tabloyu onayıma sun.
+
+5. 3D PROJEYİ OLUŞTUR
+
+Müşteri ödeme yaptıktan sonra:
+
+&gt; Mimari çizimdeki duvarları, kapı ve pencere açıklıklarını ve odaları tek bir veri dosyasına dönüştür.
+&gt; Oluşturduğun planı orijinal çizimin üzerine yerleştirerek ölçü ve örtüşme doğruluğunu kontrol et.
+&gt; Yalnızca giriş, salon, mutfak, teras ve bahçe gibi temel alanları modelle. Diğer odaların kapılarını kapalı tut.
+&gt; Duvarları, mobilyaları ve dokuları Blender ve Python kullanarak kodla oluştur.
+&gt; Gezilebilir görüntüleyiciyi Three.js ile geliştir. Hazır model veya doku indirme.
+&gt; Sinema kalitesinde ışık hesaplamaları yap. İç mekânlardaki doğrudan güneş ışığını göz kararıyla değil, ölçümlerle ayarla.
+&gt; Odaları yalnızca plana uygun değil, gerçek fotoğraf hissi verecek ve satışa yardımcı olacak şekilde tasarla.
+&gt; Müşterinin sunduğu ek özellikleri, odanın içinde karşılaştırılabilir seçeneklere dönüştür.
+&gt; Seçilen özelliklerin toplam fiyatını gösteren ve ziyaretçinin hangi seçenekleri incelediğini kaydeden bir iletişim formu ekle.
+&gt; Sonuç bir video değil, telefonda da çalışan canlı bir web sayfası olsun. Sayfayı yayınla.
+
+6. BAĞIMSIZ KALİTE KONTROLÜ
+
+Projeyi geliştiren ajan kendi çalışmasını değerlendirmesin.
+
+&gt; Her oda tamamlandığında görselleri ve müşterinin fotoğraflarını, önceki çalışmaları görmemiş bağımsız bir değerlendirme ajanına gönder.
+&gt; Ajan, çalışmanın yeterli olup olmadığını EVET veya HAYIR şeklinde yanıtlasın.
+&gt; En önemli beş sorunu öncelik sırasına göre belirlesin ve her biri için ölçülebilir bir düzeltme önerisi sunsun.
+&gt; Doğru yapılmış kısımları da açıklasın.
+&gt; Önce en önemli sorunu düzelt, yeniden görsel oluştur ve başka bir bağımsız ajana kontrol ettir.
+&gt; Onay alınana kadar süreci tekrarla.
+&gt; Tasarımla ilgili öznel kararlarda A ve B olarak etiketlenmiş iki seçeneği karşılaştırarak en iyisini seçtir.
+
+7. TESLİM EDİLECEKLER
+
+Bana aşağıdaki çıktıları sun:
+
+&gt; Onayım için potansiyel müşteri tablosu, örnek çalışmalar ve hazırlanmış e-postalar.
+&gt; Ödeme yapan her müşteri için yayınlanmış 3D tur bağlantısı.
+&gt; Her odanın görsellerini içeren bir sunum sayfası.
+&gt; Bağımsız kalite kontrol raporları.
+&gt; İnsan tarafından ayrıca kontrol edilmesi gereken konuların listesi.
+</code></pre>
+<h2>备注</h2>
+<p>这是商业获客加项目管理的角色提示词，不是室内建模指令。它要求代理：选定行业与地区，从公开网页找带平面图但没有可漫游 3D 的机构，先用图像或短视频做免费样例并等待你批准再发信，收款后再把平面写成数据、用 Blender/Python 搭主要空间、用 Three.js 做可漫游页面，并用独立评审代理按照片验收。文中还写明只使用公开页面，不要尝试绕过机器人保护。建模方法本身写得很薄。
+这是 Fable / 代理路线，不是 Codex 实测。</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-11-28（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
