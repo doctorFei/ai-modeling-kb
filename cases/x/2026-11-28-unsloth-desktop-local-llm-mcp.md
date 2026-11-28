@@ -19,6 +19,10 @@ tags:
 group: x
 slug: 2026-11-28-unsloth-desktop-local-llm-mcp
 timezone: Asia/Shanghai
+cover: preview/media/2026-11-28-unsloth-desktop-local-llm-mcp/cover.jpg
+images:
+  - preview/media/2026-11-28-unsloth-desktop-local-llm-mcp/cover.jpg
+video: preview/media/2026-11-28-unsloth-desktop-local-llm-mcp/video.mp4
 ---
 
 # 用 Unsloth Desktop 让本地模型经 MCP 操作 Blender / UE / Unity

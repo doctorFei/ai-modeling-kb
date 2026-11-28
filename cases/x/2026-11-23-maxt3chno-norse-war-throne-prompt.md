@@ -17,6 +17,10 @@ tags:
 group: x
 slug: 2026-11-23-maxt3chno-norse-war-throne-prompt
 timezone: Asia/Shanghai
+cover: preview/media/2026-11-23-maxt3chno-norse-war-throne-prompt/cover.jpg
+images:
+  - preview/media/2026-11-23-maxt3chno-norse-war-throne-prompt/cover.jpg
+video: preview/media/2026-11-23-maxt3chno-norse-war-throne-prompt/video.mp4
 ---
 
 # 北欧战王座：Blender MCP 从零自建的完整提示词

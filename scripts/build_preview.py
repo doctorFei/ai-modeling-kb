@@ -78,6 +78,69 @@ def date_label(item: dict) -> str:
     return ""
 
 
+def media_list(item: dict) -> list[str]:
+    images = item.get("images") or []
+    if isinstance(images, str):
+        images = [images]
+    images = [p for p in images if p]
+    cover = item.get("cover") or ""
+    if cover and cover not in images:
+        images = [cover, *images]
+    return images
+
+
+def site_media(path: str, prefix: str) -> str:
+    rel = path[len("preview/"):] if path.startswith("preview/") else path
+    return prefix + rel
+
+
+def card_media_html(item: dict) -> str:
+    cover = item.get("cover") or ""
+    if not cover:
+        label = GROUP_LABEL.get(item["group"], item["group"])
+        return f"""<div class="card-media card-media-empty">
+              <span class="ph-source">{html.escape(label)}</span>
+              <span class="ph-note">原帖未附结果图</span>
+            </div>"""
+    play = '<span class="card-play">有视频</span>' if item.get("video") else ""
+    return f"""<div class="card-media">
+              <img class="card-cover" src="{html.escape(site_media(cover, ""))}" alt="">
+              {play}
+            </div>"""
+
+
+def case_media_html(item: dict) -> str:
+    images = media_list(item)
+    video = item.get("video") or ""
+    src = item.get("source_url") or ""
+    if not images and not video:
+        link = f'<a href="{html.escape(src)}">打开原文</a>' if src else "打开原文"
+        return f'<p class="result-missing">这条原帖没有可放入页面的结果图。请{link}查看作者发布的内容。</p>'
+    gallery = ""
+    if images:
+        imgs = "".join(
+            f'<img src="{html.escape(site_media(p, "../"))}" alt="{html.escape(item["title"])}">'
+            for p in images
+        )
+        gallery = f'<div class="result-gallery">{imgs}</div>'
+    vid = ""
+    if video:
+        poster = f' poster="{html.escape(site_media(images[0], "../"))}"' if images else ""
+        vid = f"""<video class="result-video" controls playsinline preload="metadata"{poster}>
+            <source src="{html.escape(site_media(video, "../"))}" type="video/mp4">
+          </video>"""
+    author = item.get("author") or "原作者"
+    who = f'<a href="{html.escape(src)}">{html.escape(author)}</a>' if src else html.escape(author)
+    note = f"效果来自 {who} 的公开原帖。"
+    if video:
+        note += "页面里的视频是短预览，完整成片请打开原文。"
+    return f"""<figure class="result-media">
+        {gallery}
+        {vid}
+        <figcaption>{note}</figcaption>
+      </figure>"""
+
+
 def page_shell(title: str, main: str, extra_nav: str = "", is_home: bool = False) -> str:
     prefix = "" if is_home else "../"
     return f"""<!DOCTYPE html>
@@ -151,13 +214,16 @@ def build_home(items: list[dict]) -> str:
                data-group="{html.escape(it['group'])}"
                data-tags="{'|'.join(html.escape(t) for t in tags)}"
                data-hay="{html.escape(hay)}">
-              <div class="card-meta">
-                <span class="badge badge-{html.escape(it['group'])}">{html.escape(GROUP_LABEL[it['group']])}</span>
-                <span>{html.escape(date_label(it))}</span>
+              {card_media_html(it)}
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-{html.escape(it['group'])}">{html.escape(GROUP_LABEL[it['group']])}</span>
+                  <span>{html.escape(date_label(it))}</span>
+                </div>
+                <h3>{html.escape(it['title'])}</h3>
+                <p>{html.escape(it.get('summary') or '')}</p>
+                <div class="tags">{tag_html}</div>
               </div>
-              <h3>{html.escape(it['title'])}</h3>
-              <p>{html.escape(it.get('summary') or '')}</p>
-              <div class="tags">{tag_html}</div>
             </a>""")
         groups_html.append(f"""
         <section class="group" data-group="{html.escape(key)}">
@@ -250,6 +316,7 @@ def build_case(item: dict) -> str:
       </nav>
       <p class="eyebrow">{html.escape(GROUP_LABEL.get(item['group'], ''))} · {html.escape(date_label(item))}</p>
       <h1>{html.escape(item['title'])}</h1>
+      {case_media_html(item)}
       <p class="summary">{html.escape(item.get('summary') or '')}</p>
       <div class="case-actions">{''.join(actions)}</div>
       <div class="prose">
@@ -293,7 +360,7 @@ def write_readme(items: list[dict]) -> None:
 
 ## 怎么浏览
 
-- **推荐：** 用浏览器打开 [`preview/index.html`](preview/index.html)。首页会先用白话说明这个库是做什么的、收哪些内容、怎么复制提示词；下面用卡片按来源和主题列出案例，点进去即可阅读完整提示词或步骤，并一键复制。
+- **推荐：** 用浏览器打开 [`preview/index.html`](preview/index.html)。每张卡片上方是原帖效果图，下面是标题和一句话简介；原帖没有结果图的会标明。点进去可以看图，有视频的可以在页面里播放短预览，并复制提示词或步骤。
 - 也可以直接阅读本目录里的 Markdown。每篇都包含：标题、来源链接、作者、日期、一句话要点、可复制的提示词或关键步骤、适用场景和标签。
 - 案例库已经在这个 GitHub 仓库：[doctorFei/ai-modeling-kb](https://github.com/doctorFei/ai-modeling-kb)。本地阅读：用浏览器打开 [`preview/index.html`](preview/index.html)（可以直接双击该文件）。
 - 在线预览：<https://doctorfei.github.io/ai-modeling-kb/>（打开后就是 `preview/index.html`）。要等仓库 [Settings → Pages](https://github.com/doctorFei/ai-modeling-kb/settings/pages) 里把 Source 设为 **GitHub Actions**，并且 `.github/workflows/pages.yml` 在 `main` 上成功跑完，这个地址才会打开。
@@ -320,6 +387,7 @@ ai-modeling-kb/
   cases/other/              其他来源（本批未使用）
   references/               较长的衍生文档，例如成都沙盘 Codex 任务书
   preview/                  静态预览页（打开 index.html）
+  preview/media/            从原帖保存的封面、结果图和短视频
   scripts/build_preview.py  由案例 Markdown 重新生成预览页和本目录
 ```
 
@@ -363,6 +431,9 @@ def main() -> None:
             "collected": it.get("collected"),
             "summary": it.get("summary"),
             "tags": it.get("tags") or [],
+            "cover": it.get("cover") or "",
+            "images": media_list(it),
+            "video": it.get("video") or "",
             "markdown": it["rel"],
         }
         for it in items

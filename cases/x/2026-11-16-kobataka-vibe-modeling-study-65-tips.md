@@ -18,6 +18,13 @@ tags:
 group: x
 slug: 2026-11-16-kobataka-vibe-modeling-study-65-tips
 timezone: Asia/Shanghai
+cover: preview/media/2026-11-16-kobataka-vibe-modeling-study-65-tips/cover.jpg
+images:
+  - preview/media/2026-11-16-kobataka-vibe-modeling-study-65-tips/cover.jpg
+  - preview/media/2026-11-16-kobataka-vibe-modeling-study-65-tips/1.jpg
+  - preview/media/2026-11-16-kobataka-vibe-modeling-study-65-tips/2.jpg
+  - preview/media/2026-11-16-kobataka-vibe-modeling-study-65-tips/3.jpg
+video: preview/media/2026-11-16-kobataka-vibe-modeling-study-65-tips/video.mp4
 ---
 
 # Vibe Modeling vol.06：高层书房场景的 65 条工夫（方法摘要）

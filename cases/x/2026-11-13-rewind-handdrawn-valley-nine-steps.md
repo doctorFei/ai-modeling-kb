@@ -16,6 +16,10 @@ tags:
 group: x
 slug: 2026-11-13-rewind-handdrawn-valley-nine-steps
 timezone: Asia/Shanghai
+cover: preview/media/2026-11-13-rewind-handdrawn-valley-nine-steps/cover.jpg
+images:
+  - preview/media/2026-11-13-rewind-handdrawn-valley-nine-steps/cover.jpg
+video: preview/media/2026-11-13-rewind-handdrawn-valley-nine-steps/video.mp4
 ---
 
 # 把手绘动画电影风格山谷做成可步行的 3D 世界：九步

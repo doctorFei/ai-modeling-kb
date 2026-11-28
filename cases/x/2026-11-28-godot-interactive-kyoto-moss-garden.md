@@ -17,6 +17,10 @@ tags:
 group: x
 slug: 2026-11-28-godot-interactive-kyoto-moss-garden
 timezone: Asia/Shanghai
+cover: preview/media/2026-11-28-godot-interactive-kyoto-moss-garden/cover.jpg
+images:
+  - preview/media/2026-11-28-godot-interactive-kyoto-moss-garden/cover.jpg
+video: preview/media/2026-11-28-godot-interactive-kyoto-moss-garden/video.mp4
 ---
 
 # 在 Godot 里用代码生成可交互的京都苔庭

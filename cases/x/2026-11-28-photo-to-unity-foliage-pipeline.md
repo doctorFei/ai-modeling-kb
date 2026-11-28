@@ -18,6 +18,10 @@ tags:
 group: x
 slug: 2026-11-28-photo-to-unity-foliage-pipeline
 timezone: Asia/Shanghai
+cover: preview/media/2026-11-28-photo-to-unity-foliage-pipeline/cover.jpg
+images:
+  - preview/media/2026-11-28-photo-to-unity-foliage-pipeline/cover.jpg
+video: preview/media/2026-11-28-photo-to-unity-foliage-pipeline/video.mp4
 ---
 
 # 一张照片到 Unity 地形植物笔刷：照片 → 风格化 → 网格 → LOD → 笔刷

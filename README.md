@@ -6,7 +6,7 @@
 
 ## 怎么浏览
 
-- **推荐：** 用浏览器打开 [`preview/index.html`](preview/index.html)。首页会先用白话说明这个库是做什么的、收哪些内容、怎么复制提示词；下面用卡片按来源和主题列出案例，点进去即可阅读完整提示词或步骤，并一键复制。
+- **推荐：** 用浏览器打开 [`preview/index.html`](preview/index.html)。每张卡片上方是原帖效果图，下面是标题和一句话简介；原帖没有结果图的会标明。点进去可以看图，有视频的可以在页面里播放短预览，并复制提示词或步骤。
 - 也可以直接阅读本目录里的 Markdown。每篇都包含：标题、来源链接、作者、日期、一句话要点、可复制的提示词或关键步骤、适用场景和标签。
 - 案例库已经在这个 GitHub 仓库：[doctorFei/ai-modeling-kb](https://github.com/doctorFei/ai-modeling-kb)。本地阅读：用浏览器打开 [`preview/index.html`](preview/index.html)（可以直接双击该文件）。
 - 在线预览：<https://doctorfei.github.io/ai-modeling-kb/>（打开后就是 `preview/index.html`）。要等仓库 [Settings → Pages](https://github.com/doctorFei/ai-modeling-kb/settings/pages) 里把 Source 设为 **GitHub Actions**，并且 `.github/workflows/pages.yml` 在 `main` 上成功跑完，这个地址才会打开。
@@ -106,6 +106,7 @@ ai-modeling-kb/
   cases/other/              其他来源（本批未使用）
   references/               较长的衍生文档，例如成都沙盘 Codex 任务书
   preview/                  静态预览页（打开 index.html）
+  preview/media/            从原帖保存的封面、结果图和短视频
   scripts/build_preview.py  由案例 Markdown 重新生成预览页和本目录
 ```
 

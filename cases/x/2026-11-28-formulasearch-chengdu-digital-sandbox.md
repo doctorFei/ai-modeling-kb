@@ -19,6 +19,10 @@ tags:
 group: x
 slug: 2026-11-28-formulasearch-chengdu-digital-sandbox
 timezone: Asia/Shanghai
+cover: preview/media/2026-11-28-formulasearch-chengdu-digital-sandbox/cover.jpg
+images:
+  - preview/media/2026-11-28-formulasearch-chengdu-digital-sandbox/cover.jpg
+video: preview/media/2026-11-28-formulasearch-chengdu-digital-sandbox/video.mp4
 ---
 
 # 用公开地理数据复刻成都中心城区数字孪生沙盘（公开流程 + Codex 任务书）
