@@ -296,7 +296,7 @@ def write_readme(items: list[dict]) -> None:
 - **推荐：** 用浏览器打开 [`preview/index.html`](preview/index.html)。首页会先用白话说明这个库是做什么的、收哪些内容、怎么复制提示词；下面用卡片按来源和主题列出案例，点进去即可阅读完整提示词或步骤，并一键复制。
 - 也可以直接阅读本目录里的 Markdown。每篇都包含：标题、来源链接、作者、日期、一句话要点、可复制的提示词或关键步骤、适用场景和标签。
 - 案例库已经在这个 GitHub 仓库：[doctorFei/ai-modeling-kb](https://github.com/doctorFei/ai-modeling-kb)。本地阅读：用浏览器打开 [`preview/index.html`](preview/index.html)（可以直接双击该文件）。
-- 在线预览需要稍后手动打开 GitHub Pages：仓库 Settings → Pages，Source 选 Deploy from a branch，Branch 选 `main`，文件夹选 `/preview`，保存后站点为 `https://doctorfei.github.io/ai-modeling-kb/`。这次提交时当前环境没有 Pages 管理权限，所以还没有代为打开。另外，GitHub 的分支发布目前只接受文件夹 `/` 或 `/docs`，设置页里如果没有 `preview/`，选 `/` 后从 `https://doctorfei.github.io/ai-modeling-kb/preview/` 进入；若要让站点根目录就是 `preview/` 的内容，把 Source 改成 GitHub Actions，用 workflow 把 `preview` 目录上传为站点根。
+- 在线预览：<https://doctorfei.github.io/ai-modeling-kb/>（打开后就是 `preview/index.html`）。要等仓库 [Settings → Pages](https://github.com/doctorFei/ai-modeling-kb/settings/pages) 里把 Source 设为 **GitHub Actions**，并且 `.github/workflows/pages.yml` 在 `main` 上成功跑完，这个地址才会打开。
 
 ## 收录标准
 
