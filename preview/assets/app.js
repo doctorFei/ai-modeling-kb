@@ -61,7 +61,7 @@
     const search = qs("[data-search]");
     const pills = qsa("[data-filter]");
     const cards = qsa("[data-card]");
-    const groups = qsa("[data-group]");
+    const groups = qsa("section.group[data-group]");
     const empty = qs("[data-empty]");
     if (!cards.length) return;
 
