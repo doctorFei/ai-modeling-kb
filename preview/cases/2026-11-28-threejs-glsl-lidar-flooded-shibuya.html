@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>纯 Three.js + GLSL 做「被 LiDAR 扫描出来的淹水涩谷」，四条可抄经验 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>纯 Three.js + GLSL 做「被 LiDAR 扫描出来的淹水涩谷」，四条可抄经验</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-11-28 发布</p>
+      <h1>纯 Three.js + GLSL 做「被 LiDAR 扫描出来的淹水涩谷」，四条可抄经验</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://x.com/screenest_ai/status/2126584376364614123">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">用 Gemini 4 Neon 一次生成，无 Blender、无 UE、无外部资产：45 秒实时场景，扫描波把 12 万点云变成被雨水浸泡、植物蔓延的东京。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/screenest_ai/status/2126584376364614123" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/screenest_ai/status/2126584376364614123">原帖</a></li>
+<li><strong>作者：</strong> Tiger（@screenest_ai）</li>
+<li><strong>发布日期：</strong> 2026-11-28（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-11-28（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 建模帖助手「今晚整理｜2026-11-28」第 3 条</li>
+<li><strong>适用场景：</strong> 浏览器里的城市场景、程序化材质和镜头。</li>
+<li><strong>标签：</strong> <code>Three.js</code> · <code>GLSL</code> · <code>场景</code> · <code>程序化</code> · <code>着色器</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>整理里没有给出那句提示词的原文，本库不编造提示词。下面只收录整理里已有的流程和四条经验。</p>
+<p>用 Gemini 4 Neon 一次生成，无 Blender、无 UE、无外部资产：45 秒实时场景，扫描波把 12 万点云变成被雨水浸泡、植物蔓延的东京。</p>
+<pre><code class="language-text">流程：
+一句提示词出完整三幕、着色器、贴图、音频和自动 lookdev。
+再补「加相机运动」，得到倾斜 FPV 航线 + WASD 自由飞。
+再补「录给 X」，用 Puppeteer + FFmpeg 锁帧导出。
+
+四条经验：
+1. 用场景内镜头增加真实感：无人机 FPV HUD、轻微桶形畸变、边缘色差、高 ISO 颗粒和扫描线，能让干净几何看起来像实拍。
+2. 用 `onBeforeCompile` 把效果注入 PBR：不要从零写光照，挂上 Three.js 的 `MeshStandardMaterial`，阴影、粗糙度、雾和实例化都能留着，再用同一个扫描波 uniform 在线框/点云和真实感之间过渡。
+3. 用 Canvas2D 做四通道程序化贴图（Albedo / Roughness / Bump / Emissive），并用实例化多叶片簇代替球形叶子，避免一看就是 low-poly。
+4. 不要屏幕录制 WebGL：暴露 `?capture=1`，按帧推进时间线，用无头 Chrome 把 1080p 截图送进 FFmpeg（H.264）做确定性导出。
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>一次生成用的那句提示词不在本次整理里。打开原帖才能核对原文，本库没有补写。</li>
+<li>本条仍可照着做的部分，是上面的三步流程和四条经验。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-11-28（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

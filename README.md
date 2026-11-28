@@ -17,16 +17,19 @@
 
 不收：纯效果展示、空泛推荐、没有方法说明的帖子、广告。提示词若没有在整理记录或原文中出现，本库不会编造。
 
-## 目录（首批 23 条）
+## 目录（首批 26 条）
 
 收录日期以 Asia/Shanghai 为准。下面每条都带标题、来源、日期和一句话要点。
 
 
-### X（原 Twitter）（20）
+### X（原 Twitter）（23）
 
 - [13 个免费仓库：按「进引擎 / 图转 3D / 绑骨 / 做世界 / 上线」分组](cases/x/2026-11-28-thirteen-opensource-3d-game-repos.md)  
   来源：Flandermaxx（@Flandermaxx） · [原帖](https://x.com/Flandermaxx/status/2126395361304748284) · 2026-11-28（Asia/Shanghai）  
   把 13 个开源仓库按引擎控制、图生 3D、绑骨、世界生成和上线分组，作为免费工具地图。
+- [Blender 分件建模，交给 Codex 做成可点击的 Three.js 数字孪生](cases/x/2026-11-28-blender-codex-threejs-digital-twin.md)  
+  来源：UMORA（@umorakk） · [原帖](https://x.com/umorakk/status/2126630161428668872) · 2026-11-28（Asia/Shanghai）  
+  把一台机器的 Blender 模型做成可交互孪生：点击电机相机会飞过去，过热会变红并给出原因。
 - [一张照片到 Unity 地形植物笔刷：照片 → 风格化 → 网格 → LOD → 笔刷](cases/x/2026-11-28-photo-to-unity-foliage-pipeline.md)  
   来源：bussy poy（@bussypoyx） · [转述帖](https://x.com/bussypoyx/status/2126459215975715233) · 2026-11-28（Asia/Shanghai）  
   转述 r/TopologyAI 上的流程：用一张照片做出可刷到 Unity 地形上的游戏植物，并说明可换成蘑菇、珊瑚等配方。
@@ -39,6 +42,9 @@
 - [参考图 + Blender Python：分件建模、先查碰撞再动关节的机械体管线](cases/x/2026-11-28-part-based-mechanical-rig-pipeline.md)  
   来源：谁是藏镜人（@VedaAI00） · [转述帖](https://x.com/VedaAI00/status/2126510000302645562) · 2026-11-28（Asia/Shanghai）  
   转述用 Claude 在 Blender 里为多足液压机械体分件建模、绑骨和做动画，关节用 0–1 参数驱动，每步运动前做防碰撞检测。
+- [参考视频拆街，再在 Blender 里灰盒铺街、只精做英雄资产](cases/x/2026-11-28-gemini-blender-mcp-greybox-hero-street.md)  
+  来源：PEEP（@0xpeepai） · [原帖](https://x.com/0xpeepai/status/2126629425483567497) · 2026-11-28（Asia/Shanghai）  
+  Gemini 4 Neon 看了一段参考视频，在 Blender 里重建雨夜东京巷：寿司店招牌、饺子店、外卖车、积水里的霓虹倒影。
 - [在 Godot 里用代码生成可交互的京都苔庭](cases/x/2026-11-28-godot-interactive-kyoto-moss-garden.md)  
   来源：Vexo（@Vexo200） · [原帖](https://x.com/Vexo200/status/2126369030248243423) · 2026-11-28（Asia/Shanghai）  
   Gemini 4 Carbon 把整座园子写成代码，踏石、石墙、茶室和水面都用 GDScript 与着色器完成，并让画线和走完路径去驱动场景变化。
@@ -54,6 +60,9 @@
 - [用公开地理数据复刻成都中心城区数字孪生沙盘（公开流程 + Codex 任务书）](cases/x/2026-11-28-formulasearch-chengdu-digital-sandbox.md)  
   来源：阿哲Phil（@Formulasearch） · [原帖](https://x.com/Formulasearch/status/2125505245614891124) · 2026-11-28（Asia/Shanghai）  
   原作是 Fable + Opus / Astra 的公开城市沙盘流程：拉公开地理数据、校准楼高、搭白膜、精做地标、夜景和交互。源码和原文提示词未公开；X 助手据此写了一份分阶段 Codex 任务书。
+- [纯 Three.js + GLSL 做「被 LiDAR 扫描出来的淹水涩谷」，四条可抄经验](cases/x/2026-11-28-threejs-glsl-lidar-flooded-shibuya.md)  
+  来源：Tiger（@screenest_ai） · [原帖](https://x.com/screenest_ai/status/2126584376364614123) · 2026-11-28（Asia/Shanghai）  
+  用 Gemini 4 Neon 一次生成，无 Blender、无 UE、无外部资产：45 秒实时场景，扫描波把 12 万点云变成被雨水浸泡、植物蔓延的东京。
 - [北欧战王座：Blender MCP 从零自建的完整提示词](cases/x/2026-11-23-maxt3chno-norse-war-throne-prompt.md)  
   来源：Max（@maxt3chno） · [作者回复（提示词原文）](https://x.com/maxt3chno/status/2124625701697368556) · 2026-11-23（Asia/Shanghai）  
   一条可直接粘贴的英文提示词：空场景起步、只走 Blender MCP、禁止外部资产和参考图，做约 2.2–2.8 米高的黑暗奇幻王座，并用面数与多角度渲染验收。
