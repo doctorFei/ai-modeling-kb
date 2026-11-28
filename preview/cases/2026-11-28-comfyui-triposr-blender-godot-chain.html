@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>概念图到上架：ComfyUI → TripoSR → Blender → Godot 的开源链 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>概念图到上架：ComfyUI → TripoSR → Blender → Godot 的开源链</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-11-28 发布</p>
+      <h1>概念图到上架：ComfyUI → TripoSR → Blender → Godot 的开源链</h1>
+      <p class="summary">用 10 个开源工具串起「概念图转 3D、修模绑骨、搭玩法、配音、优化」的一人游戏链，并写了每个工具的第一步。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/octopusaia/status/2126392558431723633" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/octopusaia/status/2126392558431723633">原帖</a></li>
+<li><strong>作者：</strong> 章鱼爪铺（@octopusaia）</li>
+<li><strong>发布日期：</strong> 2026-11-28（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-11-28（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 建模帖助手「可复用 3D 建模帖整理｜2026-11-28」第 4 条</li>
+<li><strong>适用场景：</strong> 独立游戏从概念图到可玩原型的工具选型；3D 段可作为「图生 3D 后再进 Blender 修」的参考。</li>
+<li><strong>标签：</strong> <code>ComfyUI</code> · <code>TripoSR</code> · <code>Blender</code> · <code>Godot</code> · <code>工具链</code> · <code>独立游戏</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>原帖没有给出可直接粘贴的建模提示词，但把整条链和每个工具的「第一步」写清楚了。下面按原文整理。</p>
+<h3>整条链（6 步）</h3>
+<p>概念图（ComfyUI）→ 转 3D（TripoSR）→ 修模绑骨（Blender）→ 搭玩法（Godot）→ 配音（OpenVoice / RVC）→ 最后优化（Antigravity）。</p>
+<p>声音和交互可以并行：Whisper 做语音控制，Stable Baselines3 和 Unity ML-Agents 训练 NPC。作者提到用 Antigravity + Opus 5.5 做过优化。</p>
+<h3>10 个开源工具与第一步</h3>
+<ol>
+<li><strong>Godot</strong>（MIT）— 游戏引擎。第一步：在 http://godotengine.org 下载编辑器，新建项目，选 2D 或 3D，语言默认 GDScript。仓库：https://github.com/godotengine/godot</li>
+<li><strong>Ren'Py</strong> — 视觉小说 / 互动剧情。第一步：在 http://renpy.org 创建新工程，剧本是带缩进的纯文本。仓库：https://github.com/renpy/renpy</li>
+<li><strong>ComfyUI</strong>（GPL-3.0）— AI 游戏美术，可批量出图。第一步：GitHub 下整合包，浏览器打开 <code>127.0.0.1:8188</code>，先跑通自带的文生图基础工作流，出一张角色概念图。仓库：https://github.com/Comfy-Org/ComfyUI</li>
+<li><strong>TripoSR</strong>（MIT）— 一张图生成 3D 模型。第一步：先看仓库在线演示，传一张 ComfyUI 刚出的概念图，满意再装本地版。仓库：https://github.com/VAST-AI-Research/TripoSR</li>
+<li><strong>Blender</strong> — 修模型、绑骨骼、做动画。第一步：把 TripoSR 导出的模型拖进来，先修穿帮，再绑骨骼做几个基础动作。仓库：https://github.com/blender/blender</li>
+<li><strong>OpenVoice</strong>（MIT）— 克隆声音、控制语气。第一步：按 README 建环境，准备几秒参考音频，先克隆第一个角色的声音。仓库：https://github.com/myshell-ai/OpenVoice</li>
+<li><strong>RVC</strong>（MIT）— 把自己的录音转成目标音色。第一步：下载整合包，录一段自己的声音，选预训练模型先转一句。仓库：https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI</li>
+<li><strong>Whisper</strong>（MIT）— 语音识别 / 语音控制。第一步：<code>pip install -U openai-whisper</code>，再跑 <code>whisper 录音.mp3 --model base --language zh</code>。仓库：https://github.com/openai/whisper</li>
+<li><strong>Stable Baselines3</strong>（MIT）— 强化学习训练游戏 AI。第一步：<code>pip install stable-baselines3</code>，先跑通仓库示例再套到自己的玩法。仓库：https://github.com/DLR-RM/stable-baselines3</li>
+<li><strong>Unity ML-Agents</strong> — 训练 NPC。第一步：用 Package Manager 安装 ml-agents，按官方示例先让一个 NPC 学会走路。仓库：https://github.com/Unity-Technologies/ml-agents</li>
+</ol>
+<h3>作者的三个提醒</h3>
+<ol>
+<li>导出成微信小游戏之前，先在真机上把整条链路跑通。</li>
+<li>声音克隆要用自己的声音，或拿到授权的声音。</li>
+<li>若做内购，要提前了解版号等相关政策。</li>
+</ol>
+<p>作者还强调：先跑通一个小游戏到上线，不要等完美再上线。</p>
+<h2>备注</h2>
+<ul>
+<li>原帖是工具链导览，不是某一场景的逐步建模教程。星标数字会过时，以各仓库当时页面为准。</li>
+<li>配音、语音克隆涉及授权与法律问题，使用时需自行遵守。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-11-28（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

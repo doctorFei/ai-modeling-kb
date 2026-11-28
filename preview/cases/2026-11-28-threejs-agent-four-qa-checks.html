@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>别让 Claude Code 在 Three.js 游戏里「假装修好了」：四项验收 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>别让 Claude Code 在 Three.js 游戏里「假装修好了」：四项验收</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-11-28 发布</p>
+      <h1>别让 Claude Code 在 Three.js 游戏里「假装修好了」：四项验收</h1>
+      <p class="summary">Playwright 读到的页面树里，Three.js 游戏往往只是一个 canvas。作者要求每次改动必须同时通过截图、数字、控制台和真正走路这 4 项检查。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/bonsaixbt/status/2126442906215153968" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/bonsaixbt/status/2126442906215153968">原帖</a></li>
+<li><strong>作者：</strong> Bonsai（@bonsaixbt）</li>
+<li><strong>发布日期：</strong> 2026-11-28（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-11-28（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 建模帖助手「可复用 3D 建模帖整理｜2026-11-28」第 8 条</li>
+<li><strong>适用场景：</strong> 用 Codex / Claude 写 Three.js 或浏览器 3D 游戏时的自动验收；可把这 4 条写进 Agent 的完成条件。</li>
+<li><strong>标签：</strong> <code>Three.js</code> · <code>验收</code> · <code>Claude Code</code> · <code>Codex</code> · <code>Playwright</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>作者的问题：用 Playwright MCP 检查页面时，Three.js 游戏在页面树里往往只是一个 <code>canvas</code>，模型可能把「角色出生在地下」也标成已修复。</p>
+<p>改完必须同时做这 4 件事（按原文）：</p>
+<ol>
+<li><strong>look：</strong> 每次改动后 <code>browser_take_screenshot</code>，看真实像素，不要只看页面树。</li>
+<li><strong>read：</strong> 把英雄位置、当前动画、帧率放进 <code>window.__game</code>，用 <code>browser_evaluate</code> 读数字。</li>
+<li><strong>check：</strong> 看 <code>browser_console_messages</code>，模型文件损坏往往先出现在控制台。</li>
+<li><strong>move：</strong> <code>press_key</code> 只是点一下按键，要另加 <code>walk()</code> 才能测走路。</li>
+</ol>
+<p>规则：截图、数字、控制台三者一致，才能进入下一处修改。</p>
+<h2>备注</h2>
+<ul>
+<li>作者写道 CLAUDE.md 和提示词在回复里，但 X 建模帖助手在公开线程中没有找到这份回复，因此本库目前只能收录上面 4 条验收标准，不编造缺失的 CLAUDE.md。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-11-28（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>用公开地理数据复刻成都中心城区数字孪生沙盘（公开流程 + Codex 任务书） · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>用公开地理数据复刻成都中心城区数字孪生沙盘（公开流程 + Codex 任务书）</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-11-28 收录</p>
+      <h1>用公开地理数据复刻成都中心城区数字孪生沙盘（公开流程 + Codex 任务书）</h1>
+      <p class="summary">原作是 Fable + Opus / Astra 的公开城市沙盘流程：拉公开地理数据、校准楼高、搭白膜、精做地标、夜景和交互。源码和原文提示词未公开；X 助手据此写了一份分阶段 Codex 任务书。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/Formulasearch/status/2125505245614891124" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/Formulasearch/status/2125505245614891124">原帖</a></li>
+<li><strong>相关链接：</strong> <a href="https://digital-twin-sandbox.pages.dev/">在线演示（需 WebGL 2，作者建议用电脑）</a></li>
+<li><strong>相关链接：</strong> <a href="../../references/chengdu-codex-brief.md">本库收录的 Codex 总任务书</a></li>
+<li><strong>作者：</strong> 阿哲Phil（@Formulasearch）</li>
+<li><strong>发布日期：</strong> 未在整理记录中核对</li>
+<li><strong>收录日期：</strong> 2026-11-28（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 助手根据公开流程整理，并写成可粘贴给 Codex 的总任务书</li>
+<li><strong>适用场景：</strong> 城市白膜、数字沙盘、地标级场景：先用真实路网和轮廓搭底座，地标单独精做，一次只改一件，并用同一帧新旧对照验收。不要指望一条提示得到原作成品。</li>
+<li><strong>标签：</strong> <code>城市生成</code> · <code>数字沙盘</code> · <code>Three.js</code> · <code>Codex</code> · <code>白膜</code> · <code>地理数据</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>X 助手核对后写明：<strong>原作者没有公开源码、原文提示词或楼高校准公式</strong>。原作是 Fable 编排、Opus + Astra 调研建模，不是 Codex 实测。可以跟做的是同一条公开流水线，而不是把演示包当成开源工程拷走。</p>
+<p>公开流程（据 X 助手整理）：</p>
+<ol>
+<li>拉公开地理数据（任务书指定需遵守 OSM、CMAB、CNBH-10m 等许可与署名）。</li>
+<li>校准楼高，并为每一栋楼标记高度来源，禁止编造缺失楼高。</li>
+<li>先搭白膜底座，通过验收后再精做地标。</li>
+<li>建构件库，补贴图和夜景。</li>
+<li>再做交互与验收。普通楼靠程序挤出；地标单独精做。一次只改一件，并用同一帧新旧对照验收。</li>
+</ol>
+<p>任务书里写明的几条硬约束（摘录，不是原作者提示词）：</p>
+<ul>
+<li>参考演示必须反复对照：https://digital-twin-sandbox.pages.dev/</li>
+<li>坐标系：局部米制，1 个场景单位 = 10 米，原点在天府广场附近；核心区 bbox 先用 <code>30.632, 104.02, 30.692, 104.105</code></li>
+<li>技术栈按原作公开方案：Python + Node.js 处理数据，Three.js 渲染，打成可离线打开的静态包，并用无头浏览器自动出图做回归</li>
+<li>预计墙钟 40 到 60 小时，分阶段落盘和验收，不要为赶工跳过校准、地标审查、夜景检查或截图回归</li>
+</ul>
+<p>完整、可整份粘贴给 Codex 的任务书见本库 <a href="../../references/chengdu-codex-brief.md"><code>references/chengdu-codex-brief.md</code></a>。那是助手根据公开流程写的衍生文档，文首已注明这一点。</p>
+<h2>备注</h2>
+<ul>
+<li>效果标准是对照参考演示做功能与观感验收，不是像素级或网格级一模一样。</li>
+<li>不要把评论区其他人的仓库当成原作源码。</li>
+<li>原帖精确发布时间在本批未再核对，请以原帖页面为准。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-11-28（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
