@@ -26,7 +26,7 @@
       <div class="wrap">
         <p class="eyebrow">提示词与流程 · 首批整理</p>
         <h1>把能复用的建模方法，放在一起慢慢看。</h1>
-        <p class="lead">这是一个 AI 建模案例和知识库，专门收录带详细提示词或完整制作流程的 3D / AI 建模案例。来源是已经整理过的 X 帖、知乎文章和相关公开长文。每条都写明原作者和出处，方便你对照原文学习，把步骤或提示词复制到自己的 Codex、Claude 或 Blender 工作里。</p>
+        <p class="lead">这是一个 AI 建模案例和知识库，专门收录带详细提示词或完整制作流程的 3D / AI 建模案例。来源是已经整理过的 X 帖、知乎文章、B站视频和相关公开长文。每条都写明原作者和出处，方便你对照原文学习，把步骤或提示词复制到自己的 Codex、Claude 或 Blender 工作里。</p>
       </div>
     </section>
 
@@ -48,7 +48,7 @@
           </article>
           <article class="how-card">
             <h3>以后怎么更新</h3>
-            <p>X 建模帖助手和知乎助手还会按例行继续整理。新的达标案例会写成同样格式的 Markdown，再重新生成这个预览页。案例库已放在 GitHub 仓库 doctorFei/ai-modeling-kb。</p>
+            <p>X 建模帖助手、知乎助手和 B站视频分析助手还会按例行继续整理。新的达标案例会写成同样格式的 Markdown，再重新生成这个预览页。案例库已放在 GitHub 仓库 doctorFei/ai-modeling-kb。</p>
           </article>
         </div>
       </div>
@@ -57,13 +57,14 @@
     <section class="catalog" id="catalog">
       <div class="wrap">
         <h2>案例目录</h2>
-        <p>当前共 29 条：X 23 条，知乎 6 条。按发布或收录日期排列，新的在前。</p>
+        <p>当前共 31 条：X 23 条，知乎 6 条，B站 2 条。按发布或收录日期排列，新的在前。</p>
         <div class="toolbar">
           <input class="search" type="search" data-search placeholder="搜索标题、作者、要点或标签">
           <div class="pills" aria-label="按来源筛选">
             <button type="button" class="pill is-on" data-filter-kind="source" data-filter="all">全部来源</button>
             <button type="button" class="pill" data-filter-kind="source" data-filter="x">X</button>
             <button type="button" class="pill" data-filter-kind="source" data-filter="zhihu">知乎</button>
+            <button type="button" class="pill" data-filter-kind="source" data-filter="bilibili">B站</button>
           </div>
         </div>
         <div class="pills" aria-label="按主题筛选">
@@ -630,6 +631,50 @@
                 <h3>用 Codex 和社区版 Blender MCP 分三轮建一座 3D 城堡</h3>
                 <p>Codex 用 uvx blender-mcp 的绝对路径连上社区版 Blender MCP，先做只读检查，再分三轮搭城堡、补内院，并用两台相机按当前可用的 Eevee 出图。</p>
                 <div class="tags"><span class="tag">Blender</span><span class="tag">Blender MCP</span><span class="tag">Codex</span><span class="tag">建筑</span><span class="tag">提示词</span><span class="tag">验收</span></div>
+              </div>
+            </a>
+          </div>
+        </section>
+        <section class="group" data-group="bilibili">
+          <h3 class="group-title">B站 <span>2 条</span></h3>
+          <div class="cards">
+            
+            <a class="card" href="cases/2026-11-20-bendannrenzhe-gemini-tripo-blender-mcp-character.html"
+               data-card
+               data-group="bilibili"
+               data-tags="Gemini|Tripo|Blender|Blender MCP|角色|VRM"
+               data-hay="从设定图做到可动 3d 角色：gemini 4 neon + tripo + blender mcp 从设定图做到可动角色：gemini 4 neon 负责推理，tripo 出分割网格和人形骨架，blender 分组上色、转移权重并接回定稿长发，再用同一份 vrm 检查表情和动作。 笨蛋忍者 gemini tripo blender blender mcp 角色 vrm 把角色设定图做成可动 3d 角色：立绘定配色和四视图，拆头身准备多方向候选，tripo 分割网格并确认人形骨架，再在 blender 里分组上色、转移权重、换回定稿长发并检查 vrm。">
+              <div class="card-media card-media-empty">
+              <span class="ph-source">B站</span>
+              <span class="ph-note">原帖未附结果图</span>
+            </div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-bilibili">B站</span>
+                  <span>2026-11-20 发布</span>
+                </div>
+                <h3>从设定图做到可动 3D 角色：Gemini 4 Neon + Tripo + Blender MCP</h3>
+                <p>从设定图做到可动角色：Gemini 4 Neon 负责推理，Tripo 出分割网格和人形骨架，Blender 分组上色、转移权重并接回定稿长发，再用同一份 VRM 检查表情和动作。</p>
+                <div class="tags"><span class="tag">Gemini</span><span class="tag">Tripo</span><span class="tag">Blender</span><span class="tag">Blender MCP</span><span class="tag">角色</span><span class="tag">VRM</span></div>
+              </div>
+            </a>
+            <a class="card" href="cases/2026-11-19-jijikaiwen-forge3d-codex-skill.html"
+               data-card
+               data-group="bilibili"
+               data-tags="Forge3d|Codex|Blender|Blockbench|提示词"
+               data-hay="一张原画做成可编辑 3d 模型：forge3d（codex skill） 用开源的 forge3d codex skill，把正侧背三视图或机甲原画做成可编辑的 blender 模型或 blockbench 方块模型；安装、起始提示词和五步分件路径抄自置顶评论与仓库说明。 究极凯文 forge3d codex blender blockbench 提示词 有正侧背三视图或机甲设定图时，把 forge3d 装成 codex skill，按参考测量、列部件、blockout、反复分件，再交付可编辑的 .blend 或 .bbmodel。复杂任务优先 gpt-6.2-astra 主控、gpt-6.2-sol 分件。">
+              <div class="card-media card-media-empty">
+              <span class="ph-source">B站</span>
+              <span class="ph-note">原帖未附结果图</span>
+            </div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-bilibili">B站</span>
+                  <span>2026-11-19 发布</span>
+                </div>
+                <h3>一张原画做成可编辑 3D 模型：Forge3d（Codex Skill）</h3>
+                <p>用开源的 Forge3d Codex Skill，把正侧背三视图或机甲原画做成可编辑的 Blender 模型或 Blockbench 方块模型；安装、起始提示词和五步分件路径抄自置顶评论与仓库说明。</p>
+                <div class="tags"><span class="tag">Forge3d</span><span class="tag">Codex</span><span class="tag">Blender</span><span class="tag">Blockbench</span><span class="tag">提示词</span></div>
               </div>
             </a>
           </div>

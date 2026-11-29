@@ -1,6 +1,6 @@
 # AI 建模案例库
 
-这是王鹏飞的 AI 建模提示词与流程案例库。它把已经在 X、知乎等处整理过的、**带详细提示词或完整制作流程**的 3D / AI 建模案例，写成统一的 Markdown，并配一个方便阅读的预览页。
+这是王鹏飞的 AI 建模提示词与流程案例库。它把已经在 X、知乎、B站等处整理过的、**带详细提示词或完整制作流程**的 3D / AI 建模案例，写成统一的 Markdown，并配一个方便阅读的预览页。
 
 案例都注明原作者和出处，**不是本库作者的原创作品**。完整原文以源链接为准。
 
@@ -17,7 +17,7 @@
 
 不收：纯效果展示、空泛推荐、没有方法说明的帖子、广告。提示词若没有在整理记录或原文中出现，本库不会编造。
 
-## 目录（首批 29 条）
+## 目录（首批 31 条）
 
 收录日期以 Asia/Shanghai 为准。下面每条都带标题、来源、日期和一句话要点。
 
@@ -113,6 +113,14 @@
 - [用 Codex 和社区版 Blender MCP 分三轮建一座 3D 城堡](cases/zhihu/2026-11-29-shizhen-codex-blender-mcp-castle.md)  
   来源：石臻说AI · [知乎专栏原文](https://zhuanlan.zhihu.com/p/2061810201972454882) · 2026-07-18（Asia/Shanghai）  
   Codex 用 uvx blender-mcp 的绝对路径连上社区版 Blender MCP，先做只读检查，再分三轮搭城堡、补内院，并用两台相机按当前可用的 Eevee 出图。
+### B站（2）
+
+- [从设定图做到可动 3D 角色：Gemini 4 Neon + Tripo + Blender MCP](cases/bilibili/2026-11-20-bendannrenzhe-gemini-tripo-blender-mcp-character.md)  
+  来源：笨蛋忍者 · [B站视频](https://www.bilibili.com/video/BV1AsyszuEBc/) · 2026-11-20（Asia/Shanghai）  
+  从设定图做到可动角色：Gemini 4 Neon 负责推理，Tripo 出分割网格和人形骨架，Blender 分组上色、转移权重并接回定稿长发，再用同一份 VRM 检查表情和动作。
+- [一张原画做成可编辑 3D 模型：Forge3d（Codex Skill）](cases/bilibili/2026-11-19-jijikaiwen-forge3d-codex-skill.md)  
+  来源：究极凯文 · [B站视频](https://www.bilibili.com/video/BV1JUs86EESC/) · 2026-11-19（Asia/Shanghai）  
+  用开源的 Forge3d Codex Skill，把正侧背三视图或机甲原画做成可编辑的 Blender 模型或 Blockbench 方块模型；安装、起始提示词和五步分件路径抄自置顶评论与仓库说明。
 
 ## 目录结构
 
@@ -121,6 +129,7 @@ ai-modeling-kb/
   README.md                 本说明与目录
   cases/x/                  来自 X 建模帖助手、X 助手整理的案例
   cases/zhihu/              来自知乎助手整理的案例
+  cases/bilibili/           来自 B站视频分析助手整理的案例
   cases/other/              其他来源（本批未使用）
   references/               较长的衍生文档，例如成都沙盘 Codex 任务书
   preview/                  静态预览页（打开 index.html）
@@ -134,7 +143,7 @@ ai-modeling-kb/
 
 1. 把新的达标案例写成与现有文件相同的 Markdown（含 YAML 头信息）。
 2. 在本目录运行 `scripts/build_preview.py`（需要 PyYAML 与 Markdown），更新预览页和本 README 目录。
-3. X 建模帖助手的例行整理大约在每天 21:00（Asia/Shanghai）；知乎助手大约在每天 09:00（Asia/Shanghai）。例行交付后，再按同一标准把新案例补进来。
+3. X 建模帖助手的例行整理大约在每天 21:00（Asia/Shanghai）；知乎助手大约在每天 09:00（Asia/Shanghai）；B站视频分析助手的每日整理大约在每天 19:00（Asia/Shanghai）。例行交付后，再按同一标准把新案例补进来。
 
 ## 本批缺口
 
@@ -142,3 +151,4 @@ ai-modeling-kb/
 - X 建模帖助手已交付 2026-11-28 的首份整理。其中第 9 条（scenario-labs/skills 导览）被明确写成「不是逐步建模教程」，本批未收入。第 8 条作者声称 CLAUDE.md 在回复里，公开线程中未找到，故只保留已核对的 4 条验收标准。
 - X 助手还有多篇每日「Codex 与 3D 好文精选」（例如神社参道、医院院区、霓虹夜市等）。这些篇目在对话里主要是导读，完整提示词或逐步原文多数仍在站外文章中，本批优先收入了已经抄出原文或步骤的案例，避免写成只有链接的空页。
 - 书斋案例（[X 分享帖](https://x.com/shion_takk/status/2122269101586526213)）收录了已整理的方法要点；完整 65 条工夫仍以 [note 原文](https://note.com/its_kobataka/n/n67bb2f8c9ce4) 为准，本库没有逐条重抄。
+- B站视频分析助手 2026-11-29 收了 2 条。Forge3d 那条的方法来自作者仓库的 README 与 SKILL，不是从 38 秒效果短片还原的步骤。笨蛋忍者那条只抄了简介可见部分；02:45 段落后仍有「展开更多」，其后章节可能未抄全，没有补写。
