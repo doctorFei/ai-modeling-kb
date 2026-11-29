@@ -594,5 +594,71 @@
     "images": [],
     "video": "",
     "markdown": "cases/zhihu/2026-11-28-kazike-gpt6-astra-blender-qiniandian.md"
+  },
+  {
+    "slug": "2026-11-29-jackcui-mimo-blender-suzhou-garden",
+    "title": "用小米 MiMo 2.6 和社区版 Blender MCP 复原一小片苏州园林",
+    "group": "zhihu",
+    "author": "Jack-Cui",
+    "source_url": "https://zhuanlan.zhihu.com/p/2086500380385473722",
+    "published": "2026-09-24",
+    "collected": "2026-11-29",
+    "summary": "把小米 MiMo 2.6 API 接到 Codex 和社区版 Blender MCP，从宣传视频抽出多角度参考图，拆成白底组件后再按 dream-loop 的缺口清单分轮补到写实。",
+    "tags": [
+      "Blender",
+      "Blender MCP",
+      "Codex",
+      "MiMo",
+      "建筑",
+      "场景",
+      "提示词"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/zhihu/2026-11-29-jackcui-mimo-blender-suzhou-garden.md"
+  },
+  {
+    "slug": "2026-11-29-dongshu-reasonix-deepseek-blender-mcp",
+    "title": "Reasonix CLI + DeepSeek V4.1 flash 接入官方 Blender MCP 做低多边形地下城",
+    "group": "zhihu",
+    "author": "东术西算沙里万",
+    "source_url": "https://zhuanlan.zhihu.com/p/2081727125493760218",
+    "published": "2026-09-11",
+    "collected": "2026-11-29",
+    "summary": "用 Blender 5.1 及以上的官方 MCP 和官方桥做三层体检，确认能读到对象后，再按一条低多边形地下城提示词分步建龙和黄金。",
+    "tags": [
+      "Blender",
+      "Blender MCP",
+      "DeepSeek",
+      "场景",
+      "提示词"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/zhihu/2026-11-29-dongshu-reasonix-deepseek-blender-mcp.md"
+  },
+  {
+    "slug": "2026-11-29-shizhen-codex-blender-mcp-castle",
+    "title": "用 Codex 和社区版 Blender MCP 分三轮建一座 3D 城堡",
+    "group": "zhihu",
+    "author": "石臻说AI",
+    "source_url": "https://zhuanlan.zhihu.com/p/2061810201972454882",
+    "published": "2026-07-18",
+    "collected": "2026-11-29",
+    "summary": "Codex 用 uvx blender-mcp 的绝对路径连上社区版 Blender MCP，先做只读检查，再分三轮搭城堡、补内院，并用两台相机按当前可用的 Eevee 出图。",
+    "tags": [
+      "Blender",
+      "Blender MCP",
+      "Codex",
+      "建筑",
+      "提示词",
+      "验收"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/zhihu/2026-11-29-shizhen-codex-blender-mcp-castle.md"
   }
 ]

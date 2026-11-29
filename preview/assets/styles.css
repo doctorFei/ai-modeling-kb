@@ -392,7 +392,12 @@ a:hover { color: #7a2b23; }
   white-space: pre-wrap;
   word-break: break-word;
 }
-.prompt-block code { font-family: inherit; background: none; color: inherit; padding: 0; }
+.prose .prompt-block code {
+  font-family: inherit;
+  background: none;
+  color: inherit;
+  padding: 0;
+}
 .copy-btn {
   position: absolute;
   top: 0.55rem;

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>用小米 MiMo 2.6 和社区版 Blender MCP 复原一小片苏州园林 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">知乎</a>
+        <span>/</span>
+        <span>用小米 MiMo 2.6 和社区版 Blender MCP 复原一小片苏州园林</span>
+      </nav>
+      <p class="eyebrow">知乎 · 2026-09-24 发布</p>
+      <h1>用小米 MiMo 2.6 和社区版 Blender MCP 复原一小片苏州园林</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://zhuanlan.zhihu.com/p/2086500380385473722">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">把小米 MiMo 2.6 API 接到 Codex 和社区版 Blender MCP，从宣传视频抽出多角度参考图，拆成白底组件后再按 dream-loop 的缺口清单分轮补到写实。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://zhuanlan.zhihu.com/p/2086500380385473722" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://zhuanlan.zhihu.com/p/2086500380385473722">知乎专栏原文</a></li>
+<li><strong>作者：</strong> Jack-Cui</li>
+<li><strong>发布日期：</strong> 2026-09-24（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-11-29（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> 知乎助手「2026-11-29 每日整理」</li>
+<li><strong>适用场景：</strong> 按宣传视频或参考图复原园林、庭院：先抽多角度参考、拆白底组件、做带主相机的俯视布局，再决定哪些走 Tripo、哪些用代码加 PBR。</li>
+<li><strong>标签：</strong> <code>Blender</code> · <code>Blender MCP</code> · <code>Codex</code> · <code>MiMo</code> · <code>建筑</code> · <code>场景</code> · <code>提示词</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>知乎助手 2026-11-29 的整理没有附上可整段粘贴的提示词原文。下面按该次整理摘录已经写明的接入方式和提示词链，不另补提示词或参数。</p>
+<pre><code class="language-text">接入：
+把小米 MiMo 2.6 API 接到 Codex，再用社区版 Blender MCP（ahujasid/blender-mcp）。
+
+提示词链（按这个顺序改写）：
+1. 先从宣传视频抽 5 张多角度 3D CG 参考图。
+2. 再拆成建筑/植被/假山/水景/铺装等白底组件。
+3. 生成带主相机的俯视布局。
+4. 按参考图做第一轮完整建模。
+5. 写实升级不要直接上手。先打开 dream-loop 做规划：列出每个组件的几何/材质缺口，标出哪些必须走 Tripo 出精模、哪些用代码加 PBR 即可，再按对观感影响最大的顺序迭代。
+
+边界：
+- 第一版会偏 low poly。写实要多轮，文中约 4 小时、二十几轮。
+- GLB 保不住完整材质光影，必须先烘焙。
+- 渲染时要停下模型推理，否则继续耗 token。
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>整理标明这篇是免费全文。原文标题是「我用小米Mimo 2.6+Blender复原了一小片《苏州园林》，附教程！」。</li>
+<li>整理写明文中还有可抄的水体、Nishita 天空和体积雾参数，但只记下 Nishita 的太阳高度 7°、强度 0.25，并带「等」。完整参数块没有进入本次整理，这里不补写。</li>
+<li>20 秒三段镜头展示视频，以及烘焙后导出可漫游网页的收尾指令，整理只说明文中有，没有给出原文，因此不收录。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-11-29（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
