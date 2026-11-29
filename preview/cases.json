@@ -660,5 +660,48 @@
     "images": [],
     "video": "",
     "markdown": "cases/zhihu/2026-11-29-shizhen-codex-blender-mcp-castle.md"
+  },
+  {
+    "slug": "2026-11-20-bendannrenzhe-gemini-tripo-blender-mcp-character",
+    "title": "从设定图做到可动 3D 角色：Gemini 4 Neon + Tripo + Blender MCP",
+    "group": "bilibili",
+    "author": "笨蛋忍者",
+    "source_url": "https://www.bilibili.com/video/BV1AsyszuEBc/",
+    "published": "2026-11-20",
+    "collected": "2026-11-29",
+    "summary": "从设定图做到可动角色：Gemini 4 Neon 负责推理，Tripo 出分割网格和人形骨架，Blender 分组上色、转移权重并接回定稿长发，再用同一份 VRM 检查表情和动作。",
+    "tags": [
+      "Gemini",
+      "Tripo",
+      "Blender",
+      "Blender MCP",
+      "角色",
+      "VRM"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/bilibili/2026-11-20-bendannrenzhe-gemini-tripo-blender-mcp-character.md"
+  },
+  {
+    "slug": "2026-11-19-jijikaiwen-forge3d-codex-skill",
+    "title": "一张原画做成可编辑 3D 模型：Forge3d（Codex Skill）",
+    "group": "bilibili",
+    "author": "究极凯文",
+    "source_url": "https://www.bilibili.com/video/BV1JUs86EESC/",
+    "published": "2026-11-19",
+    "collected": "2026-11-29",
+    "summary": "用开源的 Forge3d Codex Skill，把正侧背三视图或机甲原画做成可编辑的 Blender 模型或 Blockbench 方块模型；安装、起始提示词和五步分件路径抄自置顶评论与仓库说明。",
+    "tags": [
+      "Forge3d",
+      "Codex",
+      "Blender",
+      "Blockbench",
+      "提示词"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/bilibili/2026-11-19-jijikaiwen-forge3d-codex-skill.md"
   }
 ]

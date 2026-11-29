@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一张原画做成可编辑 3D 模型：Forge3d（Codex Skill） · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">B站</a>
+        <span>/</span>
+        <span>一张原画做成可编辑 3D 模型：Forge3d（Codex Skill）</span>
+      </nav>
+      <p class="eyebrow">B站 · 2026-11-19 发布</p>
+      <h1>一张原画做成可编辑 3D 模型：Forge3d（Codex Skill）</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://www.bilibili.com/video/BV1JUs86EESC/">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">用开源的 Forge3d Codex Skill，把正侧背三视图或机甲原画做成可编辑的 Blender 模型或 Blockbench 方块模型；安装、起始提示词和五步分件路径抄自置顶评论与仓库说明。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://www.bilibili.com/video/BV1JUs86EESC/" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://www.bilibili.com/video/BV1JUs86EESC/">B站视频</a></li>
+<li><strong>相关链接：</strong> <a href="https://github.com/quasar2333/forge3d">forge3d（MIT）</a></li>
+<li><strong>作者：</strong> 究极凯文</li>
+<li><strong>发布日期：</strong> 2026-11-19（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-11-29（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> B站视频分析助手「今日 B 站建模流程整理（2026-11-29）」第 1 条</li>
+<li><strong>适用场景：</strong> 有正侧背三视图或机甲设定图时，把 Forge3d 装成 Codex Skill，按参考测量、列部件、blockout、反复分件，再交付可编辑的 .blend 或 .bbmodel。复杂任务优先 GPT-6.2-Astra 主控、GPT-6.2-Sol 分件。</li>
+<li><strong>标签：</strong> <code>Forge3d</code> · <code>Codex</code> · <code>Blender</code> · <code>Blockbench</code> · <code>提示词</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。Forge3d 仓库为 MIT 许可。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>B站视频分析助手的整理写明：可复用方法来自作者 2026-11-20 的置顶评论，以及当时打开的仓库 README 与 <code>forge3d/SKILL.md</code>。下面按整理原文抄录，不展开 Skill 全文。</p>
+<p>置顶评论（2026-11-20）：</p>
+<pre><code class="language-text">复杂的活推荐 6.2 Astra 主控、6.2 Sol 分件。全程用 6.2 Sol 也能跑。源码、安装方法和实测对比都在 GitHub（MIT）： https://github.com/quasar2333/forge3d 求 star
+</code></pre>
+<p>仓库 README 中的安装步骤：</p>
+<pre><code class="language-bash">git clone https://github.com/quasar2333/forge3d.git
+cd forge3d
+python3 forge3d/scripts/f3d.py doctor
+</code></pre>
+<p>复制 Skill 文件夹（README 原文）：</p>
+<pre><code class="language-text">再把内层 forge3d/ 文件夹（带 SKILL.md 的那层）复制到项目里的 .agents/skills/forge3d/，或放到 ~/.agents/skills/forge3d/ 供多个项目使用。本地需要 Python 3 和 uv（或带 pip 的 Python 3.13）。启动脚本会单独安装 headless Blender 的 Python 运行环境；本地建模不要求先装 Blender 桌面版。
+</code></pre>
+<p>起始提示词（README 原文）：</p>
+<pre><code class="language-text">用 $forge3d 照这张正侧背三视图做一个 Blender 模型。请交付可编辑的 .blend、三视图和一张斜视渲染。
+
+用 $forge3d 把这张机甲图做成 Blockbench 方块模型，分件保留，输出 .bbmodel。
+</code></pre>
+<p>推荐配置与置顶一致（README）：</p>
+<pre><code class="language-text">复杂、有明确参考图的任务，优先用 GPT-6.2-Astra 主控 + GPT-6.2-Sol 分件；只用 Sol 也能走完整流程。
+</code></pre>
+<p>分件主路径（来自 <code>forge3d/SKILL.md</code>，不是视频原话）：</p>
+<pre><code class="language-text">按顺序 (1) f3d ref 测量参考图；(2) 列出部件；(3) 写 blockout.py 并 f3d blockout；(4) 反复 f3d next，由子代理做分件与评审；(5) model.py、f3d build 后交付。完整指令以仓库为准。
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>这条 38 秒视频本身是效果展示，简介只有交流群号。可复用方法来自作者置顶评论，以及整理时打开的仓库 README 与 Skill 说明。</li>
+<li>Forge3d 的代码和流程可免费获取（MIT），Codex 的模型用量走自己的账户。</li>
+<li>复杂角色的骨骼、动画和生产级拓扑需要另外约定。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-11-29（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
