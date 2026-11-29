@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>给 Codex / Claude Code 装上 28 项 Blender 专业技能 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>给 Codex / Claude Code 装上 28 项 Blender 专业技能</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-11-29 发布</p>
+      <h1>给 Codex / Claude Code 装上 28 项 Blender 专业技能</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://x.com/Tanp9jo/status/2126984106911351038">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">开源 blender-skills（MIT）把硬表面、重拓扑、绑定、材质、导出和质检封装成 Agent Skills，可用官方脚本装给 Codex 与 Claude Code。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/Tanp9jo/status/2126984106911351038" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/Tanp9jo/status/2126984106911351038">原帖</a></li>
+<li><strong>相关链接：</strong> <a href="https://github.com/EL4CTEO/blender-skills">EL4CTEO/blender-skills</a></li>
+<li><strong>作者：</strong> yedu 野渡 AI（@Tanp9jo）</li>
+<li><strong>发布日期：</strong> 整理未给出确切发布日；YAML <code>published</code> 使用收录日 2026-11-29（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-11-29（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 建模帖助手「今晚的 3D 建模帖整理」2026-11-29 第 2 条</li>
+<li><strong>适用场景：</strong> 把生成式模型的初稿加工成可进引擎的资产，包括重拓扑、UV、绑定、材质、质检和导出。复杂任务仍需人工验收。</li>
+<li><strong>标签：</strong> <code>Blender</code> · <code>工具链</code> · <code>Codex</code> · <code>Claude Code</code> · <code>Unity</code> · <code>游戏资产</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。blender-skills 仓库为 MIT 许可。整理写明 GitHub 上当时约 2,900 Star。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>项目把专业 Blender 流程封装成 Agent Skills，支持 Codex、Claude Code、Cursor、Gemini CLI、OpenCode 和 GitHub Copilot。要求 Blender 5.2 LTS 或更高，作者说已在 5.3 上验证。</p>
+<p>它覆盖硬表面、人物雕刻与重拓扑、UV、PBR 与烘焙、Geometry Nodes、Rigify、ARKit 52 项表情、动作重定向、服装与毛发、二次元渲染、环境与天气、物理模拟、LOD / 导出（Unity、Unreal、Godot、USD），以及穿插、法线、权重、悬浮部件和贴图异常的质量检测。项目还提供 79 项无界面自动化测试。</p>
+<p>和 Blender MCP 的区别（原文思路）：MCP 解决「AI 怎么操作软件」，Skills 解决「AI 该按什么专业标准做完」。即便没有 MCP，Agent 也可以用 Blender 后台模式执行。建议把三者一起用：Codex / Claude Code 负责理解和规划，Skills 提供规范和流程，MCP / Blender Python 负责执行。</p>
+<p>安装（macOS / Linux，官方 README）：</p>
+<pre><code class="language-bash">git clone https://github.com/EL4CTEO/blender-skills
+./blender-skills/install/install.sh
+</code></pre>
+<p>若只用 Codex，可加 <code>--agent codex</code>。Windows 用仓库里的 <code>install.ps1</code>。默认会装到 <code>~/.agents/skills</code>（Codex 会读）和 <code>~/.claude/skills</code>。</p>
+<p>帖里给的可直接向 Codex 提的需求示例：</p>
+<pre><code class="language-text">1. 把 AI 生成的人物做重拓扑、UV、骨骼绑定，并导出为 Unity 可用角色。
+2. 做一个有卡通材质、描边、骨骼和表情控制的二次元角色。
+3. 把一批工业设备做网格清理、部件处理和材质优化，导出为 OpenUSD。
+4. 检查游戏模型是否有法线错误、异常权重、悬浮零件和贴图缺失。
+5. 批量生成商品展示动画，并统一灯光、相机与渲染参数。
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>整理未给出确切发布日。文件名以及 YAML 的 <code>published</code>、<code>collected</code> 使用收录日 2026-11-29，不把收录日写成原帖发布时间。当晚整理覆盖 2026-11-28 20:50 至 2026-11-29 20:50（Asia/Shanghai）。</li>
+<li>整理按覆盖范围描述这 28 项技能，没有逐项列出技能名；这里不补写名单。</li>
+<li>复杂任务仍需人工验收。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-11-29（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

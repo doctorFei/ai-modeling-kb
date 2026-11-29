@@ -17,13 +17,31 @@
 
 不收：纯效果展示、空泛推荐、没有方法说明的帖子、广告。提示词若没有在整理记录或原文中出现，本库不会编造。
 
-## 目录（首批 31 条）
+## 目录（首批 37 条）
 
 收录日期以 Asia/Shanghai 为准。下面每条都带标题、来源、日期和一句话要点。
 
 
-### X（原 Twitter）（23）
+### X（原 Twitter）（29）
 
+- [Golem MCP：一次对话串起概念图、网格、绑定、服装和动作](cases/x/2026-11-29-cutetoxicguy-golem-mcp-character-pipeline.md)  
+  来源：CuteGuy（@cutetoxicguy） · [原帖](https://x.com/cutetoxicguy/status/2126956835617812965) · 2026-11-29（Asia/Shanghai）  
+  Golem MCP 按阶段把概念图、网格、绑定、服装和动作接到不同工具，并支持正在运行的 Blender。它是编排框架，不是一键模型，本地复现成本不低。
+- [MetaHuman 头身两套网格一起拟合，8K 皮肤可分层改](cases/x/2026-11-29-tree-industries-metahuman-head-body-fit.md)  
+  来源：TREE Industries（@TREE_Industries） · [原帖](https://x.com/TREE_Industries/status/2126850609483481318) · 2026-11-29（Asia/Shanghai）  
+  用 MetahumanMaker 把身体网格和高细节头部网格放进同一套拟合，在 Blender 对位、到 Unreal 用表情验收，8K 皮肤可分层改。
+- [Tripo 做的 52 个 Boss：用 Blender 脚本做 5 项出货检查](cases/x/2026-11-29-terrylinooo-tripo-boss-rig-checks.md)  
+  来源：Terry L.（@terrylinooo） · [原帖](https://x.com/terrylinooo/status/2126995564567113945) · 2026-11-29（Asia/Shanghai）  
+  用 Blender 脚本对 Tripo 生成的 52 个 Boss 做 5 项出货检查，攻击帧撕裂边超过 8 条就不导出 GLB。
+- [五种不用手建模型也能先出一版的 3D 交付](cases/x/2026-11-29-0xkern-sell-3d-without-modeling.md)  
+  来源：Kern（@0x_kern） · [原帖](https://x.com/0x_kern/status/2126986447588569206) · 2026-11-29（Asia/Shanghai）  
+  用地图数据、图转 3D 和会写场景的 Agent，先做出街区、公寓、产品和爆炸图的可打开第一版。整理里的提示词块是空的，这里只保留写清的输入、输出和工具链。
+- [围绕 Blender 5.3 的三模型流水线：4 条可复制提示词与 7 条渲染修复](cases/x/2026-11-29-motionviz-blender53-three-model-pipeline.md)  
+  来源：MotionViz（@Motion_Viz） · [原帖](https://x.com/Motion_Viz/status/2126787348537188450) · 2026-11-29（Asia/Shanghai）  
+  不要用一个模型包办整座赛博城。Blender 5.3 放在中间，三个模型分管概念、建筑与组装，附 4 条提示词和 7 条渲染修复。
+- [给 Codex / Claude Code 装上 28 项 Blender 专业技能](cases/x/2026-11-29-tanp9jo-blender-skills.md)  
+  来源：yedu 野渡 AI（@Tanp9jo） · [原帖](https://x.com/Tanp9jo/status/2126984106911351038) · 2026-11-29（Asia/Shanghai）  
+  开源 blender-skills（MIT）把硬表面、重拓扑、绑定、材质、导出和质检封装成 Agent Skills，可用官方脚本装给 Codex 与 Claude Code。
 - [13 个免费仓库：按「进引擎 / 图转 3D / 绑骨 / 做世界 / 上线」分组](cases/x/2026-11-28-thirteen-opensource-3d-game-repos.md)  
   来源：Flandermaxx（@Flandermaxx） · [原帖](https://x.com/Flandermaxx/status/2126395361304748284) · 2026-11-28（Asia/Shanghai）  
   把 13 个开源仓库按引擎控制、图生 3D、绑骨、世界生成和上线分组，作为免费工具地图。

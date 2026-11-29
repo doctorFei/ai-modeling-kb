@@ -1,5 +1,134 @@
 [
   {
+    "slug": "2026-11-29-cutetoxicguy-golem-mcp-character-pipeline",
+    "title": "Golem MCP：一次对话串起概念图、网格、绑定、服装和动作",
+    "group": "x",
+    "author": "CuteGuy（@cutetoxicguy）",
+    "source_url": "https://x.com/cutetoxicguy/status/2126956835617812965",
+    "published": "2026-11-29",
+    "collected": "2026-11-29",
+    "summary": "Golem MCP 按阶段把概念图、网格、绑定、服装和动作接到不同工具，并支持正在运行的 Blender。它是编排框架，不是一键模型，本地复现成本不低。",
+    "tags": [
+      "角色",
+      "工具链",
+      "Blender",
+      "MCP",
+      "绑骨"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-11-29-cutetoxicguy-golem-mcp-character-pipeline.md"
+  },
+  {
+    "slug": "2026-11-29-tree-industries-metahuman-head-body-fit",
+    "title": "MetaHuman 头身两套网格一起拟合，8K 皮肤可分层改",
+    "group": "x",
+    "author": "TREE Industries（@TREE_Industries）",
+    "source_url": "https://x.com/TREE_Industries/status/2126850609483481318",
+    "published": "2026-11-29",
+    "collected": "2026-11-29",
+    "summary": "用 MetahumanMaker 把身体网格和高细节头部网格放进同一套拟合，在 Blender 对位、到 Unreal 用表情验收，8K 皮肤可分层改。",
+    "tags": [
+      "角色",
+      "Blender",
+      "Unreal",
+      "MetaHuman",
+      "验收"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-11-29-tree-industries-metahuman-head-body-fit.md"
+  },
+  {
+    "slug": "2026-11-29-terrylinooo-tripo-boss-rig-checks",
+    "title": "Tripo 做的 52 个 Boss：用 Blender 脚本做 5 项出货检查",
+    "group": "x",
+    "author": "Terry L.（@terrylinooo）",
+    "source_url": "https://x.com/terrylinooo/status/2126995564567113945",
+    "published": "2026-11-29",
+    "collected": "2026-11-29",
+    "summary": "用 Blender 脚本对 Tripo 生成的 52 个 Boss 做 5 项出货检查，攻击帧撕裂边超过 8 条就不导出 GLB。",
+    "tags": [
+      "Tripo",
+      "Blender",
+      "角色",
+      "绑骨",
+      "验收",
+      "提示词"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-11-29-terrylinooo-tripo-boss-rig-checks.md"
+  },
+  {
+    "slug": "2026-11-29-0xkern-sell-3d-without-modeling",
+    "title": "五种不用手建模型也能先出一版的 3D 交付",
+    "group": "x",
+    "author": "Kern（@0x_kern）",
+    "source_url": "https://x.com/0x_kern/status/2126986447588569206",
+    "published": "2026-11-29",
+    "collected": "2026-11-29",
+    "summary": "用地图数据、图转 3D 和会写场景的 Agent，先做出街区、公寓、产品和爆炸图的可打开第一版。整理里的提示词块是空的，这里只保留写清的输入、输出和工具链。",
+    "tags": [
+      "城市生成",
+      "建筑",
+      "Blender",
+      "Claude Code",
+      "工具链"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-11-29-0xkern-sell-3d-without-modeling.md"
+  },
+  {
+    "slug": "2026-11-29-motionviz-blender53-three-model-pipeline",
+    "title": "围绕 Blender 5.3 的三模型流水线：4 条可复制提示词与 7 条渲染修复",
+    "group": "x",
+    "author": "MotionViz（@Motion_Viz）",
+    "source_url": "https://x.com/Motion_Viz/status/2126787348537188450",
+    "published": "2026-11-29",
+    "collected": "2026-11-29",
+    "summary": "不要用一个模型包办整座赛博城。Blender 5.3 放在中间，三个模型分管概念、建筑与组装，附 4 条提示词和 7 条渲染修复。",
+    "tags": [
+      "Blender",
+      "提示词",
+      "建筑",
+      "场景",
+      "硬表面",
+      "验收"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-11-29-motionviz-blender53-three-model-pipeline.md"
+  },
+  {
+    "slug": "2026-11-29-tanp9jo-blender-skills",
+    "title": "给 Codex / Claude Code 装上 28 项 Blender 专业技能",
+    "group": "x",
+    "author": "yedu 野渡 AI（@Tanp9jo）",
+    "source_url": "https://x.com/Tanp9jo/status/2126984106911351038",
+    "published": "2026-11-29",
+    "collected": "2026-11-29",
+    "summary": "开源 blender-skills（MIT）把硬表面、重拓扑、绑定、材质、导出和质检封装成 Agent Skills，可用官方脚本装给 Codex 与 Claude Code。",
+    "tags": [
+      "Blender",
+      "工具链",
+      "Codex",
+      "Claude Code",
+      "Unity",
+      "游戏资产"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-11-29-tanp9jo-blender-skills.md"
+  },
+  {
     "slug": "2026-11-28-thirteen-opensource-3d-game-repos",
     "title": "13 个免费仓库：按「进引擎 / 图转 3D / 绑骨 / 做世界 / 上线」分组",
     "group": "x",

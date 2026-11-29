@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>五种不用手建模型也能先出一版的 3D 交付 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>五种不用手建模型也能先出一版的 3D 交付</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-11-29 发布</p>
+      <h1>五种不用手建模型也能先出一版的 3D 交付</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://x.com/0x_kern/status/2126986447588569206">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">用地图数据、图转 3D 和会写场景的 Agent，先做出街区、公寓、产品和爆炸图的可打开第一版。整理里的提示词块是空的，这里只保留写清的输入、输出和工具链。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/0x_kern/status/2126986447588569206" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/0x_kern/status/2126986447588569206">原帖</a></li>
+<li><strong>相关链接：</strong> <a href="https://x.com/i/article/2126982693057425408">How To Sell 3D Without Learning 3D</a></li>
+<li><strong>相关链接：</strong> <a href="https://github.com/ahujasid/mcp-for-blender">ahujasid/mcp-for-blender</a></li>
+<li><strong>作者：</strong> Kern（@0x_kern）</li>
+<li><strong>发布日期：</strong> 整理未给出确切发布日；YAML <code>published</code> 使用收录日 2026-11-29（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-11-29（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 建模帖助手「今晚的 3D 建模帖整理」2026-11-29 第 3 条</li>
+<li><strong>适用场景：</strong> 城市街区预览、建筑室内从平面图重建、产品说明页。记住这是快速第一版，不是工作室级写实渲染。</li>
+<li><strong>标签：</strong> <code>城市生成</code> · <code>建筑</code> · <code>Blender</code> · <code>Claude Code</code> · <code>工具链</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>思路是：用免费地图数据、一张图转 3D、以及能写场景代码的 Agent，先做出可打开的第一版。作者写文章里有「可粘贴的精确提示词」，但这次抓到的正文里提示词块是空的（可能在图里或特殊排版中），所以下面只保留文中写清的输入、输出和工具链，不编造提示词。需要原文提示词时，直接打开那篇文章。该文章是本条的配套材料，不另立案例。</p>
+<p>五种做法：</p>
+<pre><code class="language-text">1. 一个地址 → 3D 街区网页：OpenStreetMap 建街道、建筑和公园，可日夜变化和飞镜头。作者举例输入 350 5th Ave, New York，得到 1,122 栋建筑；缺高度时用默认值并报告猜了多少。
+2. 一个地标名 → 夜间天际线：同一套引擎，把地址换成地名。
+3. 一张平面图照片 → 3D 公寓：Claude Code + Blender + 免费的 ahujasid/mcp-for-blender（https://github.com/ahujasid/mcp-for-blender）。Agent 先读房间和尺寸，并标明哪些是读出来的、哪些是猜的；再搭墙、地板、窗、家具和灯，每一步用渲染对照照片检查。作者说这是概念演示（样板 4 室、50.4 m²）。
+4. 一张产品图 → 可旋转的 3D 页：用 TRELLIS.2 免费演示出模型，再让 Claude Code 做网页；并要求 Agent 先指出没拍到的那一面哪里看起来不对。
+5. 规格页 → 爆炸视图网页：零件位置是示意，不是实测拆解；提示词应让页面写明这一点。
+</code></pre>
+<p>作者还提到，第 1、2 种打成了免费 Claude Code skill，路径写的是 <code>github.com/0xkern/skyline</code>；今晚打开这个地址是 404，所以是否已公开、怎么装，建议以原文或作者后续更新为准。这里不写安装步骤。</p>
+<h2>备注</h2>
+<ul>
+<li>整理未给出确切发布日。文件名以及 YAML 的 <code>published</code>、<code>collected</code> 使用收录日 2026-11-29，不把收录日写成原帖发布时间。当晚整理覆盖 2026-11-28 20:50 至 2026-11-29 20:50（Asia/Shanghai）。</li>
+<li>抓到的正文里提示词块是空的。本条没有补写任何提示词。</li>
+<li><code>github.com/0xkern/skyline</code> 在 2026-11-29 晚间整理时返回 404。不编造该 skill 的安装步骤。</li>
+<li>记住这是快速第一版，不是工作室级写实渲染。</li>
+<li>文章 <code>2126982693057425408</code> 是这条原帖的配套说明，不单独成条。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-11-29（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
