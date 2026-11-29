@@ -17,7 +17,7 @@
 
 不收：纯效果展示、空泛推荐、没有方法说明的帖子、广告。提示词若没有在整理记录或原文中出现，本库不会编造。
 
-## 目录（首批 26 条）
+## 目录（首批 29 条）
 
 收录日期以 Asia/Shanghai 为准。下面每条都带标题、来源、日期和一句话要点。
 
@@ -93,7 +93,7 @@
 - [Claude + Blender MCP 做深夜洗衣店：作者原串步骤](cases/x/2026-10-10-hayashimon-late-night-laundry.md)  
   来源：ハヤシモン｜AI × 個人開発（@hayashimon1） · [原帖](https://x.com/hayashimon1/status/2108913484805406859) · 2026-10-10（Asia/Shanghai）  
   不手操 Blender，用 Claude Opus 5.5 + Blender MCP 做雨夜洗衣店短片：先出完成图再排空间，按空间→模型→质感升级，污渍做成共用节点组。
-### 知乎（3）
+### 知乎（6）
 
 - [Codex + GPT-6 Astra 开 Blender 复刻《Stray》：开源 skill 与 8 条硬规矩](cases/zhihu/2026-11-28-allen-blender-visual-craft-stray.md)  
   来源：Allen · [知乎专栏原文](https://zhuanlan.zhihu.com/p/2095275835993372554) · 2026-11-28（Asia/Shanghai）  
@@ -104,6 +104,15 @@
 - [用 GPT-6 Astra 操控 Blender：天坛祈年殿与摩托车组装动画](cases/zhihu/2026-11-28-kazike-gpt6-astra-blender-qiniandian.md)  
   来源：数字生命卡兹克 · [知乎专栏原文](https://zhuanlan.zhihu.com/p/2080660903385736479) · 2026-11-28（Asia/Shanghai）  
   讲清 Computer Use、官方 Blender MCP、CLI 跑脚本三条路，文中有天坛祈年殿和 2026 Indian Chief 摩托车组装动画两段可抄长提示词。
+- [用小米 MiMo 2.6 和社区版 Blender MCP 复原一小片苏州园林](cases/zhihu/2026-11-29-jackcui-mimo-blender-suzhou-garden.md)  
+  来源：Jack-Cui · [知乎专栏原文](https://zhuanlan.zhihu.com/p/2086500380385473722) · 2026-09-24（Asia/Shanghai）  
+  把小米 MiMo 2.6 API 接到 Codex 和社区版 Blender MCP，从宣传视频抽出多角度参考图，拆成白底组件后再按 dream-loop 的缺口清单分轮补到写实。
+- [Reasonix CLI + DeepSeek V4.1 flash 接入官方 Blender MCP 做低多边形地下城](cases/zhihu/2026-11-29-dongshu-reasonix-deepseek-blender-mcp.md)  
+  来源：东术西算沙里万 · [知乎专栏原文](https://zhuanlan.zhihu.com/p/2081727125493760218) · 2026-09-11（Asia/Shanghai）  
+  用 Blender 5.1 及以上的官方 MCP 和官方桥做三层体检，确认能读到对象后，再按一条低多边形地下城提示词分步建龙和黄金。
+- [用 Codex 和社区版 Blender MCP 分三轮建一座 3D 城堡](cases/zhihu/2026-11-29-shizhen-codex-blender-mcp-castle.md)  
+  来源：石臻说AI · [知乎专栏原文](https://zhuanlan.zhihu.com/p/2061810201972454882) · 2026-07-18（Asia/Shanghai）  
+  Codex 用 uvx blender-mcp 的绝对路径连上社区版 Blender MCP，先做只读检查，再分三轮搭城堡、补内院，并用两台相机按当前可用的 Eevee 出图。
 
 ## 目录结构
 
@@ -129,7 +138,7 @@ ai-modeling-kb/
 
 ## 本批缺口
 
-- 知乎助手已于 2026-11-28 完成首批筛选，但对话里只记下了流程要点，没有抄录原文中的长提示词或 8 条规矩全文；专栏页在本批抓取时返回 403，因此这 3 篇需要打开原文才能复制完整提示词。知乎每日例行要到 2026-11-29 上午才开始，本批没有后续每日推送。
+- 知乎助手 2026-11-28 首批 3 篇只记下了流程要点，没有抄录原文中的长提示词或 8 条规矩全文；专栏页在本批抓取时返回 403，因此那 3 篇需要打开原文才能复制完整提示词。2026-11-29 的每日整理另收了苏州园林、Reasonix / DeepSeek 地下城、Codex 城堡 3 篇；整理里没有抄出的水体、Nishita 与体积雾完整参数、uv 安装、config.toml、Online Access，以及 Blender 5.2 的 bpy 避坑代码，没有补写。
 - X 建模帖助手已交付 2026-11-28 的首份整理。其中第 9 条（scenario-labs/skills 导览）被明确写成「不是逐步建模教程」，本批未收入。第 8 条作者声称 CLAUDE.md 在回复里，公开线程中未找到，故只保留已核对的 4 条验收标准。
 - X 助手还有多篇每日「Codex 与 3D 好文精选」（例如神社参道、医院院区、霓虹夜市等）。这些篇目在对话里主要是导读，完整提示词或逐步原文多数仍在站外文章中，本批优先收入了已经抄出原文或步骤的案例，避免写成只有链接的空页。
 - 书斋案例（[X 分享帖](https://x.com/shion_takk/status/2122269101586526213)）收录了已整理的方法要点；完整 65 条工夫仍以 [note 原文](https://note.com/its_kobataka/n/n67bb2f8c9ce4) 为准，本库没有逐条重抄。

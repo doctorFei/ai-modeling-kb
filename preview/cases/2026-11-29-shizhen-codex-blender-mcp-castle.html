@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>用 Codex 和社区版 Blender MCP 分三轮建一座 3D 城堡 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">知乎</a>
+        <span>/</span>
+        <span>用 Codex 和社区版 Blender MCP 分三轮建一座 3D 城堡</span>
+      </nav>
+      <p class="eyebrow">知乎 · 2026-07-18 发布</p>
+      <h1>用 Codex 和社区版 Blender MCP 分三轮建一座 3D 城堡</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://zhuanlan.zhihu.com/p/2061810201972454882">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">Codex 用 uvx blender-mcp 的绝对路径连上社区版 Blender MCP，先做只读检查，再分三轮搭城堡、补内院，并用两台相机按当前可用的 Eevee 出图。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://zhuanlan.zhihu.com/p/2061810201972454882" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://zhuanlan.zhihu.com/p/2061810201972454882">知乎专栏原文</a></li>
+<li><strong>作者：</strong> 石臻说AI</li>
+<li><strong>发布日期：</strong> 2026-07-18（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-11-29（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> 知乎助手「2026-11-29 每日整理」</li>
+<li><strong>适用场景：</strong> 用 Codex 分轮搭建规则几何建筑：先轮廓和保存，再补材质与物件，最后按当前 Blender 版本可用的 Eevee 出图；修改时只对照参考图改局部。</li>
+<li><strong>标签：</strong> <code>Blender</code> · <code>Blender MCP</code> · <code>Codex</code> · <code>建筑</code> · <code>提示词</code> · <code>验收</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>知乎助手 2026-11-29 的整理给出了分轮流程和只读测试原句。下面只保留这些内容，不把它们扩成另一条总提示词。</p>
+<pre><code class="language-text">连接：
+Codex 侧使用 uvx blender-mcp 的绝对路径，避免 uvx not found。
+社区版 Blender MCP。
+第一次测试用空白文件，并保存副本。
+
+只读测试（先发这一句）：
+读取当前场景里有哪些对象，不要修改。
+
+分三轮，不要一次塞完全部要求。
+
+第一轮：
+只做方形布局、六座塔、锥顶、城门吊桥和护城河。
+保存为 castle_demo.blend。
+截图对照参考图后先修正轮廓。
+先别做内院和最终渲染。
+
+第二轮：
+不要清空。
+补材质、窗光、旗帜、水面和内院物件。
+修悬空、穿插、比例。
+
+第三轮：
+用当前版本可用的 Eevee，1280×720。
+分别设置 Exterior_Camera（三分之四俯视）和 Courtyard_Camera（接近人眼高度），再渲染。
+
+修改规则：
+只对照参考图局部改，不要整座推倒。
+Blender 5.1.2 有 Eevee / AO / 合成器 API 差异。先让 Codex 查当前版本属性，做不了的先跳过。
+
+满意之后（作者建议，不是前三轮里的一步）：
+再做 120 帧展示动画。先打关键帧，确认第 1、60、120 帧正常，再完整渲染。
+
+边界：
+规则几何和基础材质快。
+人物面部、复杂拓扑、绑定和生产级资产仍需会 Blender 的人检查。
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>整理标明这篇是免费全文。原文标题是「不会Blender？我让Codex建了一座3D城堡」。</li>
+<li>整理没有另附 Eevee、AO 或合成器的属性名和代码。上面只保留「先查当前版本属性，做不了的先跳过」。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-11-29（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
