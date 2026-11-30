@@ -938,6 +938,69 @@
     "markdown": "cases/xiaohongshu/2026-11-28-qinglong-blender-pentagram.md"
   },
   {
+    "slug": "2026-11-30-evanz86-gpt-astra-threejs-floating-new-york",
+    "title": "纯代码生成「浮空纽约」：Three.js / GLSL 体素短片交付提示词",
+    "group": "bilibili",
+    "author": "EvanZ86",
+    "source_url": "https://www.bilibili.com/video/BV1Go12zSEAm/",
+    "published": "2026-11-30",
+    "collected": "2026-11-30",
+    "summary": "一条评论里的交付提示词：做成自包含的 new-york.html（经 jsDelivr 固定 three@0.170.0），渲染蓝色时刻悬浮于云端的体素纽约，并输出 1080×1080、30fps、12.0 秒无缝循环。12 秒视频本身是成片展示。",
+    "tags": [
+      "Three.js",
+      "GLSL",
+      "程序化",
+      "场景",
+      "提示词"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/bilibili/2026-11-30-evanz86-gpt-astra-threejs-floating-new-york.md"
+  },
+  {
+    "slug": "2026-11-28-xunuo-gpt-astra-blender-mcp-roblox-murasame-hairpin",
+    "title": "用 Blender MCP 从零做丛雨的紫色蝴蝶发饰",
+    "group": "bilibili",
+    "author": "゙许诺1",
+    "source_url": "https://www.bilibili.com/video/BV1cP1TzXEdk/",
+    "published": "2026-11-28",
+    "collected": "2026-11-30",
+    "summary": "用 Blender MCP 从零做《千恋＊万花》丛雨头发上的紫色蝴蝶发饰，做成能与现有头发和发带一起佩戴的独立 Roblox 刚性头部饰品。提示词润色由dot完成，建模由6.2Astra大人完成。",
+    "tags": [
+      "Blender",
+      "Blender MCP",
+      "Roblox",
+      "道具",
+      "提示词"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/bilibili/2026-11-28-xunuo-gpt-astra-blender-mcp-roblox-murasame-hairpin.md"
+  },
+  {
+    "slug": "2026-11-23-eddieliugd-gpt-astra-blender-threejs-hogwarts",
+    "title": "用 Blender + Three.js 复刻霍格沃茨：简介约束与评论提示词",
+    "group": "bilibili",
+    "author": "eddieliugd",
+    "source_url": "https://www.bilibili.com/video/BV1YhyjzwEK1/",
+    "published": "2026-11-23",
+    "collected": "2026-11-30",
+    "summary": "简介要求城堡、高架桥、火车和蓝色老爷车都必须是真几何体，Three.js 里不许留方块冒充；UP 主评论另有一份英文环境构建提示词。简介说明来源为 X @givros，两段原文分开抄录。",
+    "tags": [
+      "Blender",
+      "Three.js",
+      "建筑",
+      "场景",
+      "提示词"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/bilibili/2026-11-23-eddieliugd-gpt-astra-blender-threejs-hogwarts.md"
+  },
+  {
     "slug": "2026-11-20-bendannrenzhe-gemini-tripo-blender-mcp-character",
     "title": "从设定图做到可动 3D 角色：Gemini 4 Neon + Tripo + Blender MCP",
     "group": "bilibili",
