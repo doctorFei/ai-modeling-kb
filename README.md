@@ -17,7 +17,7 @@
 
 不收：纯效果展示、空泛推荐、没有方法说明的帖子、广告。提示词若没有在整理记录或原文中出现，本库不会编造。
 
-## 目录（首批 44 条）
+## 目录（首批 47 条）
 
 收录日期以 Asia/Shanghai 为准。下面每条都带标题、来源、日期和一句话要点。
 
@@ -154,8 +154,17 @@
 - [Blender第28课｜手把手教你做立体的五角星](cases/xiaohongshu/2026-11-28-qinglong-blender-pentagram.md)  
   来源：青龙 · [小红书笔记](https://www.xiaohongshu.com/explore/6b0ae9a80000000025008198?xsec_token=ABSLBkHshUfu_nfzkOW6HYYKDYx60AZe9Cw_gwUMDKWWM=) · 2026-11-28（Asia/Shanghai）  
   在 Blender 4.5.2 LTS 里用 10 边柱体做立体五角星：线框中选顶点，侧面把 X 和 Y 缩到 0.47，再沿 Z 轴压扁。第 5 步只写了「选中这些顶点」。
-### B站（2）
+### B站（5）
 
+- [纯代码生成「浮空纽约」：Three.js / GLSL 体素短片交付提示词](cases/bilibili/2026-11-30-evanz86-gpt-astra-threejs-floating-new-york.md)  
+  来源：EvanZ86 · [B站视频](https://www.bilibili.com/video/BV1Go12zSEAm/) · 2026-11-30（Asia/Shanghai）  
+  一条评论里的交付提示词：做成自包含的 new-york.html（经 jsDelivr 固定 three@0.170.0），渲染蓝色时刻悬浮于云端的体素纽约，并输出 1080×1080、30fps、12.0 秒无缝循环。12 秒视频本身是成片展示。
+- [用 Blender MCP 从零做丛雨的紫色蝴蝶发饰](cases/bilibili/2026-11-28-xunuo-gpt-astra-blender-mcp-roblox-murasame-hairpin.md)  
+  来源：゙许诺1 · [B站视频](https://www.bilibili.com/video/BV1cP1TzXEdk/) · 2026-11-28（Asia/Shanghai）  
+  用 Blender MCP 从零做《千恋＊万花》丛雨头发上的紫色蝴蝶发饰，做成能与现有头发和发带一起佩戴的独立 Roblox 刚性头部饰品。提示词润色由dot完成，建模由6.2Astra大人完成。
+- [用 Blender + Three.js 复刻霍格沃茨：简介约束与评论提示词](cases/bilibili/2026-11-23-eddieliugd-gpt-astra-blender-threejs-hogwarts.md)  
+  来源：eddieliugd · [B站视频](https://www.bilibili.com/video/BV1YhyjzwEK1/) · 2026-11-23（Asia/Shanghai）  
+  简介要求城堡、高架桥、火车和蓝色老爷车都必须是真几何体，Three.js 里不许留方块冒充；UP 主评论另有一份英文环境构建提示词。简介说明来源为 X @givros，两段原文分开抄录。
 - [从设定图做到可动 3D 角色：Gemini 4 Neon + Tripo + Blender MCP](cases/bilibili/2026-11-20-bendannrenzhe-gemini-tripo-blender-mcp-character.md)  
   来源：笨蛋忍者 · [B站视频](https://www.bilibili.com/video/BV1AsyszuEBc/) · 2026-11-20（Asia/Shanghai）  
   从设定图做到可动角色：Gemini 4 Neon 负责推理，Tripo 出分割网格和人形骨架，Blender 分组上色、转移权重并接回定稿长发，再用同一份 VRM 检查表情和动作。
@@ -194,4 +203,5 @@ ai-modeling-kb/
 - X 助手还有多篇每日「Codex 与 3D 好文精选」（例如神社参道、医院院区、霓虹夜市等）。这些篇目在对话里主要是导读，完整提示词或逐步原文多数仍在站外文章中，本批优先收入了已经抄出原文或步骤的案例，避免写成只有链接的空页。
 - 书斋案例（[X 分享帖](https://x.com/shion_takk/status/2122269101586526213)）收录了已整理的方法要点；完整 65 条工夫仍以 [note 原文](https://note.com/its_kobataka/n/n67bb2f8c9ce4) 为准，本库没有逐条重抄。
 - B站视频分析助手 2026-11-29 收了 2 条。Forge3d 那条的方法来自作者仓库的 README 与 SKILL，不是从 38 秒效果短片还原的步骤。笨蛋忍者那条只抄了简介可见部分；02:45 段落后仍有「展开更多」，其后章节可能未抄全，没有补写。
+- B站视频分析助手 2026-11-30 收了 3 条。浮空纽约抄的是 UP 主评论里的 Three.js / GLSL 程序化体素与 12 秒循环交付提示词，不是 Blender 或 Maya 手工建模；视频本身是成片展示，简介只有「提示词在评论区」。丛雨发饰抄自简介，游戏目录和 Blender 工程路径是作者本机路径，需要替换，解包游戏素材作参考时需自行注意授权。霍格沃茨把简介约束和评论英文提示词分成两段，简介说来源是 X @givros，没有具体帖子链接。薛定谔船长 / BV1tg1SzUE6h，以及圣城、陆家嘴、Tripo H3.5，因页面上抄不到完整步骤或提示词，没有收录。
 - 本批从 2026-11-29 整理收了 4 条小红书案例（千里江山两篇合一条）；附条短技巧以及抄不到方法的笔记未收；未写出的安装命令和接线步骤没有补写。
