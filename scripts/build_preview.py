@@ -15,8 +15,8 @@ ROOT = Path(__file__).resolve().parents[1]
 CASES = ROOT / "cases"
 PREVIEW = ROOT / "preview"
 
-GROUP_LABEL = {"x": "X（原 Twitter）", "zhihu": "知乎", "bilibili": "B站", "other": "其他来源"}
-GROUP_ORDER = ["x", "zhihu", "bilibili", "other"]
+GROUP_LABEL = {"x": "X（原 Twitter）", "zhihu": "知乎", "xiaohongshu": "小红书", "bilibili": "B站", "other": "其他来源"}
+GROUP_ORDER = ["x", "zhihu", "xiaohongshu", "bilibili", "other"]
 TZ = "Asia/Shanghai"
 
 
@@ -250,6 +250,7 @@ def build_home(items: list[dict]) -> str:
     n = len(items)
     nx = len(by_group.get("x", []))
     nz = len(by_group.get("zhihu", []))
+    nxhs = len(by_group.get("xiaohongshu", []))
     nb = len(by_group.get("bilibili", []))
     main = f"""
   <main>
@@ -257,7 +258,7 @@ def build_home(items: list[dict]) -> str:
       <div class="wrap">
         <p class="eyebrow">提示词与流程 · 首批整理</p>
         <h1>把能复用的建模方法，放在一起慢慢看。</h1>
-        <p class="lead">这是一个 AI 建模案例和知识库，专门收录带详细提示词或完整制作流程的 3D / AI 建模案例。来源是已经整理过的 X 帖、知乎文章、B站视频和相关公开长文。每条都写明原作者和出处，方便你对照原文学习，把步骤或提示词复制到自己的 Codex、Claude 或 Blender 工作里。</p>
+        <p class="lead">这是一个 AI 建模案例和知识库，专门收录带详细提示词或完整制作流程的 3D / AI 建模案例。来源是已经整理过的 X 帖、知乎文章、小红书笔记、B站视频和相关公开长文。每条都写明原作者和出处，方便你对照原文学习，把步骤或提示词复制到自己的 Codex、Claude 或 Blender 工作里。</p>
       </div>
     </section>
 
@@ -279,7 +280,7 @@ def build_home(items: list[dict]) -> str:
           </article>
           <article class="how-card">
             <h3>以后怎么更新</h3>
-            <p>X 建模帖助手、知乎助手和 B站视频分析助手还会按例行继续整理。新的达标案例会写成同样格式的 Markdown，再重新生成这个预览页。案例库已放在 GitHub 仓库 doctorFei/ai-modeling-kb。</p>
+            <p>X 建模帖助手、知乎助手、小红书助手和 B站视频分析助手还会按例行继续整理。新的达标案例会写成同样格式的 Markdown，再重新生成这个预览页。案例库已放在 GitHub 仓库 doctorFei/ai-modeling-kb。</p>
           </article>
         </div>
       </div>
@@ -288,13 +289,14 @@ def build_home(items: list[dict]) -> str:
     <section class="catalog" id="catalog">
       <div class="wrap">
         <h2>案例目录</h2>
-        <p>当前共 {n} 条：X {nx} 条，知乎 {nz} 条，B站 {nb} 条。按发布或收录日期排列，新的在前。</p>
+        <p>当前共 {n} 条：X {nx} 条，知乎 {nz} 条，小红书 {nxhs} 条，B站 {nb} 条。按发布或收录日期排列，新的在前。</p>
         <div class="toolbar">
           <input class="search" type="search" data-search placeholder="搜索标题、作者、要点或标签">
           <div class="pills" aria-label="按来源筛选">
             {pill('source', 'all', '全部来源', True)}
             {pill('source', 'x', 'X')}
             {pill('source', 'zhihu', '知乎')}
+            {pill('source', 'xiaohongshu', '小红书')}
             {pill('source', 'bilibili', 'B站')}
           </div>
         </div>
@@ -370,7 +372,7 @@ def write_readme(items: list[dict]) -> None:
 
     text = f"""# AI 建模案例库
 
-这是王鹏飞的 AI 建模提示词与流程案例库。它把已经在 X、知乎、B站等处整理过的、**带详细提示词或完整制作流程**的 3D / AI 建模案例，写成统一的 Markdown，并配一个方便阅读的预览页。
+这是王鹏飞的 AI 建模提示词与流程案例库。它把已经在 X、知乎、小红书、B站等处整理过的、**带详细提示词或完整制作流程**的 3D / AI 建模案例，写成统一的 Markdown，并配一个方便阅读的预览页。
 
 案例都注明原作者和出处，**不是本库作者的原创作品**。完整原文以源链接为准。
 
@@ -400,6 +402,7 @@ ai-modeling-kb/
   README.md                 本说明与目录
   cases/x/                  来自 X 建模帖助手、X 助手整理的案例
   cases/zhihu/              来自知乎助手整理的案例
+  cases/xiaohongshu/        来自小红书助手整理的案例
   cases/bilibili/           来自 B站视频分析助手整理的案例
   cases/other/              其他来源（本批未使用）
   references/               较长的衍生文档，例如成都沙盘 Codex 任务书
@@ -414,7 +417,7 @@ ai-modeling-kb/
 
 1. 把新的达标案例写成与现有文件相同的 Markdown（含 YAML 头信息）。
 2. 在本目录运行 `scripts/build_preview.py`（需要 PyYAML 与 Markdown），更新预览页和本 README 目录。
-3. X 建模帖助手的例行整理大约在每天 21:00（{TZ}）；知乎助手大约在每天 09:00（{TZ}）；B站视频分析助手的每日整理大约在每天 19:00（{TZ}）。例行交付后，再按同一标准把新案例补进来。
+3. X 建模帖助手的例行整理大约在每天 21:00（{TZ}）；知乎助手大约在每天 09:00（{TZ}）；小红书助手的例行整理大约每天 10:00（{TZ}）；B站视频分析助手的每日整理大约在每天 19:00（{TZ}）。例行交付后，再按同一标准把新案例补进来。
 
 ## 本批缺口
 
@@ -423,6 +426,7 @@ ai-modeling-kb/
 - X 助手还有多篇每日「Codex 与 3D 好文精选」（例如神社参道、医院院区、霓虹夜市等）。这些篇目在对话里主要是导读，完整提示词或逐步原文多数仍在站外文章中，本批优先收入了已经抄出原文或步骤的案例，避免写成只有链接的空页。
 - 书斋案例（[X 分享帖](https://x.com/shion_takk/status/2122269101586526213)）收录了已整理的方法要点；完整 65 条工夫仍以 [note 原文](https://note.com/its_kobataka/n/n67bb2f8c9ce4) 为准，本库没有逐条重抄。
 - B站视频分析助手 2026-11-29 收了 2 条。Forge3d 那条的方法来自作者仓库的 README 与 SKILL，不是从 38 秒效果短片还原的步骤。笨蛋忍者那条只抄了简介可见部分；02:45 段落后仍有「展开更多」，其后章节可能未抄全，没有补写。
+- 本批从 2026-11-29 整理收了 4 条小红书案例（千里江山两篇合一条）；附条短技巧以及抄不到方法的笔记未收；未写出的安装命令和接线步骤没有补写。
 """
     (ROOT / "README.md").write_text(text, encoding="utf-8")
     print("wrote README.md")

@@ -856,6 +856,88 @@
     "markdown": "cases/zhihu/2026-11-29-shizhen-codex-blender-mcp-castle.md"
   },
   {
+    "slug": "2026-11-29-douzhuan-xingyi-qianli-jiangshan-24h",
+    "title": "24h做出国风游戏，制作流程与踩坑",
+    "group": "xiaohongshu",
+    "author": "斗转Xingyi",
+    "source_url": "https://www.xiaohongshu.com/explore/6b0b7f99000000002a02d07b?xsec_token=ABNDPRoThwZG5Qw6DdyFPSuxAQQlf0btHLDjWj-ZDRCLw=",
+    "published": "2026-11-29",
+    "collected": "2026-11-30",
+    "summary": "用 24 小时做浏览器可玩的《入卷：千里江山》：先灰盒验证路线，再用 Tripo 和 Blender 整理 39 个模型，人物减面后进 Mixamo，场景与交互用 Claude Code 和 Three.js。同一项目前一天的笔记补了从原画拆素材到对着画面修改的 4 步。",
+    "tags": [
+      "Blender",
+      "Tripo",
+      "Mixamo",
+      "Three.js",
+      "Claude Code",
+      "场景"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/xiaohongshu/2026-11-29-douzhuan-xingyi-qianli-jiangshan-24h.md"
+  },
+  {
+    "slug": "2026-11-29-shuangqichuan-deepseek-blender-ai-valley",
+    "title": "DeepSeek+blender建模AI河谷",
+    "group": "xiaohongshu",
+    "author": "霜绮川",
+    "source_url": "https://www.xiaohongshu.com/explore/6b0b3db4000000002301209e?xsec_token=ABNDPRoThwZG5Qw6DdyFPSu5qYyKk-wbdFmu2WP2yV-zY=",
+    "published": "2026-11-29",
+    "collected": "2026-11-30",
+    "summary": "用 DeepSeek 做未来游戏里的一幕河谷：提示词写了连续河床、错落山脊、湿泥河岸、十株竹子、夜蝶萤火虫和石桥宫殿。近景一推近就能看出塑料感和生硬。",
+    "tags": [
+      "DeepSeek",
+      "Blender",
+      "提示词",
+      "场景",
+      "植被"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/xiaohongshu/2026-11-29-shuangqichuan-deepseek-blender-ai-valley.md"
+  },
+  {
+    "slug": "2026-11-28-ai-friend-2014-imac-blender-mcp",
+    "title": "2014 iMac 再就业：AI + Blender 真跑通了",
+    "group": "xiaohongshu",
+    "author": "AI的朋友",
+    "source_url": "https://www.xiaohongshu.com/explore/6b0af13a0000000018024fff?xsec_token=ABSLBkHshUfu_nfzkOW6HYYHkmBO5IWXJCyoJ-9Rz0rPM=",
+    "published": "2026-11-28",
+    "collected": "2026-11-30",
+    "summary": "2014 款 27 寸 5K iMac 在 Big Sur 上 Codex 显示 0 tools；用 OCLP 非官方升到 macOS 15 后，ChatGPT / Codex 经 MCP 连上 Blender，可以用自然语言改模型。",
+    "tags": [
+      "Blender",
+      "Blender MCP",
+      "Codex",
+      "工具链"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/xiaohongshu/2026-11-28-ai-friend-2014-imac-blender-mcp.md"
+  },
+  {
+    "slug": "2026-11-28-qinglong-blender-pentagram",
+    "title": "Blender第28课｜手把手教你做立体的五角星",
+    "group": "xiaohongshu",
+    "author": "青龙",
+    "source_url": "https://www.xiaohongshu.com/explore/6b0ae9a80000000025008198?xsec_token=ABSLBkHshUfu_nfzkOW6HYYKDYx60AZe9Cw_gwUMDKWWM=",
+    "published": "2026-11-28",
+    "collected": "2026-11-30",
+    "summary": "在 Blender 4.5.2 LTS 里用 10 边柱体做立体五角星：线框中选顶点，侧面把 X 和 Y 缩到 0.47，再沿 Z 轴压扁。第 5 步只写了「选中这些顶点」。",
+    "tags": [
+      "Blender",
+      "硬表面",
+      "道具"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/xiaohongshu/2026-11-28-qinglong-blender-pentagram.md"
+  },
+  {
     "slug": "2026-11-20-bendannrenzhe-gemini-tripo-blender-mcp-character",
     "title": "从设定图做到可动 3D 角色：Gemini 4 Neon + Tripo + Blender MCP",
     "group": "bilibili",
