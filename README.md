@@ -17,13 +17,31 @@
 
 不收：纯效果展示、空泛推荐、没有方法说明的帖子、广告。提示词若没有在整理记录或原文中出现，本库不会编造。
 
-## 目录（首批 47 条）
+## 目录（首批 53 条）
 
 收录日期以 Asia/Shanghai 为准。下面每条都带标题、来源、日期和一句话要点。
 
 
-### X（原 Twitter）（29）
+### X（原 Twitter）（35）
 
+- [Tripo Studio MCP：在 Codex 里用已有 Studio 积分出模](cases/x/2026-11-30-cutetoxicguy-tripo-studio-mcp.md)  
+  来源：CuteGuy（@cutetoxicguy） · [原帖](https://x.com/cutetoxicguy/status/2127148203275419826) · 2026-11-30（Asia/Shanghai）  
+  两条 Codex 命令把已有 Tripo Studio 积分接到 MCP，浏览器里完成授权。生成资产仍消耗积分，不要和 CLI、本地 MCP、插件或开发者 API 搞混。
+- [cxp-character-forge：从二次元立绘做到可动 3D 角色](cases/x/2026-11-30-communismharuh1-cxp-character-forge.md)  
+  来源：HaruhI凉宫（@CommunismHaruh1） · [原帖](https://x.com/CommunismHaruh1/status/2127383747851125049) · 2026-11-30（Asia/Shanghai）  
+  开源 Skill 按立绘、建模、拆件、材质、绑骨、表情、裙发物理到三渲二和 MMD 走角色管线。安装原文是把 GitHub 链接交给 Codex，按 README 装 Skill 和依赖。
+- [mojulo：用可复现配方编译 3D 世界](cases/x/2026-11-30-cutetoxicguy-mojulo-recipe-compiler.md)  
+  来源：CuteGuy（@cutetoxicguy） · [原帖](https://x.com/cutetoxicguy/status/2127301256213323853) · 2026-11-30（Asia/Shanghai）  
+  Agent 把描述写成结构化 recipe，mojulo 再编译成可导出的 3D。需要 Node.js 22.14+，安装命令是 npx mojulo init。它不是新训练的 3D 基础模型。
+- [华强北场景：先跑通单个资产，再在 Tripo 画布里批量出 GLB](cases/x/2026-11-30-saccc-c-tripo-canvas-huaqiangbei-scene.md)  
+  来源：Sac（@Saccc_c） · [原帖](https://x.com/Saccc_c/status/2127356976036503957) · 2026-11-30（Asia/Shanghai）  
+  用 Image 2.5 出场景参考，在 Tripo Agentic Canvas 里判断哪些资产用 Tripo、哪些交给 Blender，先跑通单个资产再批量出可进游戏的 GLB。
+- [暗黑奇幻爪形护手：只走 Blender MCP 的完整道具提示词](cases/x/2026-11-30-maxt3chno-blender-mcp-clawed-gauntlet.md)  
+  来源：Max（@maxt3chno） · [原帖](https://x.com/maxt3chno/status/2127362438538412112) · 2026-11-30（Asia/Shanghai）  
+  一条可直接丢给 Blender MCP 的英文提示词：空场景起步、禁止外挂资产和参考图，做约 55 cm 的爪形护手，并用 8 万到 10 万三角和 EEVEE 实时展示验收。
+- [用 blender-skills 给 Tripo 模型做 3 秒质检和自动 LOD](cases/x/2026-11-30-terrylinooo-blender-skills-tripo-qa-lod.md)  
+  来源：Terry L.（@terrylinooo） · [原帖](https://x.com/terrylinooo/status/2127358081235575118) · 2026-11-30（Asia/Shanghai）  
+  用一套 MIT 许可的 28 个 Blender Skill，对一只 Tripo 怪物做网格质检和自动 LOD：3.3 秒抓到体外看不出的重叠面，先清理再减面。
 - [Golem MCP：一次对话串起概念图、网格、绑定、服装和动作](cases/x/2026-11-29-cutetoxicguy-golem-mcp-character-pipeline.md)  
   来源：CuteGuy（@cutetoxicguy） · [原帖](https://x.com/cutetoxicguy/status/2126956835617812965) · 2026-11-29（Asia/Shanghai）  
   Golem MCP 按阶段把概念图、网格、绑定、服装和动作接到不同工具，并支持正在运行的 Blender。它是编排框架，不是一键模型，本地复现成本不低。
@@ -205,3 +223,4 @@ ai-modeling-kb/
 - B站视频分析助手 2026-11-29 收了 2 条。Forge3d 那条的方法来自作者仓库的 README 与 SKILL，不是从 38 秒效果短片还原的步骤。笨蛋忍者那条只抄了简介可见部分；02:45 段落后仍有「展开更多」，其后章节可能未抄全，没有补写。
 - B站视频分析助手 2026-11-30 收了 3 条。浮空纽约抄的是 UP 主评论里的 Three.js / GLSL 程序化体素与 12 秒循环交付提示词，不是 Blender 或 Maya 手工建模；视频本身是成片展示，简介只有「提示词在评论区」。丛雨发饰抄自简介，游戏目录和 Blender 工程路径是作者本机路径，需要替换，解包游戏素材作参考时需自行注意授权。霍格沃茨把简介约束和评论英文提示词分成两段，简介说来源是 X @givros，没有具体帖子链接。薛定谔船长 / BV1tg1SzUE6h，以及圣城、陆家嘴、Tripo H3.5，因页面上抄不到完整步骤或提示词，没有收录。
 - 本批从 2026-11-29 整理收了 4 条小红书案例（千里江山两篇合一条）；附条短技巧以及抄不到方法的笔记未收；未写出的安装命令和接线步骤没有补写。
+- X 建模帖助手「今晚的 3D 建模帖整理」2026-11-30 晚间收了第 1、2、3、5、6、7 条。第 4 条（@awe0_io，[arjun988/blender-skills](https://github.com/arjun988/blender-skills)）只有仓库指针和 blender-director 的高层顺序，没有可复制的安装命令或完整步骤，没有收录；它和 EL4CTEO 那套 28 个 Skill 不是同一个仓库。第 8 条（Kin，[原帖](https://x.com/KinGao476942/status/2127383620927262992)，[B 站实操视频](https://b23.tv/WFKdtor)）完整提示词在 B 站，整理写明「提示词以视频为准，不要自行补写」，没有收录，也没有按视频补写。第 9 条（@krienknight，[原帖](https://x.com/krienknight/status/2127291563747504610)，[只读画布](https://youart.ai/zh/canvas/c94c92c6-7341-41e2-ab17-c2dced9b08c5)）完整提示词在画布里，整理写明「这里不编造」，没有打开画布补写。Max 爪形护手提示词里 WORKING FOLDER 路径是空的，没有补工作目录。Terry L. 的 3 秒质检和自动 LOD 没有补写整理里缺失的贴图缩小 Blender 命令；@dawngames2017 的更正写进同一篇，不另立案例。这篇质检/LOD 与已收录的 52 个 Boss 绑骨质检、以及 tanp9jo 的 28 个 Skill 安装公告不是同一篇。cxp-character-forge 只保留原文「把 GitHub 链接扔给 Codex，让它按 README 安装 Skill 和依赖」，没有编造安装命令、README 步骤或 Houdini 做法。Sac 那条作者另有带 Tripo 促销的短帖，案例不引导购买。Tripo Studio MCP 生成资产仍消耗积分。mojulo 可选的 Blender、ComfyUI 或外部出模需要另装，复杂结果仍要美术和玩法验收。

@@ -1,5 +1,133 @@
 [
   {
+    "slug": "2026-11-30-cutetoxicguy-tripo-studio-mcp",
+    "title": "Tripo Studio MCP：在 Codex 里用已有 Studio 积分出模",
+    "group": "x",
+    "author": "CuteGuy（@cutetoxicguy）",
+    "source_url": "https://x.com/cutetoxicguy/status/2127148203275419826",
+    "published": "2026-11-30",
+    "collected": "2026-11-30",
+    "summary": "两条 Codex 命令把已有 Tripo Studio 积分接到 MCP，浏览器里完成授权。生成资产仍消耗积分，不要和 CLI、本地 MCP、插件或开发者 API 搞混。",
+    "tags": [
+      "Tripo",
+      "MCP",
+      "Codex",
+      "工具链",
+      "游戏资产"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-11-30-cutetoxicguy-tripo-studio-mcp.md"
+  },
+  {
+    "slug": "2026-11-30-communismharuh1-cxp-character-forge",
+    "title": "cxp-character-forge：从二次元立绘做到可动 3D 角色",
+    "group": "x",
+    "author": "HaruhI凉宫（@CommunismHaruh1）",
+    "source_url": "https://x.com/CommunismHaruh1/status/2127383747851125049",
+    "published": "2026-11-30",
+    "collected": "2026-11-30",
+    "summary": "开源 Skill 按立绘、建模、拆件、材质、绑骨、表情、裙发物理到三渲二和 MMD 走角色管线。安装原文是把 GitHub 链接交给 Codex，按 README 装 Skill 和依赖。",
+    "tags": [
+      "角色",
+      "Blender",
+      "Codex",
+      "工具链",
+      "绑骨"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-11-30-communismharuh1-cxp-character-forge.md"
+  },
+  {
+    "slug": "2026-11-30-cutetoxicguy-mojulo-recipe-compiler",
+    "title": "mojulo：用可复现配方编译 3D 世界",
+    "group": "x",
+    "author": "CuteGuy（@cutetoxicguy）",
+    "source_url": "https://x.com/cutetoxicguy/status/2127301256213323853",
+    "published": "2026-11-30",
+    "collected": "2026-11-30",
+    "summary": "Agent 把描述写成结构化 recipe，mojulo 再编译成可导出的 3D。需要 Node.js 22.14+，安装命令是 npx mojulo init。它不是新训练的 3D 基础模型。",
+    "tags": [
+      "工具链",
+      "场景",
+      "城市生成",
+      "Codex",
+      "Godot",
+      "Unity"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-11-30-cutetoxicguy-mojulo-recipe-compiler.md"
+  },
+  {
+    "slug": "2026-11-30-saccc-c-tripo-canvas-huaqiangbei-scene",
+    "title": "华强北场景：先跑通单个资产，再在 Tripo 画布里批量出 GLB",
+    "group": "x",
+    "author": "Sac（@Saccc_c）",
+    "source_url": "https://x.com/Saccc_c/status/2127356976036503957",
+    "published": "2026-11-30",
+    "collected": "2026-11-30",
+    "summary": "用 Image 2.5 出场景参考，在 Tripo Agentic Canvas 里判断哪些资产用 Tripo、哪些交给 Blender，先跑通单个资产再批量出可进游戏的 GLB。",
+    "tags": [
+      "Tripo",
+      "Blender",
+      "场景",
+      "城市生成",
+      "提示词",
+      "Unity"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-11-30-saccc-c-tripo-canvas-huaqiangbei-scene.md"
+  },
+  {
+    "slug": "2026-11-30-maxt3chno-blender-mcp-clawed-gauntlet",
+    "title": "暗黑奇幻爪形护手：只走 Blender MCP 的完整道具提示词",
+    "group": "x",
+    "author": "Max（@maxt3chno）",
+    "source_url": "https://x.com/maxt3chno/status/2127362438538412112",
+    "published": "2026-11-30",
+    "collected": "2026-11-30",
+    "summary": "一条可直接丢给 Blender MCP 的英文提示词：空场景起步、禁止外挂资产和参考图，做约 55 cm 的爪形护手，并用 8 万到 10 万三角和 EEVEE 实时展示验收。",
+    "tags": [
+      "Blender",
+      "Blender MCP",
+      "道具",
+      "提示词",
+      "验收"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-11-30-maxt3chno-blender-mcp-clawed-gauntlet.md"
+  },
+  {
+    "slug": "2026-11-30-terrylinooo-blender-skills-tripo-qa-lod",
+    "title": "用 blender-skills 给 Tripo 模型做 3 秒质检和自动 LOD",
+    "group": "x",
+    "author": "Terry L.（@terrylinooo）",
+    "source_url": "https://x.com/terrylinooo/status/2127358081235575118",
+    "published": "2026-11-30",
+    "collected": "2026-11-30",
+    "summary": "用一套 MIT 许可的 28 个 Blender Skill，对一只 Tripo 怪物做网格质检和自动 LOD：3.3 秒抓到体外看不出的重叠面，先清理再减面。",
+    "tags": [
+      "Tripo",
+      "Blender",
+      "游戏资产",
+      "验收",
+      "工具链"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-11-30-terrylinooo-blender-skills-tripo-qa-lod.md"
+  },
+  {
     "slug": "2026-11-29-cutetoxicguy-golem-mcp-character-pipeline",
     "title": "Golem MCP：一次对话串起概念图、网格、绑定、服装和动作",
     "group": "x",

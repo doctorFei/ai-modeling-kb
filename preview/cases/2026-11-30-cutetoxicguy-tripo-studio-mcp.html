@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tripo Studio MCP：在 Codex 里用已有 Studio 积分出模 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>Tripo Studio MCP：在 Codex 里用已有 Studio 积分出模</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-11-30 发布</p>
+      <h1>Tripo Studio MCP：在 Codex 里用已有 Studio 积分出模</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://x.com/cutetoxicguy/status/2127148203275419826">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">两条 Codex 命令把已有 Tripo Studio 积分接到 MCP，浏览器里完成授权。生成资产仍消耗积分，不要和 CLI、本地 MCP、插件或开发者 API 搞混。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/cutetoxicguy/status/2127148203275419826" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/cutetoxicguy/status/2127148203275419826">原帖</a></li>
+<li><strong>相关链接：</strong> <a href="https://www.tripo3d.ai/blog/ai-mcp">官方说明</a></li>
+<li><strong>作者：</strong> CuteGuy（@cutetoxicguy）</li>
+<li><strong>发布日期：</strong> 整理未给出确切发布日；YAML <code>published</code> 使用收录日 2026-11-30（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-11-30（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 建模帖助手「今晚的 3D 建模帖整理」2026-11-30 第 7 条</li>
+<li><strong>适用场景：</strong> 在写游戏或场景代码的同一会话里出资产，再接到本地 Blender 质检。生成资产仍消耗 Tripo Studio 积分。</li>
+<li><strong>标签：</strong> <code>Tripo</code> · <code>MCP</code> · <code>Codex</code> · <code>工具链</code> · <code>游戏资产</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。官方说明见 <a href="https://www.tripo3d.ai/blog/ai-mcp">Tripo AI MCP</a>。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>不需要另开开发者 API Key，走已有 Tripo Studio 积分。Codex、Claude Code、Cursor 都可以按官方说明调用。下面只抄整理里给出的 Codex 安装和一条示例指令。</p>
+<p>Codex 安装（原文）：</p>
+<pre><code class="language-bash">codex mcp add tripo --url https://msapi.tripo3d.ai/mcp --oauth-client-id studio-codex
+codex mcp login tripo
+</code></pre>
+<p>浏览器里完成 Studio 授权。</p>
+<p>示例指令：</p>
+<pre><code class="language-text">Create a stylized medieval treasure chest, generate the model, and show me the result before adding it to my game
+</code></pre>
+<p>生成资产仍消耗积分，MCP 本身不免费。不要和 Tripo CLI、CLI 自带的本地 MCP、Codex Tripo 插件、开发者 API 搞混，认证和工作流都不一样。</p>
+<h2>备注</h2>
+<ul>
+<li>整理未给出确切发布日。文件名以及 YAML 的 <code>published</code>、<code>collected</code> 使用收录日 2026-11-30，不把收录日写成原帖发布时间。</li>
+<li>生成资产仍消耗积分，MCP 本身不免费。不要和 Tripo CLI、CLI 自带的本地 MCP、Codex Tripo 插件、开发者 API 搞混。</li>
+<li>整理建议和本地 Blender 质检串起来。同批 Terry L. 的网格质检与自动 LOD 是另一篇，见 <code>cases/x/2026-11-30-terrylinooo-blender-skills-tripo-qa-lod.md</code>。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-11-30（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
