@@ -1,6 +1,6 @@
 # AI 建模案例库
 
-这是王鹏飞的 AI 建模提示词与流程案例库。它把已经在 X、知乎、B站等处整理过的、**带详细提示词或完整制作流程**的 3D / AI 建模案例，写成统一的 Markdown，并配一个方便阅读的预览页。
+这是王鹏飞的 AI 建模提示词与流程案例库。它把已经在 X、知乎、小红书、B站等处整理过的、**带详细提示词或完整制作流程**的 3D / AI 建模案例，写成统一的 Markdown，并配一个方便阅读的预览页。
 
 案例都注明原作者和出处，**不是本库作者的原创作品**。完整原文以源链接为准。
 
@@ -17,7 +17,7 @@
 
 不收：纯效果展示、空泛推荐、没有方法说明的帖子、广告。提示词若没有在整理记录或原文中出现，本库不会编造。
 
-## 目录（首批 40 条）
+## 目录（首批 44 条）
 
 收录日期以 Asia/Shanghai 为准。下面每条都带标题、来源、日期和一句话要点。
 
@@ -140,6 +140,20 @@
 - [用 Codex 和社区版 Blender MCP 分三轮建一座 3D 城堡](cases/zhihu/2026-11-29-shizhen-codex-blender-mcp-castle.md)  
   来源：石臻说AI · [知乎专栏原文](https://zhuanlan.zhihu.com/p/2061810201972454882) · 2026-07-18（Asia/Shanghai）  
   Codex 用 uvx blender-mcp 的绝对路径连上社区版 Blender MCP，先做只读检查，再分三轮搭城堡、补内院，并用两台相机按当前可用的 Eevee 出图。
+### 小红书（4）
+
+- [24h做出国风游戏，制作流程与踩坑](cases/xiaohongshu/2026-11-29-douzhuan-xingyi-qianli-jiangshan-24h.md)  
+  来源：斗转Xingyi · [小红书笔记](https://www.xiaohongshu.com/explore/6b0b7f99000000002a02d07b?xsec_token=ABNDPRoThwZG5Qw6DdyFPSuxAQQlf0btHLDjWj-ZDRCLw=) · 2026-11-29（Asia/Shanghai）  
+  用 24 小时做浏览器可玩的《入卷：千里江山》：先灰盒验证路线，再用 Tripo 和 Blender 整理 39 个模型，人物减面后进 Mixamo，场景与交互用 Claude Code 和 Three.js。同一项目前一天的笔记补了从原画拆素材到对着画面修改的 4 步。
+- [DeepSeek+blender建模AI河谷](cases/xiaohongshu/2026-11-29-shuangqichuan-deepseek-blender-ai-valley.md)  
+  来源：霜绮川 · [小红书笔记](https://www.xiaohongshu.com/explore/6b0b3db4000000002301209e?xsec_token=ABNDPRoThwZG5Qw6DdyFPSu5qYyKk-wbdFmu2WP2yV-zY=) · 2026-11-29（Asia/Shanghai）  
+  用 DeepSeek 做未来游戏里的一幕河谷：提示词写了连续河床、错落山脊、湿泥河岸、十株竹子、夜蝶萤火虫和石桥宫殿。近景一推近就能看出塑料感和生硬。
+- [2014 iMac 再就业：AI + Blender 真跑通了](cases/xiaohongshu/2026-11-28-ai-friend-2014-imac-blender-mcp.md)  
+  来源：AI的朋友 · [小红书笔记](https://www.xiaohongshu.com/explore/6b0af13a0000000018024fff?xsec_token=ABSLBkHshUfu_nfzkOW6HYYHkmBO5IWXJCyoJ-9Rz0rPM=) · 2026-11-28（Asia/Shanghai）  
+  2014 款 27 寸 5K iMac 在 Big Sur 上 Codex 显示 0 tools；用 OCLP 非官方升到 macOS 15 后，ChatGPT / Codex 经 MCP 连上 Blender，可以用自然语言改模型。
+- [Blender第28课｜手把手教你做立体的五角星](cases/xiaohongshu/2026-11-28-qinglong-blender-pentagram.md)  
+  来源：青龙 · [小红书笔记](https://www.xiaohongshu.com/explore/6b0ae9a80000000025008198?xsec_token=ABSLBkHshUfu_nfzkOW6HYYKDYx60AZe9Cw_gwUMDKWWM=) · 2026-11-28（Asia/Shanghai）  
+  在 Blender 4.5.2 LTS 里用 10 边柱体做立体五角星：线框中选顶点，侧面把 X 和 Y 缩到 0.47，再沿 Z 轴压扁。第 5 步只写了「选中这些顶点」。
 ### B站（2）
 
 - [从设定图做到可动 3D 角色：Gemini 4 Neon + Tripo + Blender MCP](cases/bilibili/2026-11-20-bendannrenzhe-gemini-tripo-blender-mcp-character.md)  
@@ -156,6 +170,7 @@ ai-modeling-kb/
   README.md                 本说明与目录
   cases/x/                  来自 X 建模帖助手、X 助手整理的案例
   cases/zhihu/              来自知乎助手整理的案例
+  cases/xiaohongshu/        来自小红书助手整理的案例
   cases/bilibili/           来自 B站视频分析助手整理的案例
   cases/other/              其他来源（本批未使用）
   references/               较长的衍生文档，例如成都沙盘 Codex 任务书
@@ -170,7 +185,7 @@ ai-modeling-kb/
 
 1. 把新的达标案例写成与现有文件相同的 Markdown（含 YAML 头信息）。
 2. 在本目录运行 `scripts/build_preview.py`（需要 PyYAML 与 Markdown），更新预览页和本 README 目录。
-3. X 建模帖助手的例行整理大约在每天 21:00（Asia/Shanghai）；知乎助手大约在每天 09:00（Asia/Shanghai）；B站视频分析助手的每日整理大约在每天 19:00（Asia/Shanghai）。例行交付后，再按同一标准把新案例补进来。
+3. X 建模帖助手的例行整理大约在每天 21:00（Asia/Shanghai）；知乎助手大约在每天 09:00（Asia/Shanghai）；小红书助手的例行整理大约每天 10:00（Asia/Shanghai）；B站视频分析助手的每日整理大约在每天 19:00（Asia/Shanghai）。例行交付后，再按同一标准把新案例补进来。
 
 ## 本批缺口
 
@@ -179,3 +194,4 @@ ai-modeling-kb/
 - X 助手还有多篇每日「Codex 与 3D 好文精选」（例如神社参道、医院院区、霓虹夜市等）。这些篇目在对话里主要是导读，完整提示词或逐步原文多数仍在站外文章中，本批优先收入了已经抄出原文或步骤的案例，避免写成只有链接的空页。
 - 书斋案例（[X 分享帖](https://x.com/shion_takk/status/2122269101586526213)）收录了已整理的方法要点；完整 65 条工夫仍以 [note 原文](https://note.com/its_kobataka/n/n67bb2f8c9ce4) 为准，本库没有逐条重抄。
 - B站视频分析助手 2026-11-29 收了 2 条。Forge3d 那条的方法来自作者仓库的 README 与 SKILL，不是从 38 秒效果短片还原的步骤。笨蛋忍者那条只抄了简介可见部分；02:45 段落后仍有「展开更多」，其后章节可能未抄全，没有补写。
+- 本批从 2026-11-29 整理收了 4 条小红书案例（千里江山两篇合一条）；附条短技巧以及抄不到方法的笔记未收；未写出的安装命令和接线步骤没有补写。

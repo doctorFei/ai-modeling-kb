@@ -14,6 +14,8 @@
   --zhihu-soft: #e6eef7;
   --bilibili: #c23b6e;
   --bilibili-soft: #f8e4ec;
+  --xiaohongshu: #ff2442;
+  --xiaohongshu-soft: #ffece8;
   --shadow: 0 1px 0 rgba(43, 36, 28, 0.04), 0 14px 36px rgba(43, 36, 28, 0.07);
   --serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "Libertinus Serif", Georgia, serif;
   --sans: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
@@ -261,6 +263,7 @@ a:hover { color: #7a2b23; }
 }
 .badge-x { background: var(--ink); color: #fffaf2; }
 .badge-zhihu { background: var(--zhihu-soft); color: var(--zhihu); }
+.badge-xiaohongshu { background: var(--xiaohongshu-soft); color: var(--xiaohongshu); }
 .badge-bilibili { background: var(--bilibili-soft); color: var(--bilibili); }
 .badge-other { background: var(--tea-soft); color: var(--tea); }
 .card h3 {
