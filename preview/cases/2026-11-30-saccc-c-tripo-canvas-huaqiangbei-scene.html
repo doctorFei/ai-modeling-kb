@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>华强北场景：先跑通单个资产，再在 Tripo 画布里批量出 GLB · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>华强北场景：先跑通单个资产，再在 Tripo 画布里批量出 GLB</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-11-30 发布</p>
+      <h1>华强北场景：先跑通单个资产，再在 Tripo 画布里批量出 GLB</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://x.com/Saccc_c/status/2127356976036503957">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">用 Image 2.5 出场景参考，在 Tripo Agentic Canvas 里判断哪些资产用 Tripo、哪些交给 Blender，先跑通单个资产再批量出可进游戏的 GLB。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/Saccc_c/status/2127356976036503957" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/Saccc_c/status/2127356976036503957">原帖</a></li>
+<li><strong>相关链接：</strong> <a href="https://studio.tripo3d.ai/canvas/share/01a209a0-4741-79fe-ab44-4459672914ba?invite_code=H2DB1X">开源画布（只读分享，含工作流）</a></li>
+<li><strong>作者：</strong> Sac（@Saccc_c）</li>
+<li><strong>发布日期：</strong> 整理未给出确切发布日；YAML <code>published</code> 使用收录日 2026-11-30（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-11-30（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 建模帖助手「今晚的 3D 建模帖整理」2026-11-30 第 1 条</li>
+<li><strong>适用场景：</strong> 城市、街景和室内外大场景的批量资产。先拆资产再批量出 GLB，Blender 负责质感，再在 Blender、Unity 或 Unreal 里摆场景。</li>
+<li><strong>标签：</strong> <code>Tripo</code> · <code>Blender</code> · <code>场景</code> · <code>城市生成</code> · <code>提示词</code> · <code>Unity</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。画布链接是只读分享。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>作者说用 Claude 配这套流程，不到 2 小时做出 GTA Shenzhen 华强北实机场景，含数百件物品的建模和布局。下面是整理抄出的五步，以及给画布 Agent 的提示词。</p>
+<pre><code class="language-text">1. 用 Image 2.5 出场景参考图
+2. 在 Tripo Agentic Canvas 上传场景图，让 Agent 判断哪些资产用 Tripo 生成、哪些交给 Blender
+3. 先跑通单个资产全流程：多视图 → 3D 模型 → 重拓扑 → 贴图
+4. 再让 Agent 按同一流程批量生成剩余资产
+5. Blender 做微调和质感，最后在 Blender / Unity / Unreal 里布局
+</code></pre>
+<p>可复制提示词（给画布 Agent）：</p>
+<pre><code class="language-text">对「资产名」进行建模操作：多视图 → 3D 模型 → 重拓扑 → UV 与贴图 → PBR 材质，输出可直接进游戏的GLB模型
+</code></pre>
+<p>评论里的两条提醒（整理转述）：</p>
+<pre><code class="language-text">批量前先加尺寸、轴心和材质命名检查清单。
+华强北这类街景要故意打乱比例和磨损，避免店面材质一个味。
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>整理未给出确切发布日。文件名以及 YAML 的 <code>published</code>、<code>collected</code> 使用收录日 2026-11-30，不把收录日写成原帖发布时间。</li>
+<li>作者另有一条带 Tripo 促销的短帖。工作流本身可以复用。本条不引导购买。</li>
+<li>整理没有给出那条促销短帖的链接，这里不补。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-11-30（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
