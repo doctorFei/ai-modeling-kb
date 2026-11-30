@@ -17,7 +17,7 @@
 
 不收：纯效果展示、空泛推荐、没有方法说明的帖子、广告。提示词若没有在整理记录或原文中出现，本库不会编造。
 
-## 目录（首批 37 条）
+## 目录（首批 40 条）
 
 收录日期以 Asia/Shanghai 为准。下面每条都带标题、来源、日期和一句话要点。
 
@@ -111,8 +111,11 @@
 - [Claude + Blender MCP 做深夜洗衣店：作者原串步骤](cases/x/2026-10-10-hayashimon-late-night-laundry.md)  
   来源：ハヤシモン｜AI × 個人開発（@hayashimon1） · [原帖](https://x.com/hayashimon1/status/2108913484805406859) · 2026-10-10（Asia/Shanghai）  
   不手操 Blender，用 Claude Opus 5.5 + Blender MCP 做雨夜洗衣店短片：先出完成图再排空间，按空间→模型→质感升级，污渍做成共用节点组。
-### 知乎（6）
+### 知乎（9）
 
+- [用 Claude Code 和 Blender MCP 做低模女性法师](cases/zhihu/2026-11-29-lingyi-houzi-claude-blender-lowpoly-mage.md)  
+  来源：零一猴子 · [知乎回答](https://www.zhihu.com/question/2061446997496935208/answer/2110361123396515269) · 2026-11-29（Asia/Shanghai）  
+  Claude Code 接 mcp-for-blender，用 /mcp 确认连通后先在 Plan 模式写计划，再切到 Auto，按一条低模女性法师提示词分步建模。
 - [Codex + GPT-6 Astra 开 Blender 复刻《Stray》：开源 skill 与 8 条硬规矩](cases/zhihu/2026-11-28-allen-blender-visual-craft-stray.md)  
   来源：Allen · [知乎专栏原文](https://zhuanlan.zhihu.com/p/2095275835993372554) · 2026-11-28（Asia/Shanghai）  
   开源 skill `blender-visual-craft`，把「怎么不让 AI 糊弄」写成 8 条硬规矩，并附展示模型、精细产品/建筑、场景氛围、工程返工四套请求模板。
@@ -122,6 +125,12 @@
 - [用 GPT-6 Astra 操控 Blender：天坛祈年殿与摩托车组装动画](cases/zhihu/2026-11-28-kazike-gpt6-astra-blender-qiniandian.md)  
   来源：数字生命卡兹克 · [知乎专栏原文](https://zhuanlan.zhihu.com/p/2080660903385736479) · 2026-11-28（Asia/Shanghai）  
   讲清 Computer Use、官方 Blender MCP、CLI 跑脚本三条路，文中有天坛祈年殿和 2026 Indian Chief 摩托车组装动画两段可抄长提示词。
+- [用 Claude Code 和 blueprint 把平面图建成可漫游的 3D 建筑](cases/zhihu/2026-11-26-techcat-claude-blueprint-floorplan-building.md)  
+  来源：techcat · [知乎专栏原文](https://zhuanlan.zhihu.com/p/2109241484893500882) · 2026-11-26（Asia/Shanghai）  
+  Claude Code（作者用 Opus 5.5）加上开源 Skill Nyxera0x/blueprint，在 Blender 4.2+ 里把平面图读成米制数据，按构件用 Python 建房，再以 960×540、32 采样对照返工。
+- [用 Gemini Neon 和 Blender MCP 做道具、建筑场景和局部修改](cases/zhihu/2026-11-25-laojin-gemini-neon-blender-mcp-assets.md)  
+  来源：老金独立开发 · [知乎专栏原文](https://zhuanlan.zhihu.com/p/2108759630587367513) · 2026-11-25（Asia/Shanghai）  
+  在 Cursor 或 Antigravity 里用 Gemini Neon 接社区 Blender MCP。按官方方式装好 uv 之后，用三份模板分别做自动贩卖机、扎哈式博物馆场景，以及灯光、材质和环绕相机的局部调整。
 - [用小米 MiMo 2.6 和社区版 Blender MCP 复原一小片苏州园林](cases/zhihu/2026-11-29-jackcui-mimo-blender-suzhou-garden.md)  
   来源：Jack-Cui · [知乎专栏原文](https://zhuanlan.zhihu.com/p/2086500380385473722) · 2026-09-24（Asia/Shanghai）  
   把小米 MiMo 2.6 API 接到 Codex 和社区版 Blender MCP，从宣传视频抽出多角度参考图，拆成白底组件后再按 dream-loop 的缺口清单分轮补到写实。
@@ -165,7 +174,7 @@ ai-modeling-kb/
 
 ## 本批缺口
 
-- 知乎助手 2026-11-28 首批 3 篇只记下了流程要点，没有抄录原文中的长提示词或 8 条规矩全文；专栏页在本批抓取时返回 403，因此那 3 篇需要打开原文才能复制完整提示词。2026-11-29 的每日整理另收了苏州园林、Reasonix / DeepSeek 地下城、Codex 城堡 3 篇；整理里没有抄出的水体、Nishita 与体积雾完整参数、uv 安装、config.toml、Online Access，以及 Blender 5.2 的 bpy 避坑代码，没有补写。
+- 知乎助手 2026-11-28 首批 3 篇只记下了流程要点，没有抄录原文中的长提示词或 8 条规矩全文；专栏页在本批抓取时返回 403，因此那 3 篇需要打开原文才能复制完整提示词。2026-11-29 的每日整理另收了苏州园林、Reasonix / DeepSeek 地下城、Codex 城堡 3 篇；整理里没有抄出的水体、Nishita 与体积雾完整参数、uv 安装、config.toml、Online Access，以及 Blender 5.2 的 bpy 避坑代码，没有补写。2026-11-30 的每日整理另收了平面图可漫游建筑、Gemini Neon 三套资产模板、低模法师 3 篇。techcat 文中的风格参考、`--look` 光照切换、组装动画 / timeline.json、室内漫游、音效模板，以及套到户型图上的指令，整理只说明文中有，没有逐字抄出，因此没有补写；第 9 步英文提示词作者提示疑似误贴，也没有收录。老金那篇只保留「用官方方式安装 uv，不要 pip install uv」，没有补官方安装脚本或手写 mcp 配置正文。零一猴子回答的安装步骤更短，未写出的命令指向 GitHub，没有编造。
 - X 建模帖助手已交付 2026-11-28 的首份整理。其中第 9 条（scenario-labs/skills 导览）被明确写成「不是逐步建模教程」，本批未收入。第 8 条作者声称 CLAUDE.md 在回复里，公开线程中未找到，故只保留已核对的 4 条验收标准。
 - X 助手还有多篇每日「Codex 与 3D 好文精选」（例如神社参道、医院院区、霓虹夜市等）。这些篇目在对话里主要是导读，完整提示词或逐步原文多数仍在站外文章中，本批优先收入了已经抄出原文或步骤的案例，避免写成只有链接的空页。
 - 书斋案例（[X 分享帖](https://x.com/shion_takk/status/2122269101586526213)）收录了已整理的方法要点；完整 65 条工夫仍以 [note 原文](https://note.com/its_kobataka/n/n67bb2f8c9ce4) 为准，本库没有逐条重抄。

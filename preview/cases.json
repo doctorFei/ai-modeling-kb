@@ -660,6 +660,27 @@
     "markdown": "cases/x/2026-10-10-hayashimon-late-night-laundry.md"
   },
   {
+    "slug": "2026-11-29-lingyi-houzi-claude-blender-lowpoly-mage",
+    "title": "用 Claude Code 和 Blender MCP 做低模女性法师",
+    "group": "zhihu",
+    "author": "零一猴子",
+    "source_url": "https://www.zhihu.com/question/2061446997496935208/answer/2110361123396515269",
+    "published": "2026-11-29",
+    "collected": "2026-11-30",
+    "summary": "Claude Code 接 mcp-for-blender，用 /mcp 确认连通后先在 Plan 模式写计划，再切到 Auto，按一条低模女性法师提示词分步建模。",
+    "tags": [
+      "Blender",
+      "Blender MCP",
+      "Claude Code",
+      "角色",
+      "提示词"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/zhihu/2026-11-29-lingyi-houzi-claude-blender-lowpoly-mage.md"
+  },
+  {
     "slug": "2026-11-28-allen-blender-visual-craft-stray",
     "title": "Codex + GPT-6 Astra 开 Blender 复刻《Stray》：开源 skill 与 8 条硬规矩",
     "group": "zhihu",
@@ -723,6 +744,50 @@
     "images": [],
     "video": "",
     "markdown": "cases/zhihu/2026-11-28-kazike-gpt6-astra-blender-qiniandian.md"
+  },
+  {
+    "slug": "2026-11-26-techcat-claude-blueprint-floorplan-building",
+    "title": "用 Claude Code 和 blueprint 把平面图建成可漫游的 3D 建筑",
+    "group": "zhihu",
+    "author": "techcat",
+    "source_url": "https://zhuanlan.zhihu.com/p/2109241484893500882",
+    "published": "2026-11-26",
+    "collected": "2026-11-30",
+    "summary": "Claude Code（作者用 Opus 5.5）加上开源 Skill Nyxera0x/blueprint，在 Blender 4.2+ 里把平面图读成米制数据，按构件用 Python 建房，再以 960×540、32 采样对照返工。",
+    "tags": [
+      "Blender",
+      "Claude Code",
+      "Skill",
+      "建筑",
+      "提示词",
+      "验收"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/zhihu/2026-11-26-techcat-claude-blueprint-floorplan-building.md"
+  },
+  {
+    "slug": "2026-11-25-laojin-gemini-neon-blender-mcp-assets",
+    "title": "用 Gemini Neon 和 Blender MCP 做道具、建筑场景和局部修改",
+    "group": "zhihu",
+    "author": "老金独立开发",
+    "source_url": "https://zhuanlan.zhihu.com/p/2108759630587367513",
+    "published": "2026-11-25",
+    "collected": "2026-11-30",
+    "summary": "在 Cursor 或 Antigravity 里用 Gemini Neon 接社区 Blender MCP。按官方方式装好 uv 之后，用三份模板分别做自动贩卖机、扎哈式博物馆场景，以及灯光、材质和环绕相机的局部调整。",
+    "tags": [
+      "Blender",
+      "Blender MCP",
+      "Gemini",
+      "道具",
+      "建筑",
+      "提示词"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/zhihu/2026-11-25-laojin-gemini-neon-blender-mcp-assets.md"
   },
   {
     "slug": "2026-11-29-jackcui-mimo-blender-suzhou-garden",
