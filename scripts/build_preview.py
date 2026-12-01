@@ -1,11 +1,17 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Generate preview/ static site and refresh README.md index from case markdown."""
+"""Generate preview/ static site and refresh README.md index from case markdown.
+
+Standalone guides under guides/<slug>/README.md are rendered separately.
+They are ordinary GitHub Markdown and are not counted as cases.
+"""
 from __future__ import annotations
 
 import datetime
 import json
 import html
+import re
+import shutil
 from pathlib import Path
 
 import markdown
@@ -13,7 +19,9 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 CASES = ROOT / "cases"
+GUIDES = ROOT / "guides"
 PREVIEW = ROOT / "preview"
+_BARE_URL = re.compile(r"(?<![\(\<\"'])(https?://[^\s<>)\]]+)")
 
 GROUP_LABEL = {"x": "X（原 Twitter）", "zhihu": "知乎", "xiaohongshu": "小红书", "bilibili": "B站", "other": "其他来源"}
 GROUP_ORDER = ["x", "zhihu", "xiaohongshu", "bilibili", "other"]
@@ -41,9 +49,10 @@ PINNED_TAGS = [
 ]
 
 
-def load_cases() -> list[dict]:
+def load_cases(cases_dir: Path | None = None) -> list[dict]:
+    base = CASES if cases_dir is None else cases_dir
     items = []
-    for path in sorted(CASES.rglob("*.md")):
+    for path in sorted(base.rglob("*.md")):
         raw = path.read_text(encoding="utf-8")
         if not raw.startswith("---"):
             raise SystemExit(f"missing front matter: {path}")
@@ -51,7 +60,10 @@ def load_cases() -> list[dict]:
         meta = yaml.safe_load(fm)
         meta["body"] = body.strip()
         meta["path"] = path
-        meta["rel"] = path.relative_to(ROOT).as_posix()
+        try:
+            meta["rel"] = path.relative_to(ROOT).as_posix()
+        except ValueError:
+            meta["rel"] = path.as_posix()
         meta["slug"] = meta.get("slug") or path.stem
         items.append(meta)
     items.sort(key=lambda m: (GROUP_ORDER.index(m["group"]) if m["group"] in GROUP_ORDER else 9,
@@ -82,6 +94,72 @@ def md_to_html(text: str) -> str:
         text,
         extensions=["fenced_code", "tables", "sane_lists"],
     )
+
+
+def guide_title_summary(text: str) -> tuple[str, str]:
+    """Title from the leading H1, card summary from the first sentence after it."""
+    lines = text.splitlines()
+    title = ""
+    index = 0
+    if lines and lines[0].startswith("# "):
+        title = lines[0][2:].strip()
+        index = 1
+    while index < len(lines) and not lines[index].strip():
+        index += 1
+    paragraph: list[str] = []
+    while index < len(lines) and lines[index].strip() and not lines[index].startswith(("#", "!", ">", "-", "|")):
+        paragraph.append(lines[index].strip())
+        index += 1
+    summary = " ".join(paragraph).strip()
+    if "。" in summary:
+        summary = summary.split("。", 1)[0] + "。"
+    return title, summary
+
+
+def guide_body_markdown(text: str) -> str:
+    """Lift only the leading H1. Keep the intro paragraph in the article body."""
+    lines = text.splitlines()
+    if lines and lines[0].startswith("# "):
+        lines = lines[1:]
+        if lines and lines[0].strip() == "":
+            lines = lines[1:]
+    return "\n".join(lines).strip() + "\n"
+
+
+def linkify_bare_urls(text: str) -> str:
+    """Turn bare http(s) URLs into Markdown autolinks, leaving existing links alone."""
+    def repl(match: re.Match) -> str:
+        raw = match.group(1)
+        url = raw.rstrip(".,;，。")
+        return f"<{url}>{raw[len(url):]}"
+    return _BARE_URL.sub(repl, text)
+
+
+def guide_body_html(text: str) -> str:
+    rendered = markdown.markdown(
+        linkify_bare_urls(text),
+        extensions=["fenced_code", "tables", "sane_lists"],
+    )
+    return rendered.replace("<table>", '<div class="table-scroll"><table>').replace("</table>", "</table></div>")
+
+
+def load_guides(guides_dir: Path | None = None) -> list[dict]:
+    """Read guides/<slug>/README.md without the case YAML schema."""
+    base = GUIDES if guides_dir is None else guides_dir
+    if not base.is_dir():
+        return []
+    items = []
+    for readme in sorted(base.glob("*/README.md")):
+        raw = readme.read_text(encoding="utf-8")
+        title, summary = guide_title_summary(raw)
+        items.append({
+            "slug": readme.parent.name,
+            "title": title or readme.parent.name,
+            "summary": summary,
+            "body": raw,
+            "readme": readme,
+        })
+    return items
 
 
 def date_label(item: dict) -> str:
@@ -155,8 +233,19 @@ def case_media_html(item: dict) -> str:
       </figure>"""
 
 
-def page_shell(title: str, main: str, extra_nav: str = "", is_home: bool = False) -> str:
-    prefix = "" if is_home else "../"
+def page_shell(
+    title: str,
+    main: str,
+    extra_nav: str = "",
+    is_home: bool = False,
+    *,
+    depth: int | None = None,
+    show_guides: bool = False,
+) -> str:
+    if depth is None:
+        depth = 0 if is_home else 1
+    prefix = "../" * depth
+    guides_link = f'<a href="{prefix}index.html#guides">指南</a>' if show_guides else ""
     return f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -173,7 +262,7 @@ def page_shell(title: str, main: str, extra_nav: str = "", is_home: bool = False
     <div class="inner wrap">
       <a class="logo" href="{prefix}index.html">AI 建模案例库</a>
       <nav class="nav">
-        {extra_nav}
+        {extra_nav}{guides_link}
         <a href="{prefix}index.html#how">怎么用</a>
         <a href="{prefix}index.html#catalog">浏览案例</a>
       </nav>
@@ -192,7 +281,51 @@ def page_shell(title: str, main: str, extra_nav: str = "", is_home: bool = False
 """
 
 
-def build_home(items: list[dict]) -> str:
+def guide_card_html(guide: dict) -> str:
+    # No data-card: catalog filters must not hide or count guide entries.
+    slug = html.escape(guide["slug"])
+    cover = guide["readme"].parent / "images" / "cover.jpg"
+    if cover.is_file():
+        media = f"""<div class="card-media">
+              <img class="card-cover" src="guides/{slug}/images/cover.jpg" alt="">
+            </div>"""
+    else:
+        media = """<div class="card-media card-media-empty">
+              <span class="ph-source">指南</span>
+              <span class="ph-note">暂无封面</span>
+            </div>"""
+    return f"""
+            <a class="card" href="guides/{slug}/index.html">
+              {media}
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-guide">指南</span>
+                </div>
+                <h3>{html.escape(guide["title"])}</h3>
+                <p>{html.escape(guide.get("summary") or "")}</p>
+              </div>
+            </a>"""
+
+
+def guides_home_html(guides: list[dict]) -> str:
+    if not guides:
+        return ""
+    cards = "".join(guide_card_html(guide) for guide in guides)
+    return f"""
+    <section class="guides" id="guides">
+      <div class="wrap">
+        <h2>图解指南</h2>
+        <p>这些是独立的阅读页，不计入下面的案例条数。配图来自原作者公开教程，仅供学习对照。</p>
+        <div class="cards">
+          {cards}
+        </div>
+      </div>
+    </section>
+"""
+
+
+def build_home(items: list[dict], guides: list[dict] | None = None) -> str:
+    guides = guides or []
     by_group: dict[str, list] = {}
     for it in items:
         by_group.setdefault(it["group"], []).append(it)
@@ -285,7 +418,7 @@ def build_home(items: list[dict]) -> str:
         </div>
       </div>
     </section>
-
+    {guides_home_html(guides)}
     <section class="catalog" id="catalog">
       <div class="wrap">
         <h2>案例目录</h2>
@@ -310,10 +443,10 @@ def build_home(items: list[dict]) -> str:
     </section>
   </main>
 """
-    return page_shell("AI 建模案例库", main, is_home=True)
+    return page_shell("AI 建模案例库", main, is_home=True, show_guides=bool(guides))
 
 
-def build_case(item: dict) -> str:
+def build_case(item: dict, *, show_guides: bool = False) -> str:
     body_html = md_to_html(item["body"])
     # The body already contains 一句话要点 and 来源信息. Lift the one-liner if present,
     # but keep the prose intact so nothing is lost.
@@ -343,10 +476,58 @@ def build_case(item: dict) -> str:
     </div>
   </main>
 """
-    return page_shell(f"{item['title']} · AI 建模案例库", main, extra_nav="")
+    return page_shell(f"{item['title']} · AI 建模案例库", main, extra_nav="", show_guides=show_guides)
 
 
-def write_readme(items: list[dict]) -> None:
+def build_guide(item: dict) -> str:
+    body_html = guide_body_html(guide_body_markdown(item["body"]))
+    title = html.escape(item["title"])
+    slug = item["slug"]
+    source = html.escape(
+        f"https://github.com/doctorFei/ai-modeling-kb/blob/main/guides/{slug}/README.md"
+    )
+    main = f"""
+  <main class="case-page guide-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../../index.html">案例库</a>
+        <span>/</span>
+        <a href="../../index.html#guides">指南</a>
+        <span>/</span>
+        <span>{title}</span>
+      </nav>
+      <p class="eyebrow">图解指南</p>
+      <h1>{title}</h1>
+      <div class="case-actions">
+        <a class="btn btn-primary" href="{source}">阅读仓库里的 Markdown</a>
+        <a class="btn" href="../../index.html#guides">返回指南</a>
+      </div>
+      <div class="prose">
+        {body_html}
+      </div>
+    </div>
+  </main>
+"""
+    return page_shell(f"{item['title']} · AI 建模案例库", main, depth=2, show_guides=True)
+
+
+def publish_guides(guides: list[dict], preview: Path) -> None:
+    out_root = preview / "guides"
+    if out_root.exists():
+        shutil.rmtree(out_root)
+    if not guides:
+        return
+    for guide in guides:
+        dest = out_root / guide["slug"]
+        dest.mkdir(parents=True, exist_ok=True)
+        (dest / "index.html").write_text(build_guide(guide), encoding="utf-8")
+        images = guide["readme"].parent / "images"
+        if images.is_dir():
+            shutil.copytree(images, dest / "images")
+
+
+def write_readme(items: list[dict], guides: list[dict] | None = None) -> None:
+    guides = guides or []
     by_group: dict[str, list] = {}
     for it in items:
         by_group.setdefault(it["group"], []).append(it)
@@ -363,6 +544,24 @@ def write_readme(items: list[dict]) -> None:
                 f"  {it.get('summary') or ''}"
             )
         return "\n".join(lines)
+
+    if guides:
+        guide_lines = []
+        for guide in guides:
+            guide_lines.append(
+                f"- [{guide['title']}](guides/{guide['slug']}/README.md)  \n"
+                f"  预览阅读页：[`preview/guides/{guide['slug']}/index.html`](preview/guides/{guide['slug']}/index.html)。"
+                f"在线：<https://doctorfei.github.io/ai-modeling-kb/guides/{guide['slug']}/>  \n"
+                f"  {guide.get('summary') or ''}"
+            )
+        guides_block = (
+            "## 图解指南\n\n"
+            "这些是带配图的独立阅读页，不是案例 YAML，**不计入**案例条数。\n\n"
+            + "\n".join(guide_lines)
+            + "\n\n"
+        )
+    else:
+        guides_block = ""
 
     parts = []
     for key in GROUP_ORDER:
@@ -382,6 +581,7 @@ def write_readme(items: list[dict]) -> None:
 - 也可以直接阅读本目录里的 Markdown。每篇都包含：标题、来源链接、作者、日期、一句话要点、可复制的提示词或关键步骤、适用场景和标签。
 - 案例库已经在这个 GitHub 仓库：[doctorFei/ai-modeling-kb](https://github.com/doctorFei/ai-modeling-kb)。本地阅读：用浏览器打开 [`preview/index.html`](preview/index.html)（可以直接双击该文件）。
 - 在线预览：<https://doctorfei.github.io/ai-modeling-kb/>（打开后就是 `preview/index.html`）。要等仓库 [Settings → Pages](https://github.com/doctorFei/ai-modeling-kb/settings/pages) 里把 Source 设为 **GitHub Actions**，并且 `.github/workflows/pages.yml` 在 `main` 上成功跑完，这个地址才会打开。
+- 图解指南单独放在 [`guides/`](guides/)，不计入下面的案例条数。打开预览页后，顶栏「指南」进入这些阅读页。
 
 ## 收录标准
 
@@ -389,7 +589,7 @@ def write_readme(items: list[dict]) -> None:
 
 不收：纯效果展示、空泛推荐、没有方法说明的帖子、广告。提示词若没有在整理记录或原文中出现，本库不会编造。
 
-## 目录（首批 {n} 条）
+{guides_block}## 目录（首批 {n} 条）
 
 收录日期以 Asia/Shanghai 为准。下面每条都带标题、来源、日期和一句话要点。
 
@@ -405,10 +605,12 @@ ai-modeling-kb/
   cases/xiaohongshu/        来自小红书助手整理的案例
   cases/bilibili/           来自 B站视频分析助手整理的案例
   cases/other/              其他来源（本批未使用）
+  guides/                   独立图解指南（普通 Markdown + images/，不计入案例）
   references/               较长的衍生文档，例如成都沙盘 Codex 任务书
   preview/                  静态预览页（打开 index.html）
+  preview/guides/           指南阅读页（打开其中的 index.html）
   preview/media/            从原帖保存的封面、结果图和短视频
-  scripts/build_preview.py  由案例 Markdown 重新生成预览页和本目录
+  scripts/build_preview.py  由案例 Markdown 重新生成预览页、指南页和本目录
 ```
 
 文件名格式为 `YYYY-MM-DD-short-slug.md`。日期优先用原文发布日；若整理记录里没有发布日，则用收录日，并在文中注明。
@@ -416,7 +618,7 @@ ai-modeling-kb/
 ## 以后如何更新
 
 1. 把新的达标案例写成与现有文件相同的 Markdown（含 YAML 头信息）。
-2. 在本目录运行 `scripts/build_preview.py`（需要 PyYAML 与 Markdown），更新预览页和本 README 目录。
+2. 在本目录运行 `scripts/build_preview.py`（需要 PyYAML 与 Markdown），更新预览页和本 README 目录。`guides/<名称>/README.md` 会另外生成 `preview/guides/<名称>/index.html`，仍然不计入案例条数。
 3. X 建模帖助手的例行整理大约在每天 21:00（{TZ}）；知乎助手大约在每天 09:00（{TZ}）；小红书助手的例行整理大约每天 10:00（{TZ}）；B站视频分析助手的每日整理大约在每天 19:00（{TZ}）。例行交付后，再按同一标准把新案例补进来。
 
 ## 本批缺口
@@ -436,13 +638,16 @@ ai-modeling-kb/
 
 def main() -> None:
     items = load_cases()
+    guides = load_guides()
     if not items:
         raise SystemExit("no cases found")
     (PREVIEW / "cases").mkdir(parents=True, exist_ok=True)
-    (PREVIEW / "index.html").write_text(build_home(items), encoding="utf-8")
+    (PREVIEW / "index.html").write_text(build_home(items, guides=guides), encoding="utf-8")
+    show_guides = bool(guides)
     for it in items:
         out = PREVIEW / "cases" / f"{it['slug']}.html"
-        out.write_text(build_case(it), encoding="utf-8")
+        out.write_text(build_case(it, show_guides=show_guides), encoding="utf-8")
+    publish_guides(guides, PREVIEW)
     # machine-readable index for later updates
     index = [
         {
@@ -463,8 +668,8 @@ def main() -> None:
         for it in items
     ]
     (PREVIEW / "cases.json").write_text(json.dumps(index, ensure_ascii=False, indent=2), encoding="utf-8")
-    write_readme(items)
-    print(f"preview built: {len(items)} cases")
+    write_readme(items, guides)
+    print(f"preview built: {len(items)} cases, {len(guides)} guides")
 
 
 if __name__ == "__main__":
