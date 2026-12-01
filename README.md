@@ -10,12 +10,21 @@
 - 也可以直接阅读本目录里的 Markdown。每篇都包含：标题、来源链接、作者、日期、一句话要点、可复制的提示词或关键步骤、适用场景和标签。
 - 案例库已经在这个 GitHub 仓库：[doctorFei/ai-modeling-kb](https://github.com/doctorFei/ai-modeling-kb)。本地阅读：用浏览器打开 [`preview/index.html`](preview/index.html)（可以直接双击该文件）。
 - 在线预览：<https://doctorfei.github.io/ai-modeling-kb/>（打开后就是 `preview/index.html`）。要等仓库 [Settings → Pages](https://github.com/doctorFei/ai-modeling-kb/settings/pages) 里把 Source 设为 **GitHub Actions**，并且 `.github/workflows/pages.yml` 在 `main` 上成功跑完，这个地址才会打开。
+- 图解指南单独放在 [`guides/`](guides/)，不计入下面的案例条数。打开预览页后，顶栏「指南」进入这些阅读页。
 
 ## 收录标准
 
 只收有可复用方法的内容，例如较完整的 prompt、分步流程、工作流，以及建模、材质、布线或场景搭建步骤。
 
 不收：纯效果展示、空泛推荐、没有方法说明的帖子、广告。提示词若没有在整理记录或原文中出现，本库不会编造。
+
+## 图解指南
+
+这些是带配图的独立阅读页，不是案例 YAML，**不计入**案例条数。
+
+- [UE5 真实感光照：PBL 工作流图解指南](guides/ue5-pbl-workflow/README.md)  
+  预览阅读页：[`preview/guides/ue5-pbl-workflow/index.html`](preview/guides/ue5-pbl-workflow/index.html)。在线：<https://doctorfei.github.io/ai-modeling-kb/guides/ue5-pbl-workflow/>  
+  本指南根据 Arthur Tasquin 的官方 YouTube 两集教程整理，说明什么是 Physically Based Lighting（PBL，基于物理的照明），以及如何在 Unreal Engine 5 里把它落到项目中。
 
 ## 目录（首批 53 条）
 
@@ -200,10 +209,12 @@ ai-modeling-kb/
   cases/xiaohongshu/        来自小红书助手整理的案例
   cases/bilibili/           来自 B站视频分析助手整理的案例
   cases/other/              其他来源（本批未使用）
+  guides/                   独立图解指南（普通 Markdown + images/，不计入案例）
   references/               较长的衍生文档，例如成都沙盘 Codex 任务书
   preview/                  静态预览页（打开 index.html）
+  preview/guides/           指南阅读页（打开其中的 index.html）
   preview/media/            从原帖保存的封面、结果图和短视频
-  scripts/build_preview.py  由案例 Markdown 重新生成预览页和本目录
+  scripts/build_preview.py  由案例 Markdown 重新生成预览页、指南页和本目录
 ```
 
 文件名格式为 `YYYY-MM-DD-short-slug.md`。日期优先用原文发布日；若整理记录里没有发布日，则用收录日，并在文中注明。
@@ -211,7 +222,7 @@ ai-modeling-kb/
 ## 以后如何更新
 
 1. 把新的达标案例写成与现有文件相同的 Markdown（含 YAML 头信息）。
-2. 在本目录运行 `scripts/build_preview.py`（需要 PyYAML 与 Markdown），更新预览页和本 README 目录。
+2. 在本目录运行 `scripts/build_preview.py`（需要 PyYAML 与 Markdown），更新预览页和本 README 目录。`guides/<名称>/README.md` 会另外生成 `preview/guides/<名称>/index.html`，仍然不计入案例条数。
 3. X 建模帖助手的例行整理大约在每天 21:00（Asia/Shanghai）；知乎助手大约在每天 09:00（Asia/Shanghai）；小红书助手的例行整理大约每天 10:00（Asia/Shanghai）；B站视频分析助手的每日整理大约在每天 19:00（Asia/Shanghai）。例行交付后，再按同一标准把新案例补进来。
 
 ## 本批缺口

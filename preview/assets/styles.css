@@ -101,12 +101,12 @@ a:hover { color: #7a2b23; }
 }
 
 .how { padding: 0.5rem 0 2.6rem; }
-.how h2, .catalog h2, .case-page h1 {
+.how h2, .catalog h2, .guides h2, .case-page h1 {
   font-family: var(--serif);
   font-weight: 700;
   letter-spacing: 0.01em;
 }
-.how h2, .catalog h2 { font-size: 1.45rem; margin: 0 0 1.1rem; }
+.how h2, .catalog h2, .guides h2 { font-size: 1.45rem; margin: 0 0 1.1rem; }
 .how-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -266,6 +266,11 @@ a:hover { color: #7a2b23; }
 .badge-xiaohongshu { background: var(--xiaohongshu-soft); color: var(--xiaohongshu); }
 .badge-bilibili { background: var(--bilibili-soft); color: var(--bilibili); }
 .badge-other { background: var(--tea-soft); color: var(--tea); }
+.badge-guide { background: var(--accent-soft); color: var(--accent); }
+
+.guides { padding: 0.2rem 0 1.4rem; }
+.guides > .wrap > p { margin: -0.35rem 0 1.15rem; color: var(--muted); }
+.guides .cards { grid-template-columns: minmax(0, 36rem); }
 .card h3 {
   margin: 0;
   font-size: 1.08rem;
@@ -439,6 +444,26 @@ a:hover { color: #7a2b23; }
   text-align: left;
   vertical-align: top;
 }
+.guide-page .prose img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 1.15rem 0 0.35rem;
+  border-radius: 0.85rem;
+  background: #1c1814;
+}
+.guide-page .prose blockquote {
+  margin-top: 0.15rem;
+  font-size: 0.92rem;
+}
+.table-scroll {
+  overflow-x: auto;
+  margin: 1rem 0 1.2rem;
+}
+.table-scroll table {
+  margin: 0;
+  min-width: 42rem;
+}
 
 .toast {
   position: fixed;
@@ -457,6 +482,7 @@ a:hover { color: #7a2b23; }
 .toast.is-on { opacity: 1; transform: none; }
 
 @media (max-width: 900px) {
-  .how-grid, .cards { grid-template-columns: 1fr; }
+  .how-grid, .cards, .guides .cards { grid-template-columns: 1fr; }
   .hero { padding-top: 2.2rem; }
+  .table-scroll table { min-width: 36rem; }
 }
