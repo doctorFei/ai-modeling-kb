@@ -26,13 +26,31 @@
   预览阅读页：[`preview/guides/ue5-pbl-workflow/index.html`](preview/guides/ue5-pbl-workflow/index.html)。在线：<https://doctorfei.github.io/ai-modeling-kb/guides/ue5-pbl-workflow/>  
   本指南根据 Arthur Tasquin 的官方 YouTube 两集教程整理，说明什么是 Physically Based Lighting（PBL，基于物理的照明），以及如何在 Unreal Engine 5 里把它落到项目中。
 
-## 目录（首批 53 条）
+## 目录（首批 59 条）
 
 收录日期以 Asia/Shanghai 为准。下面每条都带标题、来源、日期和一句话要点。
 
 
-### X（原 Twitter）（35）
+### X（原 Twitter）（41）
 
+- [94 个 Blender 技能包：让 Codex 直接在 Blender 里做游戏资产](cases/x/2026-12-01-octopusaia-blender-skills-codex.md)  
+  来源：章鱼8爪铺（@octopusaia） · [原帖](https://x.com/octopusaia/status/2127727158064038163) · 2026-12-01（Asia/Shanghai）  
+  这些技能不是插件、也不是点菜单教程，而是写给代码助手的指令包，必须先接通 Blender MCP；仓库是 arjun988/blender-skills（MIT，当前 1.3.0）。
+- [Fable 5.2 在 Unreal 5.8 重建雨夜街头：9 步工作流](cases/x/2026-12-01-rewind02-fable-ue5-rainy-street.md)  
+  来源：rewind（@rewind02） · [原帖](https://x.com/rewind02/status/2127733426195247188) · 2026-12-01（Asia/Shanghai）  
+  场景在 RTX 4090 上实时运行。核心原则是让 Claude 走 Python 脚本，不要靠点击；脚本可重跑、可改，屏幕操控只留给脚本到不了的少数设置。
+- [一张参考图：Codex 用 Tripo Studio MCP 出资产并在 Blender 里拼场景](cases/x/2026-12-01-tripoai-codex-studio-mcp-scene-assembly.md)  
+  来源：Tripo（@tripoai） · [原帖](https://x.com/tripoai/status/2127417373447831842) · 2026-12-01（Asia/Shanghai）  
+  一张参考图加一条提示词，生成约 8 个带贴图 3D 资产，再由 Codex 调用 Tripo Studio MCP 生成、Blender MCP 组装并做多视图检查。
+- [体感镜头僵尸射击：8 步资产管线](cases/x/2026-12-01-lumenxbt-bodycam-zombie-asset-pipeline.md)  
+  来源：Lumen（@lumenxbt） · [原帖](https://x.com/lumenxbt/status/2127510801762472174) · 2026-12-01（Asia/Shanghai）  
+  浏览器里的体感镜头僵尸射击，4 人合作，角色都不是手建。关键手法是在画面上叠一层假 bodycam 镜头。
+- [可反复使用的城市微缩电影级 3D 动画提示词](cases/x/2026-12-01-galo2027-cinematic-city-miniature.md)  
+  来源：@Galo2027 · [原帖](https://x.com/Galo2027/status/2127472947363193219) · 2026-12-01（Asia/Shanghai）  
+  给 Claude Code、Codex 或 Cursor 的起步提示词，要求用代码建真实几何、材质、灯光、相机和动画，不用外部 AI 视频 API。
+- [悬崖风车村：程序铺村、手做纹理、地形，再进 UE5](cases/x/2026-12-01-neviannn-cliff-windmill-village-ue5.md)  
+  来源：nevian（@neviannn） · [原帖](https://x.com/neviannn/status/2127457473908904299) · 2026-12-01（Asia/Shanghai）  
+  目标是一座悬崖上的风车村：风车转动、土路绕过木屋、远处山体融入雾气，而且每张纹理都从零做。四步是灰盒铺村、手做岩石纹理、生成山脉，再在 UE5 里拼合渲染。
 - [Tripo Studio MCP：在 Codex 里用已有 Studio 积分出模](cases/x/2026-11-30-cutetoxicguy-tripo-studio-mcp.md)  
   来源：CuteGuy（@cutetoxicguy） · [原帖](https://x.com/cutetoxicguy/status/2127148203275419826) · 2026-11-30（Asia/Shanghai）  
   两条 Codex 命令把已有 Tripo Studio 积分接到 MCP，浏览器里完成授权。生成资产仍消耗积分，不要和 CLI、本地 MCP、插件或开发者 API 搞混。
@@ -235,3 +253,4 @@ ai-modeling-kb/
 - B站视频分析助手 2026-11-30 收了 3 条。浮空纽约抄的是 UP 主评论里的 Three.js / GLSL 程序化体素与 12 秒循环交付提示词，不是 Blender 或 Maya 手工建模；视频本身是成片展示，简介只有「提示词在评论区」。丛雨发饰抄自简介，游戏目录和 Blender 工程路径是作者本机路径，需要替换，解包游戏素材作参考时需自行注意授权。霍格沃茨把简介约束和评论英文提示词分成两段，简介说来源是 X @givros，没有具体帖子链接。薛定谔船长 / BV1tg1SzUE6h，以及圣城、陆家嘴、Tripo H3.5，因页面上抄不到完整步骤或提示词，没有收录。
 - 本批从 2026-11-29 整理收了 4 条小红书案例（千里江山两篇合一条）；附条短技巧以及抄不到方法的笔记未收；未写出的安装命令和接线步骤没有补写。
 - X 建模帖助手「今晚的 3D 建模帖整理」2026-11-30 晚间收了第 1、2、3、5、6、7 条。第 4 条（@awe0_io，[arjun988/blender-skills](https://github.com/arjun988/blender-skills)）只有仓库指针和 blender-director 的高层顺序，没有可复制的安装命令或完整步骤，没有收录；它和 EL4CTEO 那套 28 个 Skill 不是同一个仓库。第 8 条（Kin，[原帖](https://x.com/KinGao476942/status/2127383620927262992)，[B 站实操视频](https://b23.tv/WFKdtor)）完整提示词在 B 站，整理写明「提示词以视频为准，不要自行补写」，没有收录，也没有按视频补写。第 9 条（@krienknight，[原帖](https://x.com/krienknight/status/2127291563747504610)，[只读画布](https://youart.ai/zh/canvas/c94c92c6-7341-41e2-ab17-c2dced9b08c5)）完整提示词在画布里，整理写明「这里不编造」，没有打开画布补写。Max 爪形护手提示词里 WORKING FOLDER 路径是空的，没有补工作目录。Terry L. 的 3 秒质检和自动 LOD 没有补写整理里缺失的贴图缩小 Blender 命令；@dawngames2017 的更正写进同一篇，不另立案例。这篇质检/LOD 与已收录的 52 个 Boss 绑骨质检、以及 tanp9jo 的 28 个 Skill 安装公告不是同一篇。cxp-character-forge 只保留原文「把 GitHub 链接扔给 Codex，让它按 README 安装 Skill 和依赖」，没有编造安装命令、README 步骤或 Houdini 做法。Sac 那条作者另有带 Tripo 促销的短帖，案例不引导购买。Tripo Studio MCP 生成资产仍消耗积分。mojulo 可选的 Blender、ComfyUI 或外部出模需要另装，复杂结果仍要美术和玩法验收。
+- X 建模帖助手「今晚的 3D 建模帖整理」2026-12-01 晚间收了第 1、2、3、4、6、7 条。第 5 条（不叫韦恩，[原帖](https://x.com/VaneAILab/status/2127644355825676728)）只有仓库指针和岗位目录，没有可复制的安装步骤、命令或 brief，没有收录，也不把 @monokern 的介绍写成新条。第 8 条（Martin，[原帖](https://x.com/MartinM91217805/status/2127441214018588975)）整理写明帖里没有可复制的脚本或提示词，没有收录，也没有自行补写命令。本批章鱼8爪铺写的是 [arjun988/blender-skills](https://github.com/arjun988/blender-skills)（94 个技能，1.3.0），不要和已收录的 EL4CTEO/blender-skills（28 个技能）搞混。Tripo 官方这条的 MCP 安装片段请到 [studio.tripo3d.ai/mcp](https://studio.tripo3d.ai/mcp) 复制最新内容，不要手改地址。

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fable 5.2 在 Unreal 5.8 重建雨夜街头：9 步工作流 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>Fable 5.2 在 Unreal 5.8 重建雨夜街头：9 步工作流</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-12-01 发布</p>
+      <h1>Fable 5.2 在 Unreal 5.8 重建雨夜街头：9 步工作流</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://x.com/rewind02/status/2127733426195247188">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">场景在 RTX 4090 上实时运行。核心原则是让 Claude 走 Python 脚本，不要靠点击；脚本可重跑、可改，屏幕操控只留给脚本到不了的少数设置。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/rewind02/status/2127733426195247188" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/rewind02/status/2127733426195247188">原帖</a></li>
+<li><strong>作者：</strong> rewind（@rewind02）</li>
+<li><strong>发布日期：</strong> 整理未给出确切发布日；YAML <code>published</code> 使用收录日 2026-12-01（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-12-01（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 建模帖助手「今晚的 3D 建模帖整理」2026-12-01 第 3 条</li>
+<li><strong>适用场景：</strong> 写实城市街道、雨夜/霓虹场景、要在 Unreal 里实时跑的关卡。</li>
+<li><strong>标签：</strong> <code>Unreal</code> · <code>Blender</code> · <code>场景</code> · <code>工作流</code> · <code>城市生成</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>场景在 RTX 4090 上实时运行。核心原则：让 Claude 走 Python 脚本，不要靠点击；脚本可重跑、可改，屏幕操控只留给脚本到不了的少数设置。</p>
+<p>步骤（按原文）：</p>
+<pre><code class="language-text">1. Seedream：为载具、街道家具、招牌等道具出参考图
+2. Tripo：参考图转 3D 道具
+3. Blender + MCP：Fable 建建筑、立面和街道部件
+4. Unreal 5.8 + Python：Fable 写脚本，用这些部件搭关卡
+5. Unreal 5.8 + Python：灯光、材质、相机全部脚本化
+6. Unreal 5.8：Fable 用屏幕操控微调脚本到不了的烟雾参数
+7. Fable 5.2：雨系统——地面水花、玻璃和车身的雨痕、被风吹起的碎屑
+8. Suno + Fable 5.2：音乐和声音
+9. 你来对比参考静帧并给修改意见
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>整理未给出确切发布日。文件名以及 YAML 的 <code>published</code>、<code>collected</code> 使用收录日 2026-12-01，不把收录日写成原帖发布时间。</li>
+<li>这不是已收录的 rewind 手绘山谷九步（<code>cases/x/2026-11-13-rewind-handdrawn-valley-nine-steps.md</code>，status 2121216070375612527）。九步按原文抄，没有补脚本。</li>
+<li>整理写到同一思路也可收到 Godot / Unity，只是第 4–6 步要换成对应引擎的脚本接口。本条不补那些接口。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-01（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
