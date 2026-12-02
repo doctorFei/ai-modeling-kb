@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>三视图生成三花猫并进 Blender 调整（造猫记一） · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">B站</a>
+        <span>/</span>
+        <span>三视图生成三花猫并进 Blender 调整（造猫记一）</span>
+      </nav>
+      <p class="eyebrow">B站 · 2026-12-01 发布</p>
+      <h1>三视图生成三花猫并进 Blender 调整（造猫记一）</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://www.bilibili.com/video/BV1Rf18zVERe/">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">在 Kimi 输入三花猫三视图需求并扩写成给生图模型的提示词，画面模型列表可见 Nano Banana Pro。把三视图按视角裁成三张，到 3D 生成站做多视图生成；四边面不能自动拆件时改用三边面，再用智能拆分，并把不需要分开的身体合并回去。导出物体名可见 tripo_part_1 等，据此判断为 Tripo 或其接入端。导入 Blender 后，用衰减编辑在侧视图拖动尾巴末端，再按距离合并清理顶点。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://www.bilibili.com/video/BV1Rf18zVERe/" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://www.bilibili.com/video/BV1Rf18zVERe/">B站视频</a></li>
+<li><strong>作者：</strong> 紫火燎原V</li>
+<li><strong>发布日期：</strong> 2026-12-01（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-12-02（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> B站视频分析助手「今日 B 站建模流程整理（2026-12-02）」第 2 条</li>
+<li><strong>适用场景：</strong> 按口播把三花猫做成站立、平视、尾巴后伸的三视图，交给生图工具后做多视图生成和智能拆分（导出名为 tripo_part_1，判断为 Tripo 或其接入端），再在 Blender 里用衰减编辑调整尾巴并用按距离合并清理。</li>
+<li><strong>标签：</strong> <code>Kimi</code> · <code>Nano Banana Pro</code> · <code>Tripo</code> · <code>Blender</code> · <code>角色</code> · <code>提示词</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>B站视频分析助手的整理写明：可复用方法来自原片口播和可见界面（简介为空）。下面按整理原文抄录。Kimi 的英文扩写提示词没有完整辨认，中文扩写只保留可见片段，没有把省略号补全。</p>
+<pre><code class="language-text">1. 在 Kimi 输入（口播与画面一致）：
+「一个三花猫，用于三维模型生成。猫的四肢站立，头顺着身体方向平视前方，尾巴向后伸直，方便绑定骨骼。需要生成三视图」
+用它扩写成给生图模型的提示词。Kimi 输出的中文可见「一只正脸站立的可爱三花猫，站在纯白背景前...」；英文提示词字体小、画面经过压缩，本次没有完整辨认，不补写。
+2. 把扩写后的提示词交给生图工具出三视图。画面的模型列表可见「Nano Banana Pro」。
+3. 把三视图按不同视角裁成三张图，再到 3D 生成站打开「多视图生成」，分别放入。口播强调：如果选的是四边面生成，就用不了自动拆件，需要改用三边面重新生成。然后使用「智能拆分」，再把不需要分开的身体「合并」回去（片中把眼、口内部、胡须等留作独立部件）。导出物体名可见 tripo_part_1 等，据此判断为 Tripo 或其接入端。
+4. 导入 Blender 后，口播的调整方法是：进入编辑模式，选择点模式，打开衰减编辑，选中尾巴末端中间的点，转到侧视图，按 G 调整衰减范围后再拖动。清理时：全选所有物体，进入编辑模式和点模式，全选所有点，按 M，选择按距离合并。
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>简介为空。可复用方法来自原片口播和可见界面。</li>
+<li>Kimi 给生图模型的英文扩写提示词字体小、画面经过压缩，本次没有完整辨认，不补写。</li>
+<li>中文扩写只抄整理里已给出的可见片段「一只正脸站立的可爱三花猫，站在纯白背景前...」，省略号没有补全。</li>
+<li>导出物体名可见 tripo_part_1 等，据此判断 3D 生成站为 Tripo 或其接入端，没有写成更具体的产品名。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-02（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

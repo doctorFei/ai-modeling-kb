@@ -26,7 +26,7 @@
   预览阅读页：[`preview/guides/ue5-pbl-workflow/index.html`](preview/guides/ue5-pbl-workflow/index.html)。在线：<https://doctorfei.github.io/ai-modeling-kb/guides/ue5-pbl-workflow/>  
   本指南根据 Arthur Tasquin 的官方 YouTube 两集教程整理，说明什么是 Physically Based Lighting（PBL，基于物理的照明），以及如何在 Unreal Engine 5 里把它落到项目中。
 
-## 目录（首批 59 条）
+## 目录（首批 61 条）
 
 收录日期以 Asia/Shanghai 为准。下面每条都带标题、来源、日期和一句话要点。
 
@@ -199,8 +199,14 @@
 - [Blender第28课｜手把手教你做立体的五角星](cases/xiaohongshu/2026-11-28-qinglong-blender-pentagram.md)  
   来源：青龙 · [小红书笔记](https://www.xiaohongshu.com/explore/6b0ae9a80000000025008198?xsec_token=ABSLBkHshUfu_nfzkOW6HYYKDYx60AZe9Cw_gwUMDKWWM=) · 2026-11-28（Asia/Shanghai）  
   在 Blender 4.5.2 LTS 里用 10 边柱体做立体五角星：线框中选顶点，侧面把 X 和 Y 缩到 0.47，再沿 Z 轴压扁。第 5 步只写了「选中这些顶点」。
-### B站（5）
+### B站（7）
 
+- [Meshy × DeepSeek Harness：用对话完成图生 3D](cases/bilibili/2026-12-02-kedaibiao-simpson-meshy-deepseek-harness.md)  
+  来源：课代表辛普森 · [B站视频](https://www.bilibili.com/video/BV18Q1kzqEhg/) · 2026-12-02（Asia/Shanghai）  
+  在 DeepSeek Harness 对话框输入「帮我安装Meshy插件」，安装后新建会话，再到插件页选择「中国站 - meshy.cn」并扫码登录（口播说明不需要另外申请 API Key，也不用国际站账号）。拖入一张西装狐狸参考图，输入「帮我调用 Meshy，根据这张图片生成一个带纹理的 3D 模型，尽量保留它的表情，耳朵，衣服和尾巴。」可见执行日志参数包括 Image to 3D、PBR、4K、quad，右侧可预览 .glb。
+- [三视图生成三花猫并进 Blender 调整（造猫记一）](cases/bilibili/2026-12-01-zihuoliaoyuan-tripo-calico-cat-blender.md)  
+  来源：紫火燎原V · [B站视频](https://www.bilibili.com/video/BV1Rf18zVERe/) · 2026-12-01（Asia/Shanghai）  
+  在 Kimi 输入三花猫三视图需求并扩写成给生图模型的提示词，画面模型列表可见 Nano Banana Pro。把三视图按视角裁成三张，到 3D 生成站做多视图生成；四边面不能自动拆件时改用三边面，再用智能拆分，并把不需要分开的身体合并回去。导出物体名可见 tripo_part_1 等，据此判断为 Tripo 或其接入端。导入 Blender 后，用衰减编辑在侧视图拖动尾巴末端，再按距离合并清理顶点。
 - [纯代码生成「浮空纽约」：Three.js / GLSL 体素短片交付提示词](cases/bilibili/2026-11-30-evanz86-gpt-astra-threejs-floating-new-york.md)  
   来源：EvanZ86 · [B站视频](https://www.bilibili.com/video/BV1Go12zSEAm/) · 2026-11-30（Asia/Shanghai）  
   一条评论里的交付提示词：做成自包含的 new-york.html（经 jsDelivr 固定 three@0.170.0），渲染蓝色时刻悬浮于云端的体素纽约，并输出 1080×1080、30fps、12.0 秒无缝循环。12 秒视频本身是成片展示。
@@ -254,3 +260,4 @@ ai-modeling-kb/
 - 本批从 2026-11-29 整理收了 4 条小红书案例（千里江山两篇合一条）；附条短技巧以及抄不到方法的笔记未收；未写出的安装命令和接线步骤没有补写。
 - X 建模帖助手「今晚的 3D 建模帖整理」2026-11-30 晚间收了第 1、2、3、5、6、7 条。第 4 条（@awe0_io，[arjun988/blender-skills](https://github.com/arjun988/blender-skills)）只有仓库指针和 blender-director 的高层顺序，没有可复制的安装命令或完整步骤，没有收录；它和 EL4CTEO 那套 28 个 Skill 不是同一个仓库。第 8 条（Kin，[原帖](https://x.com/KinGao476942/status/2127383620927262992)，[B 站实操视频](https://b23.tv/WFKdtor)）完整提示词在 B 站，整理写明「提示词以视频为准，不要自行补写」，没有收录，也没有按视频补写。第 9 条（@krienknight，[原帖](https://x.com/krienknight/status/2127291563747504610)，[只读画布](https://youart.ai/zh/canvas/c94c92c6-7341-41e2-ab17-c2dced9b08c5)）完整提示词在画布里，整理写明「这里不编造」，没有打开画布补写。Max 爪形护手提示词里 WORKING FOLDER 路径是空的，没有补工作目录。Terry L. 的 3 秒质检和自动 LOD 没有补写整理里缺失的贴图缩小 Blender 命令；@dawngames2017 的更正写进同一篇，不另立案例。这篇质检/LOD 与已收录的 52 个 Boss 绑骨质检、以及 tanp9jo 的 28 个 Skill 安装公告不是同一篇。cxp-character-forge 只保留原文「把 GitHub 链接扔给 Codex，让它按 README 安装 Skill 和依赖」，没有编造安装命令、README 步骤或 Houdini 做法。Sac 那条作者另有带 Tripo 促销的短帖，案例不引导购买。Tripo Studio MCP 生成资产仍消耗积分。mojulo 可选的 Blender、ComfyUI 或外部出模需要另装，复杂结果仍要美术和玩法验收。
 - X 建模帖助手「今晚的 3D 建模帖整理」2026-12-01 晚间收了第 1、2、3、4、6、7 条。第 5 条（不叫韦恩，[原帖](https://x.com/VaneAILab/status/2127644355825676728)）只有仓库指针和岗位目录，没有可复制的安装步骤、命令或 brief，没有收录，也不把 @monokern 的介绍写成新条。第 8 条（Martin，[原帖](https://x.com/MartinM91217805/status/2127441214018588975)）整理写明帖里没有可复制的脚本或提示词，没有收录，也没有自行补写命令。本批章鱼8爪铺写的是 [arjun988/blender-skills](https://github.com/arjun988/blender-skills)（94 个技能，1.3.0），不要和已收录的 EL4CTEO/blender-skills（28 个技能）搞混。Tripo 官方这条的 MCP 安装片段请到 [studio.tripo3d.ai/mcp](https://studio.tripo3d.ai/mcp) 复制最新内容，不要手改地址。
+- B站视频分析助手「今日 B 站建模流程整理（2026-12-02）」收了 2 条。第 1 条（课代表辛普森 / [BV18Q1kzqEhg](https://www.bilibili.com/video/BV18Q1kzqEhg/)）减面那一句的用户输入因页面上滚没有看清，没有补写；文字生成 3D、骨骼绑定、动画，以及可转换成其他格式导出，片中主要是字幕带过，没有抄到完整提示词，没有补写。第 2 条（紫火燎原V / [BV1Rf18zVERe](https://www.bilibili.com/video/BV1Rf18zVERe/)）Kimi 给生图模型的英文扩写提示词字体小、画面经过压缩，没有完整辨认，没有补写；中文扩写只保留可见片段「一只正脸站立的可爱三花猫，站在纯白背景前...」，没有把省略号补全。《Blender × Tripo｜制作秋日小熊猫场景》等只演示了图生 3D 的模式选择和场景拼装、没有完整提示词，或明显是工具推广的条目，本次没有收录。
