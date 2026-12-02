@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>把带尺寸的平面图变成可改尺寸的 Blender 房子 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>把带尺寸的平面图变成可改尺寸的 Blender 房子</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-12-02 发布</p>
+      <h1>把带尺寸的平面图变成可改尺寸的 Blender 房子</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://x.com/0xKapri/status/2127910304243937579">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">把一张 12×10 m、带院子和泳池的住宅平面交给 Claude Code，在 Blender 里按真实施工逻辑搭出 4,748 个独立物件（1,772 块砌块、围栏、家具等都分开计数）。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/0xKapri/status/2127910304243937579" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/0xKapri/status/2127910304243937579">原帖</a></li>
+<li><strong>相关链接：</strong> <a href="https://x.com/i/article/2125411319738425344">Convierte tus Planos en una Casa 3D Interactiva</a></li>
+<li><strong>相关链接：</strong> <a href="https://github.com/ecapri-dev/tuplano-3D">ecapri-dev/tuplano-3D</a></li>
+<li><strong>作者：</strong> Kapri（@0xKapri）</li>
+<li><strong>发布日期：</strong> 整理未给出确切发布日，YAML published 使用收录日（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-12-02（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 建模帖助手「今晚的 3D 建模帖整理」2026-12-02 晚间第 1 条</li>
+<li><strong>适用场景：</strong> 平面约束、分件搭建、真实材质和可改尺寸，可借鉴到入口、院子、餐厅这类空间。</li>
+<li><strong>标签：</strong> <code>Blender</code> · <code>Claude</code> · <code>建筑</code> · <code>场景</code> · <code>工作流</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。整理写明这份 skill 开源（MIT）。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>关键方法（房子当代码，不靠文生图“看一眼就出渲染”）。整理写了安装哪些东西，没有写出安装命令。下面 8 步按整理原文抄录。</p>
+<pre><code class="language-text">1. 安装 Blender 4.2+（作者用 5.3）、Claude Code skill `/simulab-arqui`，以及 Python / ffmpeg。
+2. 准备带尺寸、房间名和门窗的平面（纸、照片或 PDF 均可）。
+3. 先把每面墙、洞口、房间写成米制数字，再开建；门窗不要让自动识别随便放，按 1 m 网格手核。
+4. 用 CC0 扫描纹理和 `--strict`，缺贴图就停，避免平面色“游戏感”。草地用 Geometry Nodes 撒扫描草丛，并避开泳池、木平台和路。
+5. `build.py` 按真实砌法排块：每皮 20 cm，砌块 40 cm，上下皮错半块；先挖门窗和构造柱洞，再落块。
+6. 小图多轮让 Claude 当评审，清单清空后再出成片。色管用 Khronos PBR Neutral（AgX 容易把黄昏橘光弄成米色）。
+7. 剖面彩铅草图必须从同一套 3D 场景出，墙和块才对得上线。
+8. 渲染队列一次只跑一个；Windows/NVIDIA 用 OptiX，Mac 用 Metal；用 ffmpeg 查黑帧和冻帧。
+</code></pre>
+<p>作者还总结了 7 个最耗时的坑，例如绝对贴图路径换机后失效、没烘好倒角就开运动模糊、用完整成片试改（应先出 8 张 still）。</p>
+<h2>备注</h2>
+<ul>
+<li>整理未给出确切发布日。文件名以及 YAML 的 <code>published</code>、<code>collected</code> 使用收录日 2026-12-02，不把收录日写成原帖发布时间。</li>
+<li>完整指南：<a href="https://x.com/i/article/2125411319738425344">Convierte tus Planos en una Casa 3D Interactiva</a>。skill 仓库：<a href="https://github.com/ecapri-dev/tuplano-3D">ecapri-dev/tuplano-3D</a>（MIT）。</li>
+<li>整理说作者总结了 7 个最耗时的坑，正文只保留已经写出的 3 个例子（绝对贴图路径换机后失效、没烘好倒角就开运动模糊、用完整成片试改应先出 8 张 still）。其余坑没有列出，本条不补写，也不编造安装命令。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-02（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

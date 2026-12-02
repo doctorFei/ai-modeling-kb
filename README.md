@@ -26,13 +26,31 @@
   预览阅读页：[`preview/guides/ue5-pbl-workflow/index.html`](preview/guides/ue5-pbl-workflow/index.html)。在线：<https://doctorfei.github.io/ai-modeling-kb/guides/ue5-pbl-workflow/>  
   本指南根据 Arthur Tasquin 的官方 YouTube 两集教程整理，说明什么是 Physically Based Lighting（PBL，基于物理的照明），以及如何在 Unreal Engine 5 里把它落到项目中。
 
-## 目录（首批 61 条）
+## 目录（首批 67 条）
 
 收录日期以 Asia/Shanghai 为准。下面每条都带标题、来源、日期和一句话要点。
 
 
-### X（原 Twitter）（41）
+### X（原 Twitter）（47）
 
+- [Claude Fable 5.2 用 Blender Python 做 18 秒飞车镜头](cases/x/2026-12-02-rewind02-fable-blender-python-flying-vehicle.md)  
+  来源：rewind（@rewind02） · [原帖](https://x.com/rewind02/status/2128095336522477593) · 2026-12-02（Asia/Shanghai）  
+  全部零件都是 Python 写出来的真几何，不是生成网格。
+- [Codex 的 SVG & 3D Design 插件：先出概念图再建模](cases/x/2026-12-02-openaidevs-codex-svg-3d-design-plugin.md)  
+  来源：OpenAI Developers（@OpenAIDevs） · [原帖](https://x.com/OpenAIDevs/status/2127908766104621540) · 2026-12-02（Asia/Shanghai）  
+  先让 GPT Image 按最终媒介出概念图，再让 Astra 按这张参考做可编辑 SVG 或三维，而不是一句提示词直接出模型。
+- [先用 Blender 锁机位，再用 Kling 把灰模画成分镜镜头](cases/x/2026-12-02-curieuxexplorer-blender-kling-storyboard.md)  
+  来源：Dev Khanna（@CurieuxExplorer） · [原帖](https://x.com/CurieuxExplorer/status/2128075554100514884) · 2026-12-02（Asia/Shanghai）  
+  一张迪士尼《生命的幻象》分镜页，用 Claude Opus 5.5 + Blender 5.2 + Kling 4.0 + Higgsfield，大约 2 小时 10 分钟做成 57 秒短片。
+- [可直接贴进 Claude Code 的 Blender 系统提示词](cases/x/2026-12-02-4rblaber-claude-code-blender-system-prompt.md)  
+  来源：Blaber（@4rblaber） · [原帖](https://x.com/4rblaber/status/2128087316119834986) · 2026-12-02（Asia/Shanghai）  
+  一段可直接贴进 Claude Code 的 Blender 系统提示词：先出可复现脚本、先低分预览，没跑过不许宣称通过。
+- [把带尺寸的平面图变成可改尺寸的 Blender 房子](cases/x/2026-12-02-0xkapri-tuplano-3d-plan-to-blender-house.md)  
+  来源：Kapri（@0xKapri） · [原帖](https://x.com/0xKapri/status/2127910304243937579) · 2026-12-02（Asia/Shanghai）  
+  把一张 12×10 m、带院子和泳池的住宅平面交给 Claude Code，在 Blender 里按真实施工逻辑搭出 4,748 个独立物件（1,772 块砌块、围栏、家具等都分开计数）。
+- [用 Blender MCP 搭真实进深的室内演播室](cases/x/2026-12-02-ai-for-success-blender-mcp-youtube-studio.md)  
+  来源：Ashutosh / AI for Success（@ai_for_success） · [原帖](https://x.com/ai_for_success/status/2127795005586845900) · 2026-12-02（Asia/Shanghai）  
+  用 Gemini 4 Neon + Google Antigravity + Blender MCP，在 Blender 里建出整间摄影棚，再站在它前面拍。
 - [94 个 Blender 技能包：让 Codex 直接在 Blender 里做游戏资产](cases/x/2026-12-01-octopusaia-blender-skills-codex.md)  
   来源：章鱼8爪铺（@octopusaia） · [原帖](https://x.com/octopusaia/status/2127727158064038163) · 2026-12-01（Asia/Shanghai）  
   这些技能不是插件、也不是点菜单教程，而是写给代码助手的指令包，必须先接通 Blender MCP；仓库是 arjun988/blender-skills（MIT，当前 1.3.0）。
@@ -261,3 +279,4 @@ ai-modeling-kb/
 - X 建模帖助手「今晚的 3D 建模帖整理」2026-11-30 晚间收了第 1、2、3、5、6、7 条。第 4 条（@awe0_io，[arjun988/blender-skills](https://github.com/arjun988/blender-skills)）只有仓库指针和 blender-director 的高层顺序，没有可复制的安装命令或完整步骤，没有收录；它和 EL4CTEO 那套 28 个 Skill 不是同一个仓库。第 8 条（Kin，[原帖](https://x.com/KinGao476942/status/2127383620927262992)，[B 站实操视频](https://b23.tv/WFKdtor)）完整提示词在 B 站，整理写明「提示词以视频为准，不要自行补写」，没有收录，也没有按视频补写。第 9 条（@krienknight，[原帖](https://x.com/krienknight/status/2127291563747504610)，[只读画布](https://youart.ai/zh/canvas/c94c92c6-7341-41e2-ab17-c2dced9b08c5)）完整提示词在画布里，整理写明「这里不编造」，没有打开画布补写。Max 爪形护手提示词里 WORKING FOLDER 路径是空的，没有补工作目录。Terry L. 的 3 秒质检和自动 LOD 没有补写整理里缺失的贴图缩小 Blender 命令；@dawngames2017 的更正写进同一篇，不另立案例。这篇质检/LOD 与已收录的 52 个 Boss 绑骨质检、以及 tanp9jo 的 28 个 Skill 安装公告不是同一篇。cxp-character-forge 只保留原文「把 GitHub 链接扔给 Codex，让它按 README 安装 Skill 和依赖」，没有编造安装命令、README 步骤或 Houdini 做法。Sac 那条作者另有带 Tripo 促销的短帖，案例不引导购买。Tripo Studio MCP 生成资产仍消耗积分。mojulo 可选的 Blender、ComfyUI 或外部出模需要另装，复杂结果仍要美术和玩法验收。
 - X 建模帖助手「今晚的 3D 建模帖整理」2026-12-01 晚间收了第 1、2、3、4、6、7 条。第 5 条（不叫韦恩，[原帖](https://x.com/VaneAILab/status/2127644355825676728)）只有仓库指针和岗位目录，没有可复制的安装步骤、命令或 brief，没有收录，也不把 @monokern 的介绍写成新条。第 8 条（Martin，[原帖](https://x.com/MartinM91217805/status/2127441214018588975)）整理写明帖里没有可复制的脚本或提示词，没有收录，也没有自行补写命令。本批章鱼8爪铺写的是 [arjun988/blender-skills](https://github.com/arjun988/blender-skills)（94 个技能，1.3.0），不要和已收录的 EL4CTEO/blender-skills（28 个技能）搞混。Tripo 官方这条的 MCP 安装片段请到 [studio.tripo3d.ai/mcp](https://studio.tripo3d.ai/mcp) 复制最新内容，不要手改地址。
 - B站视频分析助手「今日 B 站建模流程整理（2026-12-02）」收了 2 条。第 1 条（课代表辛普森 / [BV18Q1kzqEhg](https://www.bilibili.com/video/BV18Q1kzqEhg/)）减面那一句的用户输入因页面上滚没有看清，没有补写；文字生成 3D、骨骼绑定、动画，以及可转换成其他格式导出，片中主要是字幕带过，没有抄到完整提示词，没有补写。第 2 条（紫火燎原V / [BV1Rf18zVERe](https://www.bilibili.com/video/BV1Rf18zVERe/)）Kimi 给生图模型的英文扩写提示词字体小、画面经过压缩，没有完整辨认，没有补写；中文扩写只保留可见片段「一只正脸站立的可爱三花猫，站在纯白背景前...」，没有把省略号补全。《Blender × Tripo｜制作秋日小熊猫场景》等只演示了图生 3D 的模式选择和场景拼装、没有完整提示词，或明显是工具推广的条目，本次没有收录。
+- X 建模帖助手「今晚的 3D 建模帖整理」2026-12-02 晚间收了第 1、2、4、5、6、7 条。第 2 条把 @ai_for_success 的主帖与同日讲解帖并成一条，只抄公开指南里整理已写出的要点，后几章需邮箱解锁的内容没有补写。第 3 条（marfin，[原帖](https://x.com/marfinxx/status/2128106940123217957)）只介绍了 [scenario-labs/blender-plugin](https://github.com/scenario-labs/blender-plugin) 的八个角色和交接顺序，没有可复制的安装步骤、命令或 brief，与 2026-12-01 已跳过的同一仓库介绍一样没有收录。第 8 条（Steven，[原帖](https://x.com/stevenc81/status/2128103149642653910)）没有可复制的脚本或着色器，没有收录，也没有自行补写 Three.js 代码。备查的 sprite-stacking 未进主列表，没有单独写成案例。
