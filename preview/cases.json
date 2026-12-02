@@ -1,5 +1,128 @@
 [
   {
+    "slug": "2026-12-02-rewind02-fable-blender-python-flying-vehicle",
+    "title": "Claude Fable 5.2 用 Blender Python 做 18 秒飞车镜头",
+    "group": "x",
+    "author": "rewind（@rewind02）",
+    "source_url": "https://x.com/rewind02/status/2128095336522477593",
+    "published": "2026-12-02",
+    "collected": "2026-12-02",
+    "summary": "全部零件都是 Python 写出来的真几何，不是生成网格。",
+    "tags": [
+      "Blender",
+      "Claude",
+      "场景",
+      "工作流",
+      "验收"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-02-rewind02-fable-blender-python-flying-vehicle.md"
+  },
+  {
+    "slug": "2026-12-02-openaidevs-codex-svg-3d-design-plugin",
+    "title": "Codex 的 SVG & 3D Design 插件：先出概念图再建模",
+    "group": "x",
+    "author": "OpenAI Developers（@OpenAIDevs）",
+    "source_url": "https://x.com/OpenAIDevs/status/2127908766104621540",
+    "published": "2026-12-02",
+    "collected": "2026-12-02",
+    "summary": "先让 GPT Image 按最终媒介出概念图，再让 Astra 按这张参考做可编辑 SVG 或三维，而不是一句提示词直接出模型。",
+    "tags": [
+      "Codex",
+      "Blender",
+      "提示词",
+      "工具链"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-02-openaidevs-codex-svg-3d-design-plugin.md"
+  },
+  {
+    "slug": "2026-12-02-curieuxexplorer-blender-kling-storyboard",
+    "title": "先用 Blender 锁机位，再用 Kling 把灰模画成分镜镜头",
+    "group": "x",
+    "author": "Dev Khanna（@CurieuxExplorer）",
+    "source_url": "https://x.com/CurieuxExplorer/status/2128075554100514884",
+    "published": "2026-12-02",
+    "collected": "2026-12-02",
+    "summary": "一张迪士尼《生命的幻象》分镜页，用 Claude Opus 5.5 + Blender 5.2 + Kling 4.0 + Higgsfield，大约 2 小时 10 分钟做成 57 秒短片。",
+    "tags": [
+      "Blender",
+      "提示词",
+      "场景",
+      "工作流"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-02-curieuxexplorer-blender-kling-storyboard.md"
+  },
+  {
+    "slug": "2026-12-02-4rblaber-claude-code-blender-system-prompt",
+    "title": "可直接贴进 Claude Code 的 Blender 系统提示词",
+    "group": "x",
+    "author": "Blaber（@4rblaber）",
+    "source_url": "https://x.com/4rblaber/status/2128087316119834986",
+    "published": "2026-12-02",
+    "collected": "2026-12-02",
+    "summary": "一段可直接贴进 Claude Code 的 Blender 系统提示词：先出可复现脚本、先低分预览，没跑过不许宣称通过。",
+    "tags": [
+      "Blender",
+      "Claude",
+      "提示词",
+      "工作流"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-02-4rblaber-claude-code-blender-system-prompt.md"
+  },
+  {
+    "slug": "2026-12-02-0xkapri-tuplano-3d-plan-to-blender-house",
+    "title": "把带尺寸的平面图变成可改尺寸的 Blender 房子",
+    "group": "x",
+    "author": "Kapri（@0xKapri）",
+    "source_url": "https://x.com/0xKapri/status/2127910304243937579",
+    "published": "2026-12-02",
+    "collected": "2026-12-02",
+    "summary": "把一张 12×10 m、带院子和泳池的住宅平面交给 Claude Code，在 Blender 里按真实施工逻辑搭出 4,748 个独立物件（1,772 块砌块、围栏、家具等都分开计数）。",
+    "tags": [
+      "Blender",
+      "Claude",
+      "建筑",
+      "场景",
+      "工作流"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-02-0xkapri-tuplano-3d-plan-to-blender-house.md"
+  },
+  {
+    "slug": "2026-12-02-ai-for-success-blender-mcp-youtube-studio",
+    "title": "用 Blender MCP 搭真实进深的室内演播室",
+    "group": "x",
+    "author": "Ashutosh / AI for Success（@ai_for_success）",
+    "source_url": "https://x.com/ai_for_success/status/2127795005586845900",
+    "published": "2026-12-02",
+    "collected": "2026-12-02",
+    "summary": "用 Gemini 4 Neon + Google Antigravity + Blender MCP，在 Blender 里建出整间摄影棚，再站在它前面拍。",
+    "tags": [
+      "Blender",
+      "MCP",
+      "室内",
+      "场景",
+      "工作流"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-02-ai-for-success-blender-mcp-youtube-studio.md"
+  },
+  {
     "slug": "2026-12-01-octopusaia-blender-skills-codex",
     "title": "94 个 Blender 技能包：让 Codex 直接在 Blender 里做游戏资产",
     "group": "x",

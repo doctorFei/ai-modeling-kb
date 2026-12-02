@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claude Fable 5.2 用 Blender Python 做 18 秒飞车镜头 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>Claude Fable 5.2 用 Blender Python 做 18 秒飞车镜头</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-12-02 发布</p>
+      <h1>Claude Fable 5.2 用 Blender Python 做 18 秒飞车镜头</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://x.com/rewind02/status/2128095336522477593">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">全部零件都是 Python 写出来的真几何，不是生成网格。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/rewind02/status/2128095336522477593" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/rewind02/status/2128095336522477593">原帖</a></li>
+<li><strong>作者：</strong> rewind（@rewind02）</li>
+<li><strong>发布日期：</strong> 整理未给出确切发布日，YAML published 使用收录日（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-12-02（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 建模帖助手「今晚的 3D 建模帖整理」2026-12-02 晚间第 4 条</li>
+<li><strong>适用场景：</strong> 用代码在 Blender 里做硬表面和街景套件，并在交付前自动查穿模。</li>
+<li><strong>标签：</strong> <code>Blender</code> · <code>Claude</code> · <code>场景</code> · <code>工作流</code> · <code>验收</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>工作流原文要点按整理抄录。整理没有给出测试脚本或 Python 源码，下面不补。</p>
+<pre><code class="language-text">1. 收集 8 张不同角度的载具设计参考。
+2. 用 Fable 5.2 按部件在 Blender Python 里建模，不用生成网格。
+3. 子代理先读 hard-surface 规范，再给模型 3 档倒角和 4 mm 板缝。
+4. 图像模型出 10 张座舱控件设计稿，再由脚本建模。
+5. 测试脚本扫舱门和杆件的穿模，并检查没有东西戳破玻璃。
+6. 用 Python 街道套件（墙段、消防梯、管道、招牌、线缆）搭景。
+7. 做起飞动画并迭代（他改了 4 版）。
+8. Houdini 22 做稀疏 pyro 喷口，带 1,400 片纸屑和砂粒。
+9. Blender Cycles 分层出图（光、喷口、烟、热扭曲、光斑），云端 GPU 渲染。
+10. ffmpeg 混 7 层公有领域音效。
+</code></pre>
+<p>他强调的那条规则：write test scripts, not just models。</p>
+<h2>备注</h2>
+<ul>
+<li>整理未给出确切发布日。文件名以及 YAML 的 <code>published</code>、<code>collected</code> 使用收录日 2026-12-02，不把收录日写成原帖发布时间。</li>
+<li>这是新帖，status 2128095336522477593。不要与已收录的手绘山谷九步（<code>cases/x/2026-11-13-rewind-handdrawn-valley-nine-steps.md</code>，status 2121216070375612527）或雨夜街头（<code>cases/x/2026-12-01-rewind02-fable-ue5-rainy-street.md</code>，status 2127733426195247188）合并或覆盖。</li>
+<li>整理没有给出测试脚本或 Python 源码。本条不编造。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-02（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

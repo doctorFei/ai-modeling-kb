@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>用 Blender MCP 搭真实进深的室内演播室 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>用 Blender MCP 搭真实进深的室内演播室</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-12-02 发布</p>
+      <h1>用 Blender MCP 搭真实进深的室内演播室</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://x.com/ai_for_success/status/2127795005586845900">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">用 Gemini 4 Neon + Google Antigravity + Blender MCP，在 Blender 里建出整间摄影棚，再站在它前面拍。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/ai_for_success/status/2127795005586845900" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/ai_for_success/status/2127795005586845900">原帖</a></li>
+<li><strong>相关链接：</strong> <a href="https://x.com/ai_for_success/status/2127936310212219221">同日讲解帖</a></li>
+<li><strong>相关链接：</strong> <a href="https://ashutoshai.com/showcase/guides/blender-mcp-3d-youtube-studio">Blender MCP 3D YouTube Studio</a>（约 17 分钟，后几章需邮箱解锁）</li>
+<li><strong>作者：</strong> Ashutosh / AI for Success（@ai_for_success）</li>
+<li><strong>发布日期：</strong> 整理未给出确切发布日，YAML published 使用收录日（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-12-02（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 建模帖助手「今晚的 3D 建模帖整理」2026-12-02 晚间第 2 条</li>
+<li><strong>适用场景：</strong> 室内建筑场景，让房间看起来像真房间而不是渲染图。Blender MCP 也可以接到 Codex 工作流里。</li>
+<li><strong>标签：</strong> <code>Blender</code> · <code>MCP</code> · <code>室内</code> · <code>场景</code> · <code>工作流</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>主帖与同日讲解帖并成这一条。<code>source_url</code> 用主帖。公开指南约 17 分钟，后几章需邮箱解锁。下面只抄整理已写出的公开要点。</p>
+<pre><code class="language-text">- 五层进深（约 6–7 m 视线）：主体区 1.0–1.4 m；前景左右锚点（木格栅/灯/植物）2.2–3.6 m；头后方约 1 m 宽的哑光平静墙 4.0–4.8 m，不要把亮缝或书脊放在耳朵后面；墙后还要再露一层过道/凹龛 4.8–7.0 m；体积雾只包室内，`volume_bounces = 0`。
+- 一套 master `.blend` 非破坏切换暖木色和冷炭灰两套光，几何和 32-bit OpenEXR 深度图共用。
+- 五台相机，含 9:16 竖版；Blender 5.2 里竖版要设 `sensor_fit=VERTICAL`，不要用 `AUTO`（否则会像长焦）。深度走 `scene.compositing_node_group` 出针孔 Z-depth，避免背景看上去是贴上去的。
+- 材质用 Poly Haven / AmbientCG 的 CC0 4K PBR；用 Object Info 打散木纹平铺，边做微倒角吃高光。
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>整理未给出确切发布日。文件名以及 YAML 的 <code>published</code>、<code>collected</code> 使用收录日 2026-12-02，不把收录日写成原帖发布时间。</li>
+<li>同日讲解帖是 https://x.com/ai_for_success/status/2127936310212219221 ，写在来源信息里，不另立案例。</li>
+<li>公开指南后几章需邮箱解锁。本条只抄整理里已经写出的公开要点，没有补写未解锁章节。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-02（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
