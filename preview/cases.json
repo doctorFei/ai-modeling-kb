@@ -1192,6 +1192,48 @@
     "markdown": "cases/xiaohongshu/2026-11-28-qinglong-blender-pentagram.md"
   },
   {
+    "slug": "2026-12-02-kedaibiao-simpson-meshy-deepseek-harness",
+    "title": "Meshy × DeepSeek Harness：用对话完成图生 3D",
+    "group": "bilibili",
+    "author": "课代表辛普森",
+    "source_url": "https://www.bilibili.com/video/BV18Q1kzqEhg/",
+    "published": "2026-12-02",
+    "collected": "2026-12-02",
+    "summary": "在 DeepSeek Harness 对话框输入「帮我安装Meshy插件」，安装后新建会话，再到插件页选择「中国站 - meshy.cn」并扫码登录（口播说明不需要另外申请 API Key，也不用国际站账号）。拖入一张西装狐狸参考图，输入「帮我调用 Meshy，根据这张图片生成一个带纹理的 3D 模型，尽量保留它的表情，耳朵，衣服和尾巴。」可见执行日志参数包括 Image to 3D、PBR、4K、quad，右侧可预览 .glb。",
+    "tags": [
+      "Meshy",
+      "DeepSeek",
+      "提示词",
+      "图生3D"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/bilibili/2026-12-02-kedaibiao-simpson-meshy-deepseek-harness.md"
+  },
+  {
+    "slug": "2026-12-01-zihuoliaoyuan-tripo-calico-cat-blender",
+    "title": "三视图生成三花猫并进 Blender 调整（造猫记一）",
+    "group": "bilibili",
+    "author": "紫火燎原V",
+    "source_url": "https://www.bilibili.com/video/BV1Rf18zVERe/",
+    "published": "2026-12-01",
+    "collected": "2026-12-02",
+    "summary": "在 Kimi 输入三花猫三视图需求并扩写成给生图模型的提示词，画面模型列表可见 Nano Banana Pro。把三视图按视角裁成三张，到 3D 生成站做多视图生成；四边面不能自动拆件时改用三边面，再用智能拆分，并把不需要分开的身体合并回去。导出物体名可见 tripo_part_1 等，据此判断为 Tripo 或其接入端。导入 Blender 后，用衰减编辑在侧视图拖动尾巴末端，再按距离合并清理顶点。",
+    "tags": [
+      "Kimi",
+      "Nano Banana Pro",
+      "Tripo",
+      "Blender",
+      "角色",
+      "提示词"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/bilibili/2026-12-01-zihuoliaoyuan-tripo-calico-cat-blender.md"
+  },
+  {
     "slug": "2026-11-30-evanz86-gpt-astra-threejs-floating-new-york",
     "title": "纯代码生成「浮空纽约」：Three.js / GLSL 体素短片交付提示词",
     "group": "bilibili",
