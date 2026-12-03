@@ -26,13 +26,34 @@
   预览阅读页：[`preview/guides/ue5-pbl-workflow/index.html`](preview/guides/ue5-pbl-workflow/index.html)。在线：<https://doctorfei.github.io/ai-modeling-kb/guides/ue5-pbl-workflow/>  
   本指南根据 Arthur Tasquin 的官方 YouTube 两集教程整理，说明什么是 Physically Based Lighting（PBL，基于物理的照明），以及如何在 Unreal Engine 5 里把它落到项目中。
 
-## 目录（首批 69 条）
+## 目录（首批 76 条）
 
 收录日期以 Asia/Shanghai 为准。下面每条都带标题、来源、日期和一句话要点。
 
 
-### X（原 Twitter）（47）
+### X（原 Twitter）（54）
 
+- [Blender 灰模底片再用可复制 V2V 提示词做成电影感成片](cases/x/2026-12-03-leaf-sanren-blender-previz-v2v-prompt.md)  
+  来源：Leaf Yeah!（@leaf_sanren） · [原帖](https://x.com/leaf_sanren/status/2128338279980519907) · 2026-12-03（Asia/Shanghai）  
+  虚构场景数据不够细时，先用 Blender 做一个大概的预演底片，再交给视频模型按原机位重绘。
+- [一条很短的湖边木屋提示词，在 Blender 里从零搭金色黄昏场景](cases/x/2026-12-03-seo-claude-code-muskoka-cabin.md)  
+  来源：AJ Ghergich（@SEO） · [原帖](https://x.com/SEO/status/2128192986248831014) · 2026-12-03（Asia/Shanghai）  
+  用 Claude Code（Sonnet 5.5，子代理限定 Sonnet 5.5 Extra / Sonnet Next）写了约 8.2 万行 Python、210 个脚本，在 Blender 5.2.1 Cycles 里建成 Muskoka 湖边木屋，无任何下载模型和贴图。
+- [三视图概念经 Tripo 出模，量关节绑骨后用 Claude 写程序化动画](cases/x/2026-12-03-brucemoku-tripo-monster-procedural-animation.md)  
+  来源：Bruce（@BruceMoku） · [原帖](https://x.com/BruceMoku/status/2128214777092620298) · 2026-12-03（Asia/Shanghai）  
+  为地下城爬行游戏做了一组敌人，每只都有 idle、walk、普通攻击、受击和死亡；动画全部程序化，网格来自 Tripo。
+- [多视角定稿后图生 3D，在 Blender 修型绑定再进 Unreal](cases/x/2026-12-03-rewind02-lucia-multiview-blender-unreal.md)  
+  来源：rewind（@rewind02） · [原帖](https://x.com/rewind02/status/2128186995012698488) · 2026-12-03（Asia/Shanghai）  
+  用 Claude Opus 5.5 经 MCP 把 GTA 6 角色 Lucia 做成可绑定角色，再导入 Unreal 5。每一步只让一个工具干活。
+- [本地 ComfyUI 用 Hunyuan3D-2 mini 出封闭 GLB，并可经 MCP 投递](cases/x/2026-12-03-cutetoxicguy-hy3d-local-comfyui.md)  
+  来源：CuteGuy（@cutetoxicguy） · [原帖](https://x.com/cutetoxicguy/status/2128368639556657624) · 2026-12-03（Asia/Shanghai）  
+  本地 ComfyUI 用 Hunyuan3D-2 mini 出封闭 GLB。在 16 GB 统一内存的 Apple Silicon 上测过，模型文件约占 12 GB 磁盘，推理在本机，不必走云端 API。
+- [用 Blender CLI 做长安夜景：先让 AI 写细拆提示词，再双模型互审](cases/x/2026-12-03-zhanweic-blender-cli-changan-night-review.md)  
+  来源：ZC（@ZhanweiC） · [原帖](https://x.com/ZhanweiC/status/2128382418495402336) · 2026-12-03（Asia/Shanghai）  
+  初学者用纯代码做长安街道夜景的方法笔记。重点不是某一个神奇提示词，而是怎么把任务拆开、怎么迭代。
+- [让 AI 写 Three.js 最容易踩的两个坑，以及可安装的技能包](cases/x/2026-12-03-lawrencew-zen-threejs-skills-pitfalls.md)  
+  来源：劳伦斯（@LawrenceW_Zen） · [原帖](https://x.com/LawrenceW_Zen/status/2128115730109616623) · 2026-12-03（Asia/Shanghai）  
+  用 Gemini Neon 多轮迭代，做了一座可 360° 旋转的浮空古堡：无外部模型、贴图和音频，约 4400 行、157 KB 的纯 JS + Three.js，浏览器里 50+ FPS。
 - [Claude Fable 5.2 用 Blender Python 做 18 秒飞车镜头](cases/x/2026-12-02-rewind02-fable-blender-python-flying-vehicle.md)  
   来源：rewind（@rewind02） · [原帖](https://x.com/rewind02/status/2128095336522477593) · 2026-12-02（Asia/Shanghai）  
   全部零件都是 Python 写出来的真几何，不是生成网格。
@@ -287,3 +308,4 @@ ai-modeling-kb/
 - B站视频分析助手「今日 B 站建模流程整理（2026-12-02）」收了 2 条。第 1 条（课代表辛普森 / [BV18Q1kzqEhg](https://www.bilibili.com/video/BV18Q1kzqEhg/)）减面那一句的用户输入因页面上滚没有看清，没有补写；文字生成 3D、骨骼绑定、动画，以及可转换成其他格式导出，片中主要是字幕带过，没有抄到完整提示词，没有补写。第 2 条（紫火燎原V / [BV1Rf18zVERe](https://www.bilibili.com/video/BV1Rf18zVERe/)）Kimi 给生图模型的英文扩写提示词字体小、画面经过压缩，没有完整辨认，没有补写；中文扩写只保留可见片段「一只正脸站立的可爱三花猫，站在纯白背景前...」，没有把省略号补全。《Blender × Tripo｜制作秋日小熊猫场景》等只演示了图生 3D 的模式选择和场景拼装、没有完整提示词，或明显是工具推广的条目，本次没有收录。
 - X 建模帖助手「今晚的 3D 建模帖整理」2026-12-02 晚间收了第 1、2、4、5、6、7 条。第 2 条把 @ai_for_success 的主帖与同日讲解帖并成一条，只抄公开指南里整理已写出的要点，后几章需邮箱解锁的内容没有补写。第 3 条（marfin，[原帖](https://x.com/marfinxx/status/2128106940123217957)）只介绍了 [scenario-labs/blender-plugin](https://github.com/scenario-labs/blender-plugin) 的八个角色和交接顺序，没有可复制的安装步骤、命令或 brief，与 2026-12-01 已跳过的同一仓库介绍一样没有收录。第 8 条（Steven，[原帖](https://x.com/stevenc81/status/2128103149642653910)）没有可复制的脚本或着色器，没有收录，也没有自行补写 Three.js 代码。备查的 sprite-stacking 未进主列表，没有单独写成案例。
 - B站视频分析助手「今日 B 站建模流程整理（2026-12-03）」收了 2 条。第 1 条（Pancake_Reserve / [BV1MD16z8Ehn](https://www.bilibili.com/video/BV1MD16z8Ehn/)）简介还写「私信领取skill」，本次没有拿到该 skill，没有补写 skill 内容。第 2 条（Vulcan-Energia / [BV1HqkzzzEj5](https://www.bilibili.com/video/BV1HqkzzzEj5/)）脚本正文（如 make_mask.py）滚动太快，没有完整抄到，没有补写；片中没有讲解如何安装或配置 Grok Bot / DSH Desktop，只演示了已具备本地执行权限时的提示词和结果。完整模板要在评论区扣「尺子」进粉丝群的《不用会Blender操作！5步AI写代码建3D模型》，以及 Tripo 虚幻角色全流程、Higgsfield 智能体入门 Blender、Codex 操作 Grasshopper 等效果展示或只有流程大纲的条目，本次没有收录。
+- X 建模帖助手「今晚的 3D 建模帖整理」2026-12-03 晚间收了第 1、2、3、4、6、7、10 条。第 6 条把 AJ Ghergich（@SEO）的主帖与同条回复并成一条，source_url 用主帖。第 5 条（Lucca Cerf，[原帖](https://x.com/luccacerf/status/2128151578058047730)）只有四步工具交接概述，过薄未收。第 8 条（Ai Arainz，[原帖](https://x.com/iam_mian7/status/2128368640739176768)）仍是 [scenario-labs/blender-plugin](https://github.com/scenario-labs/blender-plugin) 的八个角色和交接顺序，与此前一样因缺少安装步骤未收。第 9 条（Yuzzy Itaba，[原帖](https://x.com/yuzzy_ai/status/2128222665475596711)）只是数据集 [scenario-labs/3d-collection](https://huggingface.co/datasets/scenario-labs/3d-collection) 指针，没有可复制提示词未收，也没有去数据集里补写。两条备查（@samsom32450 [RGB MoCap](https://x.com/samsom32450/status/2128387848785244437)、@WrongNebula [Forma](https://x.com/WrongNebula/status/2128203228391395390)）未进主列表，没有单独写成案例。

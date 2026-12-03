@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>用 Blender CLI 做长安夜景：先让 AI 写细拆提示词，再双模型互审 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>用 Blender CLI 做长安夜景：先让 AI 写细拆提示词，再双模型互审</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-12-03 发布</p>
+      <h1>用 Blender CLI 做长安夜景：先让 AI 写细拆提示词，再双模型互审</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://x.com/ZhanweiC/status/2128382418495402336">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">初学者用纯代码做长安街道夜景的方法笔记。重点不是某一个神奇提示词，而是怎么把任务拆开、怎么迭代。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/ZhanweiC/status/2128382418495402336" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/ZhanweiC/status/2128382418495402336">原帖</a></li>
+<li><strong>作者：</strong> ZC（@ZhanweiC）</li>
+<li><strong>发布日期：</strong> 整理未给出确切发布日，YAML published 使用收录日（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-12-03（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 建模帖助手「今晚的 3D 建模帖整理」2026-12-03 晚间第 3 条</li>
+<li><strong>适用场景：</strong> 中式街景、庭院、入口和夜间建筑场景。</li>
+<li><strong>标签：</strong> <code>Blender</code> · <code>Codex</code> · <code>建筑</code> · <code>场景</code> · <code>工作流</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>整理写明重点不是某一个神奇提示词。下面只抄元素拆分清单和双 AI 循环，不编造建模提示词。</p>
+<pre><code class="language-text">- 不要只说「用 Blender CLI 建模长安不夜城」。先让 AI 写一份详细建模提示词，并明确要求它拆清：建筑（飞檐、斗拱、屋顶、门窗、楼阁、商铺），街道（青石板、摊位、牌坊、灯笼、招牌），环境（树、河、石桥、远景），视觉（灯光、材质、阴影、色彩、空间层次）。作者还建议把符合自己审美的参考照片和提示词一起交给 AI。
+- 工作流：一个 AI（经 MCP 接到 Codex）负责建模、写代码和渲染；另一个 AI 当裁判，看渲染结果、挑刺、出修改意见，再交回建模侧。循环是：建模 → 渲染 → 审查 → 改意见 → 再建模再渲染。作者说审查侧大约花了 1.5 美元、迭代了两天。
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>整理未给出确切发布日。文件名以及 YAML 的 <code>published</code>、<code>collected</code> 使用收录日 2026-12-03，不把收录日写成原帖发布时间。</li>
+<li>整理没有给出可直接粘贴的建模提示词。本条不编造。</li>
+<li>审查侧大约花了 1.5 美元、迭代了两天，只保留整理已写出的数字。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-03（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

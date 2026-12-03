@@ -1,5 +1,151 @@
 [
   {
+    "slug": "2026-12-03-leaf-sanren-blender-previz-v2v-prompt",
+    "title": "Blender 灰模底片再用可复制 V2V 提示词做成电影感成片",
+    "group": "x",
+    "author": "Leaf Yeah!（@leaf_sanren）",
+    "source_url": "https://x.com/leaf_sanren/status/2128338279980519907",
+    "published": "2026-12-03",
+    "collected": "2026-12-03",
+    "summary": "虚构场景数据不够细时，先用 Blender 做一个大概的预演底片，再交给视频模型按原机位重绘。",
+    "tags": [
+      "Blender",
+      "提示词",
+      "场景",
+      "工作流"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-03-leaf-sanren-blender-previz-v2v-prompt.md"
+  },
+  {
+    "slug": "2026-12-03-seo-claude-code-muskoka-cabin",
+    "title": "一条很短的湖边木屋提示词，在 Blender 里从零搭金色黄昏场景",
+    "group": "x",
+    "author": "AJ Ghergich（@SEO）",
+    "source_url": "https://x.com/SEO/status/2128192986248831014",
+    "published": "2026-12-03",
+    "collected": "2026-12-03",
+    "summary": "用 Claude Code（Sonnet 5.5，子代理限定 Sonnet 5.5 Extra / Sonnet Next）写了约 8.2 万行 Python、210 个脚本，在 Blender 5.2.1 Cycles 里建成 Muskoka 湖边木屋，无任何下载模型和贴图。",
+    "tags": [
+      "Blender",
+      "Claude",
+      "提示词",
+      "建筑",
+      "场景"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-03-seo-claude-code-muskoka-cabin.md"
+  },
+  {
+    "slug": "2026-12-03-brucemoku-tripo-monster-procedural-animation",
+    "title": "三视图概念经 Tripo 出模，量关节绑骨后用 Claude 写程序化动画",
+    "group": "x",
+    "author": "Bruce（@BruceMoku）",
+    "source_url": "https://x.com/BruceMoku/status/2128214777092620298",
+    "published": "2026-12-03",
+    "collected": "2026-12-03",
+    "summary": "为地下城爬行游戏做了一组敌人，每只都有 idle、walk、普通攻击、受击和死亡；动画全部程序化，网格来自 Tripo。",
+    "tags": [
+      "Tripo",
+      "Blender",
+      "Claude",
+      "角色",
+      "工作流"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-03-brucemoku-tripo-monster-procedural-animation.md"
+  },
+  {
+    "slug": "2026-12-03-rewind02-lucia-multiview-blender-unreal",
+    "title": "多视角定稿后图生 3D，在 Blender 修型绑定再进 Unreal",
+    "group": "x",
+    "author": "rewind（@rewind02）",
+    "source_url": "https://x.com/rewind02/status/2128186995012698488",
+    "published": "2026-12-03",
+    "collected": "2026-12-03",
+    "summary": "用 Claude Opus 5.5 经 MCP 把 GTA 6 角色 Lucia 做成可绑定角色，再导入 Unreal 5。每一步只让一个工具干活。",
+    "tags": [
+      "Blender",
+      "Unreal",
+      "角色",
+      "工作流",
+      "验收"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-03-rewind02-lucia-multiview-blender-unreal.md"
+  },
+  {
+    "slug": "2026-12-03-cutetoxicguy-hy3d-local-comfyui",
+    "title": "本地 ComfyUI 用 Hunyuan3D-2 mini 出封闭 GLB，并可经 MCP 投递",
+    "group": "x",
+    "author": "CuteGuy（@cutetoxicguy）",
+    "source_url": "https://x.com/cutetoxicguy/status/2128368639556657624",
+    "published": "2026-12-03",
+    "collected": "2026-12-03",
+    "summary": "本地 ComfyUI 用 Hunyuan3D-2 mini 出封闭 GLB。在 16 GB 统一内存的 Apple Silicon 上测过，模型文件约占 12 GB 磁盘，推理在本机，不必走云端 API。",
+    "tags": [
+      "ComfyUI",
+      "Blender",
+      "MCP",
+      "工具链",
+      "游戏资产"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-03-cutetoxicguy-hy3d-local-comfyui.md"
+  },
+  {
+    "slug": "2026-12-03-zhanweic-blender-cli-changan-night-review",
+    "title": "用 Blender CLI 做长安夜景：先让 AI 写细拆提示词，再双模型互审",
+    "group": "x",
+    "author": "ZC（@ZhanweiC）",
+    "source_url": "https://x.com/ZhanweiC/status/2128382418495402336",
+    "published": "2026-12-03",
+    "collected": "2026-12-03",
+    "summary": "初学者用纯代码做长安街道夜景的方法笔记。重点不是某一个神奇提示词，而是怎么把任务拆开、怎么迭代。",
+    "tags": [
+      "Blender",
+      "Codex",
+      "建筑",
+      "场景",
+      "工作流"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-03-zhanweic-blender-cli-changan-night-review.md"
+  },
+  {
+    "slug": "2026-12-03-lawrencew-zen-threejs-skills-pitfalls",
+    "title": "让 AI 写 Three.js 最容易踩的两个坑，以及可安装的技能包",
+    "group": "x",
+    "author": "劳伦斯（@LawrenceW_Zen）",
+    "source_url": "https://x.com/LawrenceW_Zen/status/2128115730109616623",
+    "published": "2026-12-03",
+    "collected": "2026-12-03",
+    "summary": "用 Gemini Neon 多轮迭代，做了一座可 360° 旋转的浮空古堡：无外部模型、贴图和音频，约 4400 行、157 KB 的纯 JS + Three.js，浏览器里 50+ FPS。",
+    "tags": [
+      "Three.js",
+      "工具链",
+      "建筑",
+      "场景",
+      "工作流"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-03-lawrencew-zen-threejs-skills-pitfalls.md"
+  },
+  {
     "slug": "2026-12-02-rewind02-fable-blender-python-flying-vehicle",
     "title": "Claude Fable 5.2 用 Blender Python 做 18 秒飞车镜头",
     "group": "x",

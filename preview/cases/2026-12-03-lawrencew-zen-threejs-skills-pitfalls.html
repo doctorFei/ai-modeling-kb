@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>让 AI 写 Three.js 最容易踩的两个坑，以及可安装的技能包 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>让 AI 写 Three.js 最容易踩的两个坑，以及可安装的技能包</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-12-03 发布</p>
+      <h1>让 AI 写 Three.js 最容易踩的两个坑，以及可安装的技能包</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://x.com/LawrenceW_Zen/status/2128115730109616623">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">用 Gemini Neon 多轮迭代，做了一座可 360° 旋转的浮空古堡：无外部模型、贴图和音频，约 4400 行、157 KB 的纯 JS + Three.js，浏览器里 50+ FPS。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/LawrenceW_Zen/status/2128115730109616623" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/LawrenceW_Zen/status/2128115730109616623">原帖</a></li>
+<li><strong>相关链接：</strong> <a href="https://github.com/CloudAI-X/threejs-skills">CloudAI-X/threejs-skills</a></li>
+<li><strong>相关链接：</strong> <a href="https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills">scottstts/Threejs-Awesome-Graphics-Agent-Skills</a></li>
+<li><strong>相关链接：</strong> <a href="https://github.com/viettranx/3dviz-pro-max">viettranx/3dviz-pro-max</a></li>
+<li><strong>相关链接：</strong> <a href="https://github.com/majidmanzarpour/threejs-game-skills">majidmanzarpour/threejs-game-skills</a></li>
+<li><strong>作者：</strong> 劳伦斯（@LawrenceW_Zen）</li>
+<li><strong>发布日期：</strong> 整理未给出确切发布日，YAML published 使用收录日（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-12-03（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 建模帖助手「今晚的 3D 建模帖整理」2026-12-03 晚间第 7 条</li>
+<li><strong>适用场景：</strong> 浏览器里的建筑展示、互动场景、Three.js 关卡。</li>
+<li><strong>标签：</strong> <code>Three.js</code> · <code>工具链</code> · <code>建筑</code> · <code>场景</code> · <code>工作流</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>两个坑、技能包简介和已写出的安装命令按整理原文抄录。其余三个仓库没有安装命令，下面不补。</p>
+<pre><code class="language-text">两个坑（原文要点）：一是模型经常把老版本过时 API 混着写；二是默认出图太干净，近看像塑料乐高，得反复返工做旧和抠细节。
+
+推荐技能包：
+- 防过期 API：[CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills)（锁 three@0.186、R3F 9.8、drei 10.7 和 WebGPU/TSL）。安装：`npx skills add cloudai-x/threejs-skills`
+- 专治塑料感：[scottstts/Threejs-Awesome-Graphics-Agent-Skills](https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills)（造型、PBR、自定义纹理、GLSL/TSL、后处理和粒子）
+- 场景配方：[viettranx/3dviz-pro-max](https://github.com/viettranx/3dviz-pro-max)（打通 Three.js 和 Blender，带场景配方和可运行案例）
+- 重交互/网页游戏：[majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills)
+
+作者建议：日常 3D 展示装前 3 个；要做可玩 Demo 再补第 4 个；若走 React，可再加 `npx skills add EnzeD/r3f-skills`。
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>整理未给出确切发布日。文件名以及 YAML 的 <code>published</code>、<code>collected</code> 使用收录日 2026-12-03，不把收录日写成原帖发布时间。</li>
+<li>整理写出的安装命令只有 <code>npx skills add cloudai-x/threejs-skills</code> 和 <code>npx skills add EnzeD/r3f-skills</code>。CloudAI-X/threejs-skills、scottstts/Threejs-Awesome-Graphics-Agent-Skills、viettranx/3dviz-pro-max、majidmanzarpour/threejs-game-skills 只保留整理里的链接与简介，没有补写安装命令。</li>
+<li>仓库链接里的 <code>CloudAI-X</code> 与安装命令里的 <code>cloudai-x</code> 按整理原文分别保留，没有统一大小写。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-03（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
