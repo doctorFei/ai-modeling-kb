@@ -1315,6 +1315,47 @@
     "markdown": "cases/xiaohongshu/2026-11-28-qinglong-blender-pentagram.md"
   },
   {
+    "slug": "2026-12-03-vulcan-energia-agent-metallic-id-mask",
+    "title": "用可执行本地命令的 Agent 从彩色贴图做金属度 ID 掩膜",
+    "group": "bilibili",
+    "author": "Vulcan-Energia",
+    "source_url": "https://www.bilibili.com/video/BV1HqkzzzEj5/",
+    "published": "2026-12-03",
+    "collected": "2026-12-03",
+    "summary": "把含金属与非金属区域的彩色贴图放到本地文件夹，再向能读写本地文件并运行脚本的 Agent 发送提示词，把金属度高的部分变成纯白、金属度低的部分变成纯黑。DSH 那条提示词在 720P 画面完整可见；Grok Bot 那条右侧被裁切，Agent 按「高金属度 = 白色、低金属度 = 黑色」处理，输出 T_player_036_zankou_new_03_d_metallic_mask.png（4096×4096，仅纯白与纯黑）。",
+    "tags": [
+      "Grok Bot",
+      "DSH Desktop",
+      "贴图",
+      "材质",
+      "提示词"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/bilibili/2026-12-03-vulcan-energia-agent-metallic-id-mask.md"
+  },
+  {
+    "slug": "2026-12-02-pancake-reserve-astra-blender-rainy-guangzhou",
+    "title": "GPT-6.2 Astra + Blender：雨夜广州（附完整导演提示词）",
+    "group": "bilibili",
+    "author": "Pancake_Reserve",
+    "source_url": "https://www.bilibili.com/video/BV1MD16z8Ehn/",
+    "published": "2026-12-02",
+    "collected": "2026-12-03",
+    "summary": "官方简介原文（开头标明「[附Prompt]」）给出完整导演提示词：把【城市名】换成要拍的城市，从选择方向一直做到交付带音乐、能播放的视频；在可编辑的三维工程里搭主画面、对音乐卡拍，并按这座城的天气设计灯、雾和雨。原片约 20 秒，是成片飞镜展示，片中没有逐步操作。",
+    "tags": [
+      "Blender",
+      "GPT-6.2 Astra",
+      "场景",
+      "提示词"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/bilibili/2026-12-02-pancake-reserve-astra-blender-rainy-guangzhou.md"
+  },
+  {
     "slug": "2026-12-02-kedaibiao-simpson-meshy-deepseek-harness",
     "title": "Meshy × DeepSeek Harness：用对话完成图生 3D",
     "group": "bilibili",
