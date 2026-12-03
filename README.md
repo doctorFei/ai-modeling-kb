@@ -26,7 +26,7 @@
   预览阅读页：[`preview/guides/ue5-pbl-workflow/index.html`](preview/guides/ue5-pbl-workflow/index.html)。在线：<https://doctorfei.github.io/ai-modeling-kb/guides/ue5-pbl-workflow/>  
   本指南根据 Arthur Tasquin 的官方 YouTube 两集教程整理，说明什么是 Physically Based Lighting（PBL，基于物理的照明），以及如何在 Unreal Engine 5 里把它落到项目中。
 
-## 目录（首批 67 条）
+## 目录（首批 69 条）
 
 收录日期以 Asia/Shanghai 为准。下面每条都带标题、来源、日期和一句话要点。
 
@@ -217,8 +217,14 @@
 - [Blender第28课｜手把手教你做立体的五角星](cases/xiaohongshu/2026-11-28-qinglong-blender-pentagram.md)  
   来源：青龙 · [小红书笔记](https://www.xiaohongshu.com/explore/6b0ae9a80000000025008198?xsec_token=ABSLBkHshUfu_nfzkOW6HYYKDYx60AZe9Cw_gwUMDKWWM=) · 2026-11-28（Asia/Shanghai）  
   在 Blender 4.5.2 LTS 里用 10 边柱体做立体五角星：线框中选顶点，侧面把 X 和 Y 缩到 0.47，再沿 Z 轴压扁。第 5 步只写了「选中这些顶点」。
-### B站（7）
+### B站（9）
 
+- [用可执行本地命令的 Agent 从彩色贴图做金属度 ID 掩膜](cases/bilibili/2026-12-03-vulcan-energia-agent-metallic-id-mask.md)  
+  来源：Vulcan-Energia · [B站视频](https://www.bilibili.com/video/BV1HqkzzzEj5/) · 2026-12-03（Asia/Shanghai）  
+  把含金属与非金属区域的彩色贴图放到本地文件夹，再向能读写本地文件并运行脚本的 Agent 发送提示词，把金属度高的部分变成纯白、金属度低的部分变成纯黑。DSH 那条提示词在 720P 画面完整可见；Grok Bot 那条右侧被裁切，Agent 按「高金属度 = 白色、低金属度 = 黑色」处理，输出 T_player_036_zankou_new_03_d_metallic_mask.png（4096×4096，仅纯白与纯黑）。
+- [GPT-6.2 Astra + Blender：雨夜广州（附完整导演提示词）](cases/bilibili/2026-12-02-pancake-reserve-astra-blender-rainy-guangzhou.md)  
+  来源：Pancake_Reserve · [B站视频](https://www.bilibili.com/video/BV1MD16z8Ehn/) · 2026-12-02（Asia/Shanghai）  
+  官方简介原文（开头标明「[附Prompt]」）给出完整导演提示词：把【城市名】换成要拍的城市，从选择方向一直做到交付带音乐、能播放的视频；在可编辑的三维工程里搭主画面、对音乐卡拍，并按这座城的天气设计灯、雾和雨。原片约 20 秒，是成片飞镜展示，片中没有逐步操作。
 - [Meshy × DeepSeek Harness：用对话完成图生 3D](cases/bilibili/2026-12-02-kedaibiao-simpson-meshy-deepseek-harness.md)  
   来源：课代表辛普森 · [B站视频](https://www.bilibili.com/video/BV18Q1kzqEhg/) · 2026-12-02（Asia/Shanghai）  
   在 DeepSeek Harness 对话框输入「帮我安装Meshy插件」，安装后新建会话，再到插件页选择「中国站 - meshy.cn」并扫码登录（口播说明不需要另外申请 API Key，也不用国际站账号）。拖入一张西装狐狸参考图，输入「帮我调用 Meshy，根据这张图片生成一个带纹理的 3D 模型，尽量保留它的表情，耳朵，衣服和尾巴。」可见执行日志参数包括 Image to 3D、PBR、4K、quad，右侧可预览 .glb。
@@ -280,3 +286,4 @@ ai-modeling-kb/
 - X 建模帖助手「今晚的 3D 建模帖整理」2026-12-01 晚间收了第 1、2、3、4、6、7 条。第 5 条（不叫韦恩，[原帖](https://x.com/VaneAILab/status/2127644355825676728)）只有仓库指针和岗位目录，没有可复制的安装步骤、命令或 brief，没有收录，也不把 @monokern 的介绍写成新条。第 8 条（Martin，[原帖](https://x.com/MartinM91217805/status/2127441214018588975)）整理写明帖里没有可复制的脚本或提示词，没有收录，也没有自行补写命令。本批章鱼8爪铺写的是 [arjun988/blender-skills](https://github.com/arjun988/blender-skills)（94 个技能，1.3.0），不要和已收录的 EL4CTEO/blender-skills（28 个技能）搞混。Tripo 官方这条的 MCP 安装片段请到 [studio.tripo3d.ai/mcp](https://studio.tripo3d.ai/mcp) 复制最新内容，不要手改地址。
 - B站视频分析助手「今日 B 站建模流程整理（2026-12-02）」收了 2 条。第 1 条（课代表辛普森 / [BV18Q1kzqEhg](https://www.bilibili.com/video/BV18Q1kzqEhg/)）减面那一句的用户输入因页面上滚没有看清，没有补写；文字生成 3D、骨骼绑定、动画，以及可转换成其他格式导出，片中主要是字幕带过，没有抄到完整提示词，没有补写。第 2 条（紫火燎原V / [BV1Rf18zVERe](https://www.bilibili.com/video/BV1Rf18zVERe/)）Kimi 给生图模型的英文扩写提示词字体小、画面经过压缩，没有完整辨认，没有补写；中文扩写只保留可见片段「一只正脸站立的可爱三花猫，站在纯白背景前...」，没有把省略号补全。《Blender × Tripo｜制作秋日小熊猫场景》等只演示了图生 3D 的模式选择和场景拼装、没有完整提示词，或明显是工具推广的条目，本次没有收录。
 - X 建模帖助手「今晚的 3D 建模帖整理」2026-12-02 晚间收了第 1、2、4、5、6、7 条。第 2 条把 @ai_for_success 的主帖与同日讲解帖并成一条，只抄公开指南里整理已写出的要点，后几章需邮箱解锁的内容没有补写。第 3 条（marfin，[原帖](https://x.com/marfinxx/status/2128106940123217957)）只介绍了 [scenario-labs/blender-plugin](https://github.com/scenario-labs/blender-plugin) 的八个角色和交接顺序，没有可复制的安装步骤、命令或 brief，与 2026-12-01 已跳过的同一仓库介绍一样没有收录。第 8 条（Steven，[原帖](https://x.com/stevenc81/status/2128103149642653910)）没有可复制的脚本或着色器，没有收录，也没有自行补写 Three.js 代码。备查的 sprite-stacking 未进主列表，没有单独写成案例。
+- B站视频分析助手「今日 B 站建模流程整理（2026-12-03）」收了 2 条。第 1 条（Pancake_Reserve / [BV1MD16z8Ehn](https://www.bilibili.com/video/BV1MD16z8Ehn/)）简介还写「私信领取skill」，本次没有拿到该 skill，没有补写 skill 内容。第 2 条（Vulcan-Energia / [BV1HqkzzzEj5](https://www.bilibili.com/video/BV1HqkzzzEj5/)）脚本正文（如 make_mask.py）滚动太快，没有完整抄到，没有补写；片中没有讲解如何安装或配置 Grok Bot / DSH Desktop，只演示了已具备本地执行权限时的提示词和结果。完整模板要在评论区扣「尺子」进粉丝群的《不用会Blender操作！5步AI写代码建3D模型》，以及 Tripo 虚幻角色全流程、Higgsfield 智能体入门 Blender、Codex 操作 Grasshopper 等效果展示或只有流程大纲的条目，本次没有收录。
