@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>多视角定稿后图生 3D，在 Blender 修型绑定再进 Unreal · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>多视角定稿后图生 3D，在 Blender 修型绑定再进 Unreal</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-12-03 发布</p>
+      <h1>多视角定稿后图生 3D，在 Blender 修型绑定再进 Unreal</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://x.com/rewind02/status/2128186995012698488">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">用 Claude Opus 5.5 经 MCP 把 GTA 6 角色 Lucia 做成可绑定角色，再导入 Unreal 5。每一步只让一个工具干活。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/rewind02/status/2128186995012698488" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/rewind02/status/2128186995012698488">原帖</a></li>
+<li><strong>作者：</strong> rewind（@rewind02）</li>
+<li><strong>发布日期：</strong> 整理未给出确切发布日，YAML published 使用收录日（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-12-03（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 建模帖助手「今晚的 3D 建模帖整理」2026-12-03 晚间第 1 条</li>
+<li><strong>适用场景：</strong> 写实角色、装备分件、要进引擎的绑定资产。</li>
+<li><strong>标签：</strong> <code>Blender</code> · <code>Unreal</code> · <code>角色</code> · <code>工作流</code> · <code>验收</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>关键步骤按整理原文抄录。整理没有给出提示词或命令，下面不补。</p>
+<pre><code class="language-text">1. 出图：正面、侧面、3/4 侧面，A-pose，手臂略离开身体。
+2. Opus 5.5 把参考写成角色规格：比例、头发、每一件衣服。
+3. Higgsfield MCP：图生 3D，多试几次，由 Opus 挑最好的带贴图 glb。
+4. Blender + MCP：修法线、比例和穿模，检查肩、髋、膝。
+5. Blender 做 PBR：哑光皮衣、软布料、带次表面散射的皮肤。
+6. Higgsfield MCP 自动绑人体骨骼，Opus 在 Blender 里查权重。
+7. 从动画库取 idle 和 walk，骨骼不一致就做重定向。
+8. 导入 Unreal 5 为 skeletal mesh，用 Lumen 和软阴影。
+9. 在 Unreal 里搭审看场：灰色摄影棚、第二台预览相机，UMG 上显示镜头名和计数。
+</code></pre>
+<p>作者强调的原则：先检查形变，再做材质。肩和膝弯错了，皮衣再漂亮也救不了走路。</p>
+<h2>备注</h2>
+<ul>
+<li>整理未给出确切发布日。文件名以及 YAML 的 <code>published</code>、<code>collected</code> 使用收录日 2026-12-03，不把收录日写成原帖发布时间。</li>
+<li>这是新帖，status 2128186995012698488。不要与已收录的飞车镜头（<code>cases/x/2026-12-02-rewind02-fable-blender-python-flying-vehicle.md</code>，status 2128095336522477593）、雨夜街头（<code>cases/x/2026-12-01-rewind02-fable-ue5-rainy-street.md</code>，status 2127733426195247188）或手绘山谷九步（<code>cases/x/2026-11-13-rewind-handdrawn-valley-nine-steps.md</code>，status 2121216070375612527）合并或覆盖。</li>
+<li>整理没有给出提示词或命令。本条不编造。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-03（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

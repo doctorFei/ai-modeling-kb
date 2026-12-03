@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>本地 ComfyUI 用 Hunyuan3D-2 mini 出封闭 GLB，并可经 MCP 投递 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>本地 ComfyUI 用 Hunyuan3D-2 mini 出封闭 GLB，并可经 MCP 投递</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-12-03 发布</p>
+      <h1>本地 ComfyUI 用 Hunyuan3D-2 mini 出封闭 GLB，并可经 MCP 投递</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://x.com/cutetoxicguy/status/2128368639556657624">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">本地 ComfyUI 用 Hunyuan3D-2 mini 出封闭 GLB。在 16 GB 统一内存的 Apple Silicon 上测过，模型文件约占 12 GB 磁盘，推理在本机，不必走云端 API。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/cutetoxicguy/status/2128368639556657624" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/cutetoxicguy/status/2128368639556657624">原帖</a></li>
+<li><strong>相关链接：</strong> <a href="https://github.com/oartemios/Hy3D-Local">oartemios/Hy3D-Local</a></li>
+<li><strong>作者：</strong> CuteGuy（@cutetoxicguy）</li>
+<li><strong>发布日期：</strong> 整理未给出确切发布日，YAML published 使用收录日（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-12-03（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 建模帖助手「今晚的 3D 建模帖整理」2026-12-03 晚间第 10 条</li>
+<li><strong>适用场景：</strong> 本地道具草稿、游戏资产预研、不想把模型送上云端 API 时。</li>
+<li><strong>标签：</strong> <code>ComfyUI</code> · <code>Blender</code> · <code>MCP</code> · <code>工具链</code> · <code>游戏资产</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>流程、参数和硬件说明按整理原文抄录。整理没有给出 git clone、安装或 CLI 命令，下面不补。</p>
+<pre><code class="language-text">仓库：[oartemios/Hy3D-Local](https://github.com/oartemios/Hy3D-Local)，在 16 GB 统一内存的 Apple Silicon 上测过，模型文件约占 12 GB 磁盘，推理在本机，不必走云端 API。
+
+流程：SDXL 出概念图（也可跳过、直接加载自己的图）→ 去背并裁成 518×518 → Hunyuan3D-2 mini 默认 30 步出形 → 写出封闭 GLB（默认上限 4 万面），图里可用 Preview3D 旋转查看。英文提示词可直接进图像模型。本机示例：背包约 5 分 53 秒；灯笼全流程约 10 分钟，其中网格阶段 2 分 46 秒。生成不一定要开 Blender；仓库用 Blender 做四边重网格和校验。也提供 Python MCP 服务器和 CLI，可从别的项目拉起同一套图，并把成品直接放到调用方目录。
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>整理未给出确切发布日。文件名以及 YAML 的 <code>published</code>、<code>collected</code> 使用收录日 2026-12-03，不把收录日写成原帖发布时间。</li>
+<li>这是新帖，status 2128368639556657624。不要与已收录的 Golem MCP（status 2126956835617812965）、Tripo Studio MCP（status 2127148203275419826）或 mojulo（<code>cases/x/2026-11-30-cutetoxicguy-mojulo-recipe-compiler.md</code>）合并或覆盖。</li>
+<li>数字只保留整理已写出的：518×518、默认 30 步、默认上限 4 万面、背包约 5 分 53 秒、灯笼全流程约 10 分钟、网格阶段 2 分 46 秒、16 GB 统一内存、约 12 GB 磁盘。</li>
+<li>整理没有给出 git clone、安装或 CLI 命令。本条不补写。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-03（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
