@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="720" viewBox="0 0 1600 720">
+  <rect width="100%" height="100%" fill="#fafaf8"/>
+  <style>text { font-family: "Noto Sans CJK SC", sans-serif; }</style>
+  <text x="64" y="62" font-size="36" font-weight="700" fill="#1c2026">Max 与 UE 的往返（主线实施习惯）</text>
+  <text x="64" y="108" font-size="18" fill="#5a606a">在 Max 里改，导出 FBX，进 UE 检查，发现问题再回去。</text>
+  <rect x="64" y="170" width="296" height="230" rx="16" fill="#fff" stroke="#2e6e9e" stroke-width="3"/>
+  <rect x="420" y="170" width="296" height="230" rx="16" fill="#fff" stroke="#24837b" stroke-width="3"/>
+  <rect x="776" y="170" width="296" height="230" rx="16" fill="#fff" stroke="#9c5c2e" stroke-width="3"/>
+  <rect x="1132" y="170" width="404" height="230" rx="16" fill="#fff" stroke="#8c4048" stroke-width="3"/>
+  <text x="212" y="206" text-anchor="middle" font-size="18" font-weight="700" fill="#2e6e9e">1. 在 3ds Max 建模</text>
+  <text x="568" y="206" text-anchor="middle" font-size="18" font-weight="700" fill="#24837b">2. 导出 FBX</text>
+  <text x="924" y="206" text-anchor="middle" font-size="18" font-weight="700" fill="#9c5c2e">3. 导入并拼到关卡</text>
+  <text x="1334" y="206" text-anchor="middle" font-size="18" font-weight="700" fill="#8c4048">4. 在 UE 里验收</text>
+  <line x1="1334" y1="400" x2="1334" y2="500" stroke="#8c4048" stroke-width="3"/>
+  <line x1="212" y1="500" x2="1334" y2="500" stroke="#8c4048" stroke-width="3"/>
+  <line x1="212" y1="500" x2="212" y2="412" stroke="#8c4048" stroke-width="3"/>
+  <polygon points="212,400 205,412 219,412" fill="#8c4048"/>
+  <text x="800" y="548" text-anchor="middle" font-size="16" fill="#5a606a">不够用再回到 Max 改，不要在 UE 里硬改模块尺寸来「凑合」。</text>
+  <text x="64" y="688" font-size="15" fill="#5a606a">示意图为整理者原绘，不是课程截图。引号内为已核对黄字；其余为实施习惯归纳。</text>
+</svg>

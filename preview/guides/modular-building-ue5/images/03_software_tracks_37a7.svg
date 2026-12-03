@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="820" viewBox="0 0 1600 820">
+  <rect width="100%" height="100%" fill="#fafaf8"/>
+  <style>
+    text { font-family: "Noto Sans CJK SC", "Noto Sans SC", sans-serif; }
+    .mono { font-family: "Noto Sans Mono CJK SC", "Noto Sans CJK SC", monospace; }
+  </style>
+  
+  <text x="64" y="62" font-size="36" font-weight="700" fill="#1c2026">软件分工与两条轨道</text>
+  <text x="64" y="108" font-size="18" fill="#5a606a">版本号只写标题栏或界面已核对的。主线会在 Max 与 UE 之间反复切换，不要凭分集标题写成全程某一软件。</text>
+  <rect x="56" y="140" width="1488" height="290" rx="18" fill="#fff" stroke="#2e6e9e" stroke-width="3"/>
+  <path d="M56,200 h1488 v-42 a18,18 0 0 0 -18,-18 h-1452 a18,18 0 0 0 -18,18 z" fill="#2e6e9e"/>
+  <text x="80" y="180" font-size="22" font-weight="700" fill="#fff">主线（中文正片 01–21，P26–P46）</text>
+  <text x="96" y="250" font-size="15" fill="#5a606a">建模 DCC</text>
+  <text x="96" y="278" font-size="20" font-weight="700" fill="#1c2026">3ds Max 2025</text>
+  <text x="466" y="250" font-size="15" fill="#5a606a">目标引擎</text>
+  <text x="466" y="278" font-size="20" font-weight="700" fill="#1c2026">Unreal Engine 5</text>
+  <text x="836" y="250" font-size="15" fill="#5a606a">材质与贴图</text>
+  <text x="836" y="278" font-size="20" font-weight="700" fill="#1c2026">Substance Painter / Photoshop</text>
+  <text x="1206" y="250" font-size="15" fill="#5a606a">参考与辅助</text>
+  <text x="1206" y="278" font-size="20" font-weight="700" fill="#1c2026">Maps / ScanMatter / PureRef / Gemini</text>
+  <rect x="56" y="460" width="1488" height="300" rx="18" fill="#fff" stroke="#464a52" stroke-width="3"/>
+  <path d="M56,520 h1488 v-42 a18,18 0 0 0 -18,-18 h-1452 a18,18 0 0 0 -18,18 z" fill="#464a52"/>
+  <text x="80" y="500" font-size="20" font-weight="700" fill="#fff">Bonus 线（P47–P50）  全程 Blender，未见 Max / UE / PS / Painter</text>
+  <text x="96" y="580" font-size="18" font-weight="700" fill="#1c2026">Bonus 1 · 55:13 · Blender 3.5.1</text>
+  <text x="466" y="580" font-size="18" font-weight="700" fill="#1c2026">Bonus 2 · 41:22 · Blender 5.0.1</text>
+  <text x="836" y="580" font-size="18" font-weight="700" fill="#1c2026">Bonus 3 · 12:51 · Blender 5.0.1</text>
+  <text x="1206" y="580" font-size="18" font-weight="700" fill="#1c2026">Bonus 4 · 23:55 · Blender 5.0.1</text>
+  <text x="96" y="616" font-size="15" fill="#1c2026">底层窗／墙／门</text>
+  <text x="466" y="616" font-size="15" fill="#1c2026">Part 6 起，后段 Part 7；底层转角</text>
+  <text x="836" y="616" font-size="15" fill="#1c2026">继续 Part 7；一楼 F_ 件</text>
+  <text x="1206" y="616" font-size="15" fill="#1c2026">继续 Part 7；饰条、门与把手</text>
+  <text x="64" y="800" font-size="15" fill="#5a606a">示意图为整理者原绘。Bonus 2 的 5.0.1 以该集核对更正为准（草稿曾误作 3.5.1）。</text>
+
+</svg>

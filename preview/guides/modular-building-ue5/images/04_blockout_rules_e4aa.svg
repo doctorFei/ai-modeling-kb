@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="780" viewBox="0 0 1600 780">
+  <rect width="100%" height="100%" fill="#fafaf8"/>
+  <style>
+    text { font-family: "Noto Sans CJK SC", "Noto Sans SC", sans-serif; }
+    .mono { font-family: "Noto Sans Mono CJK SC", "Noto Sans CJK SC", monospace; }
+  </style>
+  
+  <text x="64" y="62" font-size="36" font-weight="700" fill="#1c2026">块面阶段的几条已核对规则</text>
+  <text x="64" y="108" font-size="18" fill="#5a606a">口头尺寸若未在同一帧输入框读到，正文会另行标明，本图不写成“已输入值”。</text>
+  <text x="80" y="190" font-size="20" font-weight="700" fill="#1c2026">比例与朝向</text>
+  <text x="80" y="220" font-size="16" fill="#1c2026">约 180 厘米人体参考，并用箭头标明在 Unreal Engine 中的正前方。</text>
+  <text x="840" y="190" font-size="20" font-weight="700" fill="#1c2026">一米网格与吸附</text>
+  <text x="840" y="220" font-size="16" fill="#1c2026">黄字：「尺寸总是以一米为单位」；英文字幕有 snapping to 100。</text>
+  <text x="80" y="320" font-size="20" font-weight="700" fill="#1c2026">墙厚防漏光</text>
+  <text x="80" y="350" font-size="16" fill="#1c2026">至少 25 厘米，以免光线溢出。第 05 集 Create Box Height 已核到 25.0。</text>
+  <text x="840" y="320" font-size="20" font-weight="700" fill="#1c2026">轴心放在边角</text>
+  <text x="840" y="350" font-size="16" fill="#1c2026">Affect Pivot Only 把 Pivot 移到底部边角；倒置裁角要对到原点。</text>
+  <text x="80" y="450" font-size="20" font-weight="700" fill="#1c2026">倒置角要另做</text>
+  <text x="80" y="480" font-size="16" fill="#1c2026">不能只靠翻转。资产用 _Inv 后缀单独成件。</text>
+  <text x="840" y="450" font-size="20" font-weight="700" fill="#1c2026">模块复用</text>
+  <text x="840" y="480" font-size="16" fill="#1c2026">不要做成巨大实心网格；优先标准可复用件。</text>
+  <text x="64" y="750" font-size="15" fill="#5a606a">示意图为整理者原绘，不是课程截图。</text>
+
+</svg>

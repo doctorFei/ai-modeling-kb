@@ -22,6 +22,9 @@
 
 这些是带配图的独立阅读页，不是案例 YAML，**不计入**案例条数。
 
+- [游戏模块化建筑制作：中文线过程手册](guides/modular-building-ue5/README.md)  
+  预览阅读页：[`preview/guides/modular-building-ue5/index.html`](preview/guides/modular-building-ue5/index.html)。在线：<https://doctorfei.github.io/ai-modeling-kb/guides/modular-building-ue5/>  
+  本文面向要把课程方法真正做出来的人（包括 Codex 或其他 agent）。
 - [UE5 真实感光照：PBL 工作流图解指南](guides/ue5-pbl-workflow/README.md)  
   预览阅读页：[`preview/guides/ue5-pbl-workflow/index.html`](preview/guides/ue5-pbl-workflow/index.html)。在线：<https://doctorfei.github.io/ai-modeling-kb/guides/ue5-pbl-workflow/>  
   本指南根据 Arthur Tasquin 的官方 YouTube 两集教程整理，说明什么是 Physically Based Lighting（PBL，基于物理的照明），以及如何在 Unreal Engine 5 里把它落到项目中。
