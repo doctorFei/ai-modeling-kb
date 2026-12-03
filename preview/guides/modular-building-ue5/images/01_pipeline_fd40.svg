@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980">
+  <rect width="100%" height="100%" fill="#fafaf8"/>
+  <style>
+    text { font-family: "Noto Sans CJK SC", "Noto Sans SC", sans-serif; }
+    .mono { font-family: "Noto Sans Mono CJK SC", "Noto Sans CJK SC", monospace; }
+  </style>
+  <text x="64" y="62" font-size="36" font-weight="700" fill="#1c2026">总体流程（中文线个人归纳）</text>
+<text x="64" y="108" font-size="18" fill="#5a606a">主线：参考规划 → 块面 → 最终资产 → 材质与假内饰 → 关卡美术与收尾。Blender Bonus 是并行的建模补充，不是主线 UE 关卡篇的替代。</text>
+
+  <rect x="64" y="160" width="330" height="210" rx="16" fill="#fff" stroke="#2e6e9e" stroke-width="3"/>
+  <path d="M64,218 h330 v-42 a16,16 0 0 0 -16,-16 h-298 a16,16 0 0 0 -16,16 z" fill="#2e6e9e"/>
+  <text x="229" y="186" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">① 参考与规划</text><text x="229" y="208" text-anchor="middle" font-size="14" fill="#e6ecf0">第 01 集</text><text x="229" y="246" text-anchor="middle" font-size="16" fill="#1c2026">街景 / 参考站收图，</text><text x="229" y="272" text-anchor="middle" font-size="16" fill="#1c2026">PureRef 排版，Photoshop</text><text x="229" y="298" text-anchor="middle" font-size="16" fill="#1c2026">分色拆成可复用模块</text>
+
+<line x1="398" y1="265" x2="420" y2="265" stroke="#2e6e9e" stroke-width="3"/>
+<polygon points="430,265 420,259 420,271" fill="#2e6e9e"/>
+
+  <rect x="430" y="160" width="330" height="210" rx="16" fill="#fff" stroke="#24837b" stroke-width="3"/>
+  <path d="M430,218 h330 v-42 a16,16 0 0 0 -16,-16 h-298 a16,16 0 0 0 -16,16 z" fill="#24837b"/>
+  <text x="595" y="186" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">② 底层块面</text><text x="595" y="208" text-anchor="middle" font-size="14" fill="#e6ecf0">第 02–05 集</text><text x="595" y="246" text-anchor="middle" font-size="16" fill="#1c2026">1 米网格、墙厚防漏光，</text><text x="595" y="272" text-anchor="middle" font-size="16" fill="#1c2026">平墙 / 窗 / 门 / 转角与</text><text x="595" y="298" text-anchor="middle" font-size="16" fill="#1c2026">倒置角，再在 UE 里拼楼</text>
+
+<line x1="764" y1="265" x2="786" y2="265" stroke="#24837b" stroke-width="3"/>
+<polygon points="796,265 786,259 786,271" fill="#24837b"/>
+
+  <rect x="796" y="160" width="330" height="210" rx="16" fill="#fff" stroke="#5c6b3a" stroke-width="3"/>
+  <path d="M796,218 h330 v-42 a16,16 0 0 0 -16,-16 h-298 a16,16 0 0 0 -16,16 z" fill="#5c6b3a"/>
+  <text x="961" y="186" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">③ 标准层与幕墙</text><text x="961" y="208" text-anchor="middle" font-size="14" fill="#e6ecf0">第 06–07 集</text><text x="961" y="246" text-anchor="middle" font-size="16" fill="#1c2026">用 F 表示一楼，做窗框</text><text x="961" y="272" text-anchor="middle" font-size="16" fill="#1c2026">与角落件；收束幕墙、</text><text x="961" y="298" text-anchor="middle" font-size="16" fill="#1c2026">内部盒子与电影机位</text>
+
+<line x1="1130" y1="265" x2="1152" y2="265" stroke="#5c6b3a" stroke-width="3"/>
+<polygon points="1162,265 1152,259 1152,271" fill="#5c6b3a"/>
+
+  <rect x="1162" y="160" width="330" height="210" rx="16" fill="#fff" stroke="#9c5c2e" stroke-width="3"/>
+  <path d="M1162,218 h330 v-42 a16,16 0 0 0 -16,-16 h-298 a16,16 0 0 0 -16,16 z" fill="#9c5c2e"/>
+  <text x="1327" y="186" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">④ 最终资产</text><text x="1327" y="208" text-anchor="middle" font-size="14" fill="#e6ecf0">第 08–13 集</text><text x="1327" y="246" text-anchor="middle" font-size="16" fill="#1c2026">按块面加厚框架、修拐角</text><text x="1327" y="272" text-anchor="middle" font-size="16" fill="#1c2026">与顶层窗，UVW 后导出，</text><text x="1327" y="298" text-anchor="middle" font-size="16" fill="#1c2026">在 UE 里导入并绑定</text>
+
+<line x1="1261" y1="370" x2="1261" y2="406" stroke="#9c5c2e" stroke-width="3"/>
+<line x1="229" y1="406" x2="1261" y2="406" stroke="#9c5c2e" stroke-width="3"/>
+<line x1="229" y1="406" x2="229" y2="440" stroke="#9c5c2e" stroke-width="3"/>
+<polygon points="229,450 223,440 235,440" fill="#9c5c2e"/>
+
+  <rect x="64" y="450" width="330" height="210" rx="16" fill="#fff" stroke="#7a488c" stroke-width="3"/>
+  <path d="M64,508 h330 v-42 a16,16 0 0 0 -16,-16 h-298 a16,16 0 0 0 -16,16 z" fill="#7a488c"/>
+  <text x="229" y="476" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">⑤ 材质</text><text x="229" y="498" text-anchor="middle" font-size="14" fill="#e6ecf0">第 14 集</text><text x="229" y="536" text-anchor="middle" font-size="16" fill="#1c2026">可平铺平面进 Substance</text><text x="229" y="562" text-anchor="middle" font-size="16" fill="#1c2026">Painter，再回 UE 做</text><text x="229" y="588" text-anchor="middle" font-size="16" fill="#1c2026">世界对齐的主材质</text>
+
+<line x1="398" y1="555" x2="420" y2="555" stroke="#7a488c" stroke-width="3"/>
+<polygon points="430,555 420,549 420,561" fill="#7a488c"/>
+
+  <rect x="430" y="450" width="330" height="210" rx="16" fill="#fff" stroke="#8c4048" stroke-width="3"/>
+  <path d="M430,508 h330 v-42 a16,16 0 0 0 -16,-16 h-298 a16,16 0 0 0 -16,16 z" fill="#8c4048"/>
+  <text x="595" y="476" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">⑥ 假内饰着色器</text><text x="595" y="498" text-anchor="middle" font-size="14" fill="#e6ecf0">第 15–17 集</text><text x="595" y="536" text-anchor="middle" font-size="16" fill="#1c2026">室内图集与遮罩，</text><text x="595" y="562" text-anchor="middle" font-size="16" fill="#1c2026">Interior_Master 与玻璃</text><text x="595" y="588" text-anchor="middle" font-size="16" fill="#1c2026">实例，角落通常不露内部</text>
+
+<line x1="764" y1="555" x2="786" y2="555" stroke="#8c4048" stroke-width="3"/>
+<polygon points="796,555 786,549 786,561" fill="#8c4048"/>
+
+  <rect x="796" y="450" width="330" height="210" rx="16" fill="#fff" stroke="#3a568c" stroke-width="3"/>
+  <path d="M796,508 h330 v-42 a16,16 0 0 0 -16,-16 h-298 a16,16 0 0 0 -16,16 z" fill="#3a568c"/>
+  <text x="961" y="476" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">⑦ 关卡美术与收尾</text><text x="961" y="498" text-anchor="middle" font-size="14" fill="#e6ecf0">第 18–21 集</text><text x="961" y="536" text-anchor="middle" font-size="16" fill="#1c2026">铺地摆道具、室内布置，</text><text x="961" y="562" text-anchor="middle" font-size="16" fill="#1c2026">抛光与碰撞、Nanite 预告，</text><text x="961" y="588" text-anchor="middle" font-size="16" fill="#1c2026">摄像机与出片</text>
+
+
+  <rect x="1162" y="450" width="330" height="210" rx="16" fill="#fff" stroke="#464a52" stroke-width="3"/>
+  <path d="M1162,508 h330 v-42 a16,16 0 0 0 -16,-16 h-298 a16,16 0 0 0 -16,16 z" fill="#464a52"/>
+  <text x="1327" y="476" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">并行：Blender Bonus</text><text x="1327" y="498" text-anchor="middle" font-size="14" fill="#e6ecf0">Bonus 1–4（P47–P50）</text><text x="1327" y="536" text-anchor="middle" font-size="16" fill="#1c2026">用另一套前缀重做窗、转角、</text><text x="1327" y="562" text-anchor="middle" font-size="16" fill="#1c2026">一楼件与饰条；全程停在</text><text x="1327" y="588" text-anchor="middle" font-size="16" fill="#1c2026">Blender，结尾预告再进 Unreal</text><text x="1327" y="614" text-anchor="middle" font-size="16" fill="#1c2026">细化（该细化不在本 Bonus 内）</text>
+
+<text x="64" y="920" font-size="15" fill="#5a606a">示意图为整理者原绘，不是课程截图。阶段划分是归纳，集数以中文线已核对笔记为准。</text>
+<text x="64" y="946" font-size="15" fill="#5a606a">主线工程前缀 MM00252（3ds Max 2025 + Unreal Engine 5）；Bonus 工程前缀 MM00225（Blender 3.5.1 / 5.0.1）。</text>
+</svg>

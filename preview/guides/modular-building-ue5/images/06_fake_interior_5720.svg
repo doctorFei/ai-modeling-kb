@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="780" viewBox="0 0 1600 780">
+  <rect width="100%" height="100%" fill="#fafaf8"/>
+  <style>text { font-family: "Noto Sans CJK SC", sans-serif; } .mono { font-family: "Noto Sans Mono CJK SC", "Noto Sans Mono", monospace; }</style>
+  <text x="64" y="62" font-size="36" font-weight="700" fill="#1c2026">假内饰着色器实施要点（第 15–17 集）</text>
+  <text x="64" y="108" font-size="18" fill="#5a606a">窗后图集幻觉，不是完整室内建模。第 15 集只把纹理带进 UE；第 16 集做主材质；第 17 集收束实例。</text>
+
+  <rect x="64" y="150" width="280" height="280" rx="16" fill="#fff" stroke="#2e6e9e" stroke-width="3"/>
+  <text x="204" y="186" text-anchor="middle" font-size="18" font-weight="700" fill="#2e6e9e">1. 图集与遮罩</text>
+  <text x="84" y="230" font-size="16" fill="#1c2026">Photoshop 四乘四格子</text>
+  <text x="84" y="258" font-size="16" fill="#1c2026">Gemini 生成室内图</text>
+  <text x="84" y="286" font-size="16" fill="#1c2026">合并图层，做黑白遮罩</text>
+  <text x="84" y="322" font-size="15" class="mono" fill="#3a4048">T_Living_Rooms_01</text>
+  <text x="84" y="348" font-size="15" class="mono" fill="#3a4048">T_Living_Rooms_01_Mask</text>
+  <text x="84" y="390" font-size="15" fill="#5a606a">保存到 Textures / Interior</text>
+
+  <rect x="384" y="150" width="280" height="280" rx="16" fill="#fff" stroke="#24837b" stroke-width="3"/>
+  <text x="524" y="186" text-anchor="middle" font-size="18" font-weight="700" fill="#24837b">2. Interior_Master</text>
+  <text x="404" y="230" font-size="16" fill="#1c2026">建内部_主与实例文件夹</text>
+  <text x="404" y="258" font-size="16" fill="#1c2026">Texture Sample 接入图集</text>
+  <text x="404" y="286" font-size="16" fill="#1c2026">格子 UV 节点已核：</text>
+  <text x="404" y="322" font-size="15" class="mono" fill="#3a4048">Divide / Floor / Append</text>
+  <text x="404" y="348" font-size="15" class="mono" fill="#3a4048">Multiply / Add / Frac</text>
+  <text x="404" y="390" font-size="15" fill="#5a606a">「和纹理坐标相加」</text>
+
+  <rect x="704" y="150" width="280" height="280" rx="16" fill="#fff" stroke="#9c5c2e" stroke-width="3"/>
+  <text x="844" y="186" text-anchor="middle" font-size="18" font-weight="700" fill="#9c5c2e">3. 玻璃实例</text>
+  <text x="724" y="230" font-size="16" fill="#1c2026">派生可见与不透明两套</text>
+  <text x="724" y="266" font-size="15" class="mono" fill="#3a4048">Interior_Glass_01</text>
+  <text x="724" y="292" font-size="15" class="mono" fill="#3a4048">Interior_Glass_01_Opaque</text>
+  <text x="724" y="334" font-size="16" fill="#1c2026">混合度调得非常高</text>
+  <text x="724" y="362" font-size="16" fill="#1c2026">透明度调到「零点零」</text>
+  <text x="724" y="400" font-size="15" fill="#5a606a">不要改写成「零点零五」</text>
+
+  <rect x="1024" y="150" width="512" height="280" rx="16" fill="#fff" stroke="#8c4048" stroke-width="3"/>
+  <text x="1280" y="186" text-anchor="middle" font-size="18" font-weight="700" fill="#8c4048">4. 验收要点</text>
+  <text x="1044" y="230" font-size="16" fill="#1c2026">「通常 对于角落部分 我实际上不会显示内部」</text>
+  <text x="1044" y="266" font-size="16" fill="#1c2026">UV 在第 17 集仍为 400×400</text>
+  <text x="1044" y="302" font-size="16" fill="#1c2026">从室外机位看窗后幻觉即可</text>
+  <text x="1044" y="338" font-size="16" fill="#1c2026">不要把整栋楼建成真实房间</text>
+  <text x="1044" y="390" font-size="15" fill="#5a606a">第 16 集后段会切到 PS 再进 Max，不是全程 UE</text>
+
+  <text x="64" y="500" font-size="18" font-weight="700" fill="#1c2026">路径习惯</text>
+  <text x="64" y="540" font-size="16" fill="#1c2026">Photoshop 保存：SourceFiles / Textures / Interior（PNG）</text>
+  <text x="64" y="572" font-size="16" fill="#1c2026">UE 导入：Content / MM00252 / Textures / Interior</text>
+  <text x="64" y="604" font-size="16" fill="#1c2026">黄字「125x125」只作口播尺寸，不要当成已锁的 Texture Editor 分辨率。</text>
+  <text x="64" y="636" font-size="16" fill="#1c2026">T_Living_Rooms_02 出现在第 21 集，不要提前写进第 15 集资产表。</text>
+
+  <text x="64" y="736" font-size="15" fill="#5a606a">示意图为整理者原绘，不是课程截图。引号内为已核对黄字；代码名为已核界面名称；其余为实施习惯归纳。</text>
+</svg>

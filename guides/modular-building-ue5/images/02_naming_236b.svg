@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920">
+  <rect width="100%" height="100%" fill="#fafaf8"/>
+  <style>
+    text { font-family: "Noto Sans CJK SC", "Noto Sans SC", sans-serif; }
+    .mono { font-family: "Noto Sans Mono CJK SC", "Noto Sans CJK SC", monospace; }
+  </style>
+  
+  <text x="64" y="62" font-size="36" font-weight="700" fill="#1c2026">命名约定（只写已核对写法）</text>
+  <text x="64" y="108" font-size="18" fill="#5a606a">主线与 Bonus 是两套前缀，不要混用。墙件是 Plain（不是 Plane）。连字符与下划线按画面照抄。</text>
+  <rect x="56" y="140" width="724" height="720" rx="18" fill="#fff" stroke="#2e6e9e" stroke-width="3"/>
+  <path d="M56,208 h724 v-50 a18,18 0 0 0 -18,-18 h-688 a18,18 0 0 0 -18,18 z" fill="#2e6e9e"/>
+  <text x="80" y="182" font-size="22" font-weight="700" fill="#fff">主线  3ds Max / Unreal Engine 5</text>
+  <text x="80" y="248" font-size="15" fill="#5a606a">工程前缀</text>
+  <text x="80" y="286" font-size="28" font-weight="700" class="mono" fill="#1c2026">MM00252-</text>
+  <text x="80" y="328" font-size="15" fill="#5a606a">楼层 / 类型前缀</text>
+
+<rect x="80" y="336" width="80" height="36" rx="8" fill="#e8f0f8" stroke="#2e6e9e"/><text x="120" y="360" text-anchor="middle" font-size="18" class="mono" fill="#2e6e9e">G-</text>
+<text x="176" y="360" font-size="17" fill="#1c2026">底层（ground）</text>
+<rect x="80" y="384" width="80" height="36" rx="8" fill="#e8f0f8" stroke="#2e6e9e"/><text x="120" y="408" text-anchor="middle" font-size="18" class="mono" fill="#2e6e9e">F-</text>
+<text x="176" y="408" font-size="17" fill="#1c2026">一楼 / 标准层（黄字：「我通常用 F 表示一楼」）</text>
+<rect x="80" y="432" width="80" height="36" rx="8" fill="#e8f0f8" stroke="#2e6e9e"/><text x="120" y="456" text-anchor="middle" font-size="18" class="mono" fill="#2e6e9e">T-</text>
+<text x="176" y="456" font-size="17" fill="#1c2026">装饰条 / trim</text>
+<text x="80" y="500" font-size="15" fill="#5a606a">已核对举例（连字符与下划线保持原样）</text>
+<text x="80" y="528" font-size="16" class="mono" fill="#1c2026">MM00252-G-PlainWall_01    墙面（Plain，不是 Plane）</text>
+<text x="80" y="556" font-size="16" class="mono" fill="#1c2026">MM00252-G-PlainWall_02</text>
+<text x="80" y="584" font-size="16" class="mono" fill="#1c2026">MM00252-G-Window_01 / _02</text>
+<text x="80" y="612" font-size="16" class="mono" fill="#1c2026">MM00252-G-Door_01 / _02</text>
+<text x="80" y="640" font-size="16" class="mono" fill="#1c2026">MM00252-G-Corner_01 / _02  及  _Inv 倒置角</text>
+<text x="80" y="668" font-size="16" class="mono" fill="#1c2026">MM00252-F-Window_01 / _02 / _03</text>
+<text x="80" y="696" font-size="16" class="mono" fill="#1c2026">MM00252-F-Corner_01 / _02 / _03</text>
+<text x="80" y="724" font-size="16" class="mono" fill="#1c2026">MM00252-T-Trim_Straight_4m     Straight 前是下划线</text>
+<text x="80" y="752" font-size="16" class="mono" fill="#1c2026">MM00252-T-Trim-Corner_01       Corner 前是连字符</text>
+<text x="80" y="780" font-size="16" class="mono" fill="#1c2026">MM00252-T-Trim-Corner_01_Inv</text>
+
+  <rect x="820" y="140" width="724" height="720" rx="18" fill="#fff" stroke="#464a52" stroke-width="3"/>
+  <path d="M820,208 h724 v-50 a18,18 0 0 0 -18,-18 h-688 a18,18 0 0 0 -18,18 z" fill="#464a52"/>
+  <text x="844" y="182" font-size="22" font-weight="700" fill="#fff">Bonus 线  Blender</text>
+  <text x="844" y="248" font-size="15" fill="#5a606a">工程前缀</text>
+  <text x="844" y="286" font-size="28" font-weight="700" class="mono" fill="#1c2026">MM00225</text>
+  <text x="844" y="320" font-size="15" fill="#5a606a">（两封都是 M，不是 NM00225，也没有 MM.000xx 那种点号）</text>
+  <text x="844" y="360" font-size="15" fill="#5a606a">家族前缀（下划线，不是连字符，也不是 GF_）</text>
+
+<rect x="844" y="380" width="80" height="36" rx="8" fill="#ececee" stroke="#464a52"/><text x="884" y="404" text-anchor="middle" font-size="18" class="mono" fill="#32343a">G_</text>
+<text x="940" y="404" font-size="17" fill="#1c2026">底层</text>
+<rect x="844" y="428" width="80" height="36" rx="8" fill="#ececee" stroke="#464a52"/><text x="884" y="452" text-anchor="middle" font-size="18" class="mono" fill="#32343a">F_</text>
+<text x="940" y="452" font-size="17" fill="#1c2026">一楼（来自 Bonus 3）</text>
+<text x="844" y="500" font-size="15" fill="#5a606a">已核对举例</text>
+<text x="844" y="528" font-size="16" class="mono" fill="#1c2026">MM00225_G_Door_01 / Door_02</text>
+<text x="844" y="556" font-size="16" class="mono" fill="#1c2026">MM00225_G_Plain_Wall_01 / _02</text>
+<text x="844" y="584" font-size="16" class="mono" fill="#1c2026">MM00225_G_Window_01</text>
+<text x="844" y="612" font-size="16" class="mono" fill="#1c2026">MM00225_G_Corner_Inv_01 / _02</text>
+<text x="844" y="640" font-size="16" class="mono" fill="#1c2026">MM00225_F_Window_01 / _02 / _03</text>
+<text x="844" y="668" font-size="16" class="mono" fill="#1c2026">MM00225_F_Window_Corner_01</text>
+<text x="844" y="696" font-size="16" class="mono" fill="#1c2026">开场选中过 MM00225_F_Window_03</text>
+<text x="844" y="724" font-size="16" class="mono" fill="#1c2026">黄字门名：mm00225_door okay?</text>
+<text x="844" y="752" font-size="16" class="mono" fill="#1c2026">比例参考物体：ScaleRef</text>
+<text x="844" y="800" font-size="15" fill="#5a606a">黄字里的「地窗角 O1」「角 O2」「角部倒置 O2」按画面照录，不据此发明网格名。</text>
+</svg>
