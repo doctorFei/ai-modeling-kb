@@ -1579,6 +1579,66 @@
     "markdown": "cases/xiaohongshu/2026-11-28-qinglong-blender-pentagram.md"
   },
   {
+    "slug": "2026-12-04-felix-forma-headless-3d-engine",
+    "title": "Forma：不到 1MB 的无头 3D 建模引擎（开源）",
+    "group": "bilibili",
+    "author": "AI指挥官Felix",
+    "source_url": "https://www.bilibili.com/video/BV1EekHzmEaT/",
+    "published": "2026-12-04",
+    "collected": "2026-12-04",
+    "summary": "开源无头引擎 forma 用一小段脚本做布尔开孔并导出 glb、png 和 svg。README 给出 npx 与 cargo 两种快速开始，以及 forma MCP 的 JSON 配置。体积以仓库文档为准：约为 1.7–1.8 MB 原生 / 约 0.8 MB WASM。",
+    "tags": [
+      "Forma",
+      "MCP",
+      "工具链"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/bilibili/2026-12-04-felix-forma-headless-3d-engine.md"
+  },
+  {
+    "slug": "2026-12-04-eddieliugd-threejs-light-park-prompt",
+    "title": "【附 prompt】同题做轻量夜间游乐园（Three.js）",
+    "group": "bilibili",
+    "author": "eddieliugd",
+    "source_url": "https://www.bilibili.com/video/BV13bk1zuEa8/",
+    "published": "2026-12-04",
+    "collected": "2026-12-04",
+    "summary": "一条 prompt.md 要求做成自包含的 three.js 夜间灯光公园页面，1280×720、30fps、14 秒，并暴露 window.renderAt(t)。发送前把 {{FOLDER}} 换成空输出目录。四次生成的 harness 分别是 MiniMax M4（OpenCode）、Opus 5.5（Claude Code）、Gemini 4 Neon（Antigravity）、GPT-6.2 Astra（Codex）。",
+    "tags": [
+      "Three.js",
+      "提示词",
+      "场景"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/bilibili/2026-12-04-eddieliugd-threejs-light-park-prompt.md"
+  },
+  {
+    "slug": "2026-12-04-kyrie-city-sandbox-blender-mcp",
+    "title": "开源 3D 城市沙盘创作 Skill（Codex + Blender MCP）",
+    "group": "bilibili",
+    "author": "Kyrie的AI实验室",
+    "source_url": "https://www.bilibili.com/video/BV13tkpzrEV8/",
+    "published": "2026-12-04",
+    "collected": "2026-12-04",
+    "summary": "把 city-sandbox 克隆到 .agents/skills/city-sandbox，在新的 Codex 会话输入 $city-sandbox。制作顺序是选区取数（OSM）、街区白模、试做一座地标、精模回填、整城美术，再交付可双击打开的 HTML。原片是成片与制作片段展示，未见逐步口播。",
+    "tags": [
+      "Codex",
+      "Blender",
+      "MCP",
+      "城市生成",
+      "场景",
+      "提示词"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/bilibili/2026-12-04-kyrie-city-sandbox-blender-mcp.md"
+  },
+  {
     "slug": "2026-12-03-vulcan-energia-agent-metallic-id-mask",
     "title": "用可执行本地命令的 Agent 从彩色贴图做金属度 ID 掩膜",
     "group": "bilibili",
