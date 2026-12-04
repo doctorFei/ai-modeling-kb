@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>deepseek建模超出预期（流程） · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">小红书</a>
+        <span>/</span>
+        <span>deepseek建模超出预期（流程）</span>
+      </nav>
+      <p class="eyebrow">小红书 · 2026-12-02 发布</p>
+      <h1>deepseek建模超出预期（流程）</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://www.xiaohongshu.com/explore/6b0fd90d000000003400bdcf?xsec_token=AB_fdY9OLW-8i0uqOHQWwNt4LDpoQlb7JVi8ChqO0WVTw=&amp;xsec_source=pc_feed">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">用 deepseek harness 和 Blender 的 dsh blender plugin 做空间站，场景未用现成资产。作者把空间站分成上塔、中间环、下塔，分别生成三视图，再按白膜、铺细节、上材质、地球、小飞船五条提示词推进。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://www.xiaohongshu.com/explore/6b0fd90d000000003400bdcf?xsec_token=AB_fdY9OLW-8i0uqOHQWwNt4LDpoQlb7JVi8ChqO0WVTw=&amp;xsec_source=pc_feed" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://www.xiaohongshu.com/explore/6b0fd90d000000003400bdcf?xsec_token=AB_fdY9OLW-8i0uqOHQWwNt4LDpoQlb7JVi8ChqO0WVTw=&amp;xsec_source=pc_feed">小红书笔记</a></li>
+<li><strong>作者：</strong> guzhiy</li>
+<li><strong>发布日期：</strong> 2026-12-02（Asia/Shanghai；页面时间 16:38）</li>
+<li><strong>收录日期：</strong> 2026-12-04（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> 小红书助手「每日小红书建模教程整理（2026-12-03）」第 2 条</li>
+<li><strong>适用场景：</strong> 用参考图分模块做硬表面：先出不同角度的三视图并定白膜比例，再往体块上加缝、管道和铆钉，最后在着色器里微调底色、粗糙度、金属度和做旧。</li>
+<li><strong>标签：</strong> <code>DeepSeek</code> · <code>Blender</code> · <code>提示词</code> · <code>硬表面</code> · <code>场景</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>下面按小红书助手「每日小红书建模教程整理（2026-12-03）」第 2 条逐字抄录。</p>
+<pre><code class="language-text">工具：deepseek harness + Blender，插件是 dsh blender plugin，作者说插件市场可下载。场景未用现成资产。作者总结最重要的两点：分模块、三视图。先确定要做什么，再找参考图或直接 AI 生图。参考图要有不同角度（全景、中景、细节）。作者把空间站分成上塔、中间环、下塔，分别生成三视图。
+</code></pre>
+<p>五条提示词按整理原文逐字抄录。</p>
+<pre><code class="language-text">1. 白膜：「结合参考图硬表面建模，只需要白膜。确定比例和结构。」
+2. 铺细节：「根据参考图在体块上加上细节：百叶窗、凹凸结构、机甲质感的板块、板块拼接缝、多边形切割、管道线路、铆钉。」后期再加信号发射塔、天文望远镜等模块。
+3. 上材质：结合参考图细节部分，让 dsh 统一底色，调整粗糙度金属度，局部做旧加上污渍划痕。dsh 做好后再自己在着色器里微调。
+4. 地球：「结合参考图，不能只是一张平面贴图，云层有厚度悬浮在上空、有大气辉光、地面结合地形有凹凸起伏、正确光照方向，地球不要按真实比例视觉效果到了就行」。作者写 dsh 还自动加了晨昏区和城市夜景；太空环境用真实星点。作者提到一开始生成过超巨大地球。
+5. 小飞船：「用巨构的方式来建模，细节足够，比例小，按闭环轨迹飞行不穿模」
+</code></pre>
+<p>后期同样按整理原文抄录。</p>
+<pre><code class="language-text">后期：合成器加辉光，达芬奇调整光影并加胶片颗粒。未写插件安装界面和软件版本。
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>出自小红书助手「每日小红书建模教程整理（2026-12-03）」第 2 条。</li>
+<li>图文，13 张（多为效果/参考图，方法在正文）；免费。</li>
+<li>整理未写插件安装界面和软件版本，这里不补写。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-04（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

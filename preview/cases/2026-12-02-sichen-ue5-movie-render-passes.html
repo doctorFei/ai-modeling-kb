@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UE5 资产通道渲染完整实操流程 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">小红书</a>
+        <span>/</span>
+        <span>UE5 资产通道渲染完整实操流程</span>
+      </nav>
+      <p class="eyebrow">小红书 · 2026-12-02 发布</p>
+      <h1>UE5 资产通道渲染完整实操流程</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://www.xiaohongshu.com/explore/6b0fea4700000000230398a7?xsec_token=AB_fdY9OLW-8i0uqOHQWwNt1g7PGAzSSEa7JxH4h0pm80=&amp;xsec_source=pc_feed">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">用电影渲染队列输出 UE5 分层通道。静态单帧也要新建单帧序列，无法直接从视口输出分层通道。入口是窗口 &gt; 过场动画 &gt; 电影渲染队列，或在 Sequencer 工具栏渲染按钮旁的三点菜单里选电影渲染队列。高精度优先 .exr 16 位序列，并按通道分文件夹。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://www.xiaohongshu.com/explore/6b0fea4700000000230398a7?xsec_token=AB_fdY9OLW-8i0uqOHQWwNt1g7PGAzSSEa7JxH4h0pm80=&amp;xsec_source=pc_feed" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://www.xiaohongshu.com/explore/6b0fea4700000000230398a7?xsec_token=AB_fdY9OLW-8i0uqOHQWwNt1g7PGAzSSEa7JxH4h0pm80=&amp;xsec_source=pc_feed">小红书笔记</a></li>
+<li><strong>作者：</strong> 司晨视觉</li>
+<li><strong>发布日期：</strong> 2026-12-02（Asia/Shanghai；页面时间 19:30）</li>
+<li><strong>收录日期：</strong> 2026-12-04（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> 小红书助手「每日小红书建模教程整理（2026-12-03）」第 1 条</li>
+<li><strong>适用场景：</strong> 给单帧或序列做后期分层：进电影渲染队列，勾选延迟渲染（无光照、仅光照、仅反射）、对象 ID 和路径追踪器，在「导出」分类删除默认 jpg，需要调色时开启「禁用色调曲线」。</li>
+<li><strong>标签：</strong> <code>Unreal</code> · <code>工作流</code> · <code>渲染</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>下面按小红书助手「每日小红书建模教程整理（2026-12-03）」第 1 条逐字抄录。</p>
+<pre><code class="language-text">分层渲染是后期调色、修图、合成的核心。静态单帧也要新建单帧序列，无法直接从视口输出分层通道。
+
+渲染入口：窗口 &gt; 过场动画 &gt; 电影渲染队列；或在 Sequencer 工具栏渲染按钮旁的三点菜单里选电影渲染队列。打开后点左上角「+ 渲染」，加入关卡序列，确认 Map 匹配正确场景，再点作业下的「未保存配置」进入渲染设置。
+
+添加通道：在渲染设置里点左侧「+ 设置」，展开「渲染」分类后勾选通道。常用通道：
+- 延迟渲染（无光照）：输出 BaseColor，不带光影，后期可重新布光
+- 延迟渲染（仅光照）：单独输出明暗阴影
+- 延迟渲染（仅反射）：单独控制反射强度
+- 对象 ID：按色标抠选物体
+- 路径追踪器：适配路径追踪管线的分层输出
+
+输出：高精度优先 .exr 16 位序列（适配 Nuke/AE/PS）；预览可用 png 序列。在「导出」分类删除默认 jpg，用「+ 设置」改格式。推荐文件名格式：`{render_pass}/{sequence_name}.{frame_number}`，会按通道自动分文件夹。需要后期调色时，可在通道设置中开启「禁用色调曲线」，输出线性数据。
+
+进阶：模板层（Stencil Layers）可按道具/背景分层，阴影不穿帮；自定义法线/粗糙度/金属度需用后期处理材质，以 Scene Texture 读取 GBuffer，再指定给自定义渲染通道。批量渲染前先出单帧校验。合成逻辑：基础色 × 光照层 + 反射层 + 自发光层，在线性空间叠加。
+
+界面里还见到一组示例设置：Output Resolution 1920×1080，Output Frame Rate 24 fps (film)。图中某张截图的 File Name Format 未加上文建议的 `{render_pass}/` 前缀，以正文建议为准。
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>出自小红书助手「每日小红书建模教程整理（2026-12-03）」第 1 条。</li>
+<li>图文，9 张；免费，未见付费墙。</li>
+<li>图中某张截图的 File Name Format 未加 <code>{render_pass}/</code> 前缀，以正文建议为准。</li>
+<li>自定义法线、粗糙度、金属度只保留整理里的一句：需用后期处理材质，以 Scene Texture 读取 GBuffer，再指定给自定义渲染通道。未写出的后期处理材质节点没有补写。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-04（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

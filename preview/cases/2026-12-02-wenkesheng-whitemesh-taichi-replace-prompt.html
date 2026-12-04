@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>白模打太极｜19秒逐帧复刻附提示词 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">小红书</a>
+        <span>/</span>
+        <span>白模打太极｜19秒逐帧复刻附提示词</span>
+      </nav>
+      <p class="eyebrow">小红书 · 2026-12-02 发布</p>
+      <h1>白模打太极｜19秒逐帧复刻附提示词</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://www.xiaohongshu.com/explore/6b0fcfb1000000002803e5f2?xsec_token=AB_fdY9OLW-8i0uqOHQWwNt7Qq_4rDRexKL6xyt_lQ72s=&amp;xsec_source=pc_feed">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">用一段替换提示词把白模太极视频换成写实角色，保持 9:16 竖屏、约 19 秒，只替换人物外观和场景，保留白模的动作、构图、运镜和节奏。这不是传统三维建模。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://www.xiaohongshu.com/explore/6b0fcfb1000000002803e5f2?xsec_token=AB_fdY9OLW-8i0uqOHQWwNt7Qq_4rDRexKL6xyt_lQ72s=&amp;xsec_source=pc_feed" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://www.xiaohongshu.com/explore/6b0fcfb1000000002803e5f2?xsec_token=AB_fdY9OLW-8i0uqOHQWwNt7Qq_4rDRexKL6xyt_lQ72s=&amp;xsec_source=pc_feed">小红书笔记</a></li>
+<li><strong>作者：</strong> 文科生学AI</li>
+<li><strong>发布日期：</strong> 2026-12-02（Asia/Shanghai；页面时间 15:58）</li>
+<li><strong>收录日期：</strong> 2026-12-04（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> 小红书助手「每日小红书建模教程整理（2026-12-03）」第 4 条</li>
+<li><strong>适用场景：</strong> 把一条一镜到底的白模动作视频换成自己的角色和场景：深度图加人偶四视图后，按原片节拍对齐弓步、仆步、推拉镜头和表情，不重新编排动作。</li>
+<li><strong>标签：</strong> <code>提示词</code> · <code>Codex</code> · <code>角色</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>四步流程按小红书助手「每日小红书建模教程整理（2026-12-03）」第 4 条逐字抄录。</p>
+<pre><code class="language-text">四步流程：① 找动作清楚、一镜到底的原片（作者参考 @沅芷·太极）；② 用「深度动作捕捉」把原片转成深度图；③ 用 Codex 画一张白色人偶四视图（正面、侧面、背面都有，转身不变脸）；④ 深度图 + 人偶图交给生视频大模型，19 秒一次出片。
+</code></pre>
+<p>想把白模换成自己的角色时，原文提示词按整理逐字抄录，含全部【】分段。</p>
+<pre><code class="language-text">【编辑目标】 将 @视频1 的白模太极视频转成写实成品，保持 9:16 竖屏、约 19 秒。只替换人物外观和场景，保留白模的动作、构图、运镜和节奏，不重新编排动作，不切镜头。
+
+【角色对应】 用 @图片1 的成品角色替换全片白模。脸型、五官、发型和服装按 @图片1；身材比例、姿势和表演按 @视频1。不沿用白模的光头、白色皮肤、白衣或哑光材质。参考图只决定外观，不采用图里的姿势和背景。
+
+【动作与运镜】 0–2 秒弓步展臂、高踢腿、提膝跳步转体；2–4 秒低仆步立掌、转身展臂、坐马步立掌；4–8 秒侧身弓步前伸、提膝独立、马步抱圆、仆步探掌、弓步推掌；约 8 秒镜头推近到膝上中景，9.5 秒拉回全身；11 秒提膝独立；12–14 秒弓步、转身双臂前伸；14–15 秒马步一手上举一手下按；15 秒后马步双臂展开，定势到结尾。全部按 @视频1 的节拍，左右手脚不镜像，落脚和重心转移符合真实物理。
+
+【镜头与表情】 逐镜对齐人物站位、画面占比和裁切，保留头顶留白和脚下空间。头部朝向和视线按 @视频1，表情沉静专注。
+
+【服装】 衣袖和裤腿随动作自然摆动，不遮住手部动作。
+
+【声音与文字】 全程静音，不添加配乐、音效、字幕或标识。
+
+【场景描述】 @图片2 为自选成品场景，空间、风格和光线以图片为准，按 @视频1 的机位和透视呈现，不当平面背景板；没有场景图时：清晨山顶草坪，远山薄雾，阴天柔光，人物脚下有贴地阴影。
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>出自小红书助手「每日小红书建模教程整理（2026-12-03）」第 4 条。</li>
+<li>视频，完整方法写在正文；免费。</li>
+<li>这是白模视频换写实角色的提示词，不是传统三维建模。正文未写「深度动作捕捉」的工具名与参数、Codex 画白色人偶四视图的提示词，以及所用生视频大模型的名称和参数。这些都没有补写。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-04（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

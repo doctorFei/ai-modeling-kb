@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>用 AI + Codex 驱动 Blender 还原废土暴雨 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">小红书</a>
+        <span>/</span>
+        <span>用 AI + Codex 驱动 Blender 还原废土暴雨</span>
+      </nav>
+      <p class="eyebrow">小红书 · 2026-12-02 发布</p>
+      <h1>用 AI + Codex 驱动 Blender 还原废土暴雨</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://www.xiaohongshu.com/explore/6b0f1838000000003403ab7f?xsec_token=AB_fdY9OLW-8i0uqOHQWwNt9hSWL16fZgoW8-8700UBpY=&amp;xsec_source=">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">Gemini 统筹拆解与审图，Flow 出图，Tripo 分级转模，Codex 驱动 Blender，全程纯 EEVEE 直出废土暴雨。整理只抄出工作流、四个 EEVEE 要点，以及能看清的半径 32、半径 40、内部偏移 0.004、快速光线追踪分辨率 1:4、最大步数 16。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://www.xiaohongshu.com/explore/6b0f1838000000003403ab7f?xsec_token=AB_fdY9OLW-8i0uqOHQWwNt9hSWL16fZgoW8-8700UBpY=&amp;xsec_source=" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://www.xiaohongshu.com/explore/6b0f1838000000003403ab7f?xsec_token=AB_fdY9OLW-8i0uqOHQWwNt9hSWL16fZgoW8-8700UBpY=&amp;xsec_source=">小红书笔记</a></li>
+<li><strong>作者：</strong> Qing</li>
+<li><strong>发布日期：</strong> 2026-12-02（Asia/Shanghai；页面时间 12:01）</li>
+<li><strong>收录日期：</strong> 2026-12-04（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> 小红书助手「每日小红书建模教程整理（2026-12-03）」第 3 条</li>
+<li><strong>适用场景：</strong> 在 EEVEE 里做积水倒影和分层雨幕：公路与抬高人行道各加反射平面，水洼区把凹凸归零并把粗糙度压到极低，再给沙袋、路障、军卡和前景士兵叠清漆水膜，雨拆成全局微雨、探照灯雨帘和机甲腹下强逆光暴雨。</li>
+<li><strong>标签：</strong> <code>Blender</code> · <code>Codex</code> · <code>Tripo</code> · <code>场景</code> · <code>工作流</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>下面只抄小红书助手「每日小红书建模教程整理（2026-12-03）」第 3 条已经写出的工作流、EEVEE 做法，以及能看清的数值。</p>
+<pre><code class="language-text">链路：Gemini 统筹拆解与审图 + Flow 出图 + Tripo 分级转模 + Codex 驱动 Blender，全程纯 EEVEE 直出。
+
+1. 拆解资产：Gemini 对照概念图拆前中远景。公路和人行道出无透视正顶视贴图直接铺 UV；机甲、军卡、沙袋、路障、士兵出中性灰底单件或多视图。Tripo 分流：机甲、沙袋堆、排水井走高模，保住镂空和褶皱；军卡、路障、士兵方阵和灯杆挂件走智能网格控面数。
+2. 先让 Codex 检查本地已装插件并调用本地资产/贴图/材质库，和 AI 资产混编。
+3. 用 45° 俯视图 + 211:90 主镜头联动调布局；置入前景背影士兵和中景过街行人定人尺；右上长悬臂黄灯盒与机甲机头前后错位。每版发给 Gemini 对照原图出修改单，再让 Codex 返工。
+4. 纯 EEVEE 四个要点：
+   - 公路与两侧抬高人行道分别加独立反射平面；双层积水遮罩让水洼区凹凸归零、粗糙度压到极低，拉出锐利红白纵向倒影；非积水区叠高频细颗粒打碎高光。
+   - 给沙袋、路障、军卡和前景士兵叠清漆水膜与流挂雨痕，压暗泛白车头，拯救死黑探照灯杆。
+   - 对齐探照灯光锥，拆出三层雨幕：全局微雨、探照灯雨帘、机甲腹下强逆光暴雨。
+   - 合成器叠加 Fog Glow 柔光辉光后出图。
+
+图 9/10 的界面里能看清的部分数值（其余看不清，不猜）：半径 32、半径 40、内部偏移 0.004、快速光线追踪分辨率 1:4、最大步数 16。
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>出自小红书助手「每日小红书建模教程整理（2026-12-03）」第 3 条。</li>
+<li>图文，10 张；免费可见，页面标明「可能含AI生成内容」。</li>
+<li>正文提到要写 Flow 提示词并训练 Codex，但这两部分原文都没有给出；图中节点和全部参数也因字小无法完整抄录。</li>
+<li>作者写「总消耗一个半总plus额度」。</li>
+<li>能看清的数值只保留整理里写出的这几个，没有按节点补全：半径 32、半径 40、内部偏移 0.004、快速光线追踪分辨率 1:4、最大步数 16。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-04（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
