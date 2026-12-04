@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>扫描蛋糕翻成泥塑，以及动画角色的泥塑对照重建 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>扫描蛋糕翻成泥塑，以及动画角色的泥塑对照重建</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-12-04 发布</p>
+      <h1>扫描蛋糕翻成泥塑，以及动画角色的泥塑对照重建</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://x.com/semichenkko/status/2128833135638958513">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">两段流程都给 .glb 参考，要求只对照、不把参考几何拷进成品：蛋糕扫描翻成泥塑，以及动画角色从一块连通灰泥做对照重建。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/semichenkko/status/2128833135638958513" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/semichenkko/status/2128833135638958513">原帖</a></li>
+<li><strong>相关链接：</strong> <a href="https://x.com/semichenkko/status/2128573349421060413">动画对照版</a></li>
+<li><strong>作者：</strong> Semichenko（@semichenkko）</li>
+<li><strong>发布日期：</strong> 整理未给出确切发布日，YAML published 使用收录日（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-12-04（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 建模帖助手「今晚的 3D 建模帖整理（2026-12-04）」第 6 条</li>
+<li><strong>适用场景：</strong> 参考重建、修型和演示视频。可直接借用「每阶段多角度对比再进入下一步」。</li>
+<li><strong>标签：</strong> <code>Blender</code> · <code>MCP</code> · <code>提示词</code> · <code>工作流</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>两帖合并为这一条。<code>source_url</code> 用蛋糕扫描版。蛋糕泥塑 7 步「流程原文」和动画对照版已写出的流程按整理原文抄录。动画对照版没有逐字全文，这里不补写。</p>
+<p>都是完整 PROMPT，给的是 .glb 参考，要求只对照、不把参考几何拷进成品。</p>
+<pre><code class="language-text">蛋糕泥塑流程原文：
+1. 分析参考的尺度、朝向、材质和纹理，居中、摆正并归一化尺寸。
+2. 在表面采约 100 万点，带法线和纹理颜色。
+3. 用从大到小的泥球填满封闭体积。
+4. 合并成一块泥（voxel remesh）。
+5. 由粗到细多轮拟合：提高分辨率、把表面拉向参考并平滑；缺体积就加、多了就切，始终贴外表面。
+6. 用参考纹理的顶点色上色，包括糖粉和饼皮。
+7. 左右分屏、同一相机和灯光记录各阶段，最后 Cycles 做 360° 环绕。每阶段从 3 个角度对比差异再往下走。成品约 20 秒、1080×578 的 mp4，外加泥塑 .glb。
+
+动画对照版：经 MCP 导入带绑定、动画、材质和贴图的角色；左侧放原模型，右侧从一块连通灰泥开始，用形态键做中间拓扑，套同一套骨骼动作，最后再把颜色和纹理逐渐显现，导出 60fps 视频和可编辑工程。
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>整理未给出确切发布日。文件名以及 YAML 的 <code>published</code>、<code>collected</code> 使用收录日 2026-12-04，不把收录日写成原帖发布时间。</li>
+<li>整理称两段都是完整 PROMPT，但动画对照版只给出流程概述，没有逐字全文，这里不补写。</li>
+<li>动画对照版 https://x.com/semichenkko/status/2128573349421060413 只写在来源信息里，不另立案例。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-04（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

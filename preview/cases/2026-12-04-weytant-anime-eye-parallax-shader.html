@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>动漫眼睛的三种做法，以及免费鸣潮风视差着色器用法 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>动漫眼睛的三种做法，以及免费鸣潮风视差着色器用法</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-12-04 发布</p>
+      <h1>动漫眼睛的三种做法，以及免费鸣潮风视差着色器用法</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://x.com/Weytant_V/status/2128477702638153973">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">同一模型上对比了扁平图层、透镜和视差（鸣潮做法），并附赠 Blender 着色器，4.2 及以上，可商用，不要再分发着色器本身。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/Weytant_V/status/2128477702638153973" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/Weytant_V/status/2128477702638153973">原帖</a></li>
+<li><strong>相关链接：</strong> <a href="https://x.com/i/article/2126052880423780352">长文</a></li>
+<li><strong>作者：</strong> Weytant（@Weytant_V）</li>
+<li><strong>发布日期：</strong> 整理未给出确切发布日，YAML published 使用收录日（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-12-04（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 建模帖助手「今晚的 3D 建模帖整理（2026-12-04）」第 4 条</li>
+<li><strong>适用场景：</strong> 游戏角色眼睛和三渲二。可先用扁平图层快速出片，再把视差方案接到 Blender 里统一材质。</li>
+<li><strong>标签：</strong> <code>Blender</code> · <code>角色</code> · <code>游戏资产</code> · <code>工作流</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。 整理写明着色器 4.2 及以上，可商用，不要再分发着色器本身。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>三种做法、HDMF 通道含义、Append <code>WE - Eye</code> 与色彩空间按整理原文抄录。没有编造下载链接或未写出的节点参数。</p>
+<p>同一模型上对比了扁平图层、透镜和视差（鸣潮做法），并附赠 Blender 着色器，4.2 及以上，可商用，不要再分发着色器本身。</p>
+<pre><code class="language-text">关键步骤：
+- 动漫大眼开口不适合完整眼球：球体要么留死角，要么撑出脸；三种方法都以扁平巩膜为基础。
+- 扁平图层：脸开洞 + 眼窝碗（兼巩膜）+ 虹膜平面 + 高光网格 + 眼睑阴影层，用形态键转眼。快、任意引擎都能用，但侧面深度是「台阶」，也不吃光。
+- 透镜：把球体压扁后分成前后半球、UV 叠在一起，法线朝内并打开背面剔除，瞳孔单独做网格。有真实深度，不用自定义着色器，但侧面瞳孔会显得厚。
+- 视差（鸣潮）：几何很简单，着色器按深度图和视角偏移纹理。HDMF 贴图要设成 Non-Color：G 是深度（白=平、黑=最深），R 是虹膜亮部，B 是角膜高光环。虹膜边缘要留大约 10% 半径的纯白带，否则侧面轮廓会被拽进去出现重影。眼睛颜色贴图的 Alpha 不是透明度，而是受阴影程度（虹膜约 0.35，巩膜 0）。
+- 快速开始：Append 材质 `WE - Eye`；Eye_D 用 sRGB，HDMF 和高光用 Non-Color；用 Geometry Nodes 的 `WE Light Dir` 指定太阳或空物体。第二只眼如果 UV 是镜像的，把 Flip 设为 1。
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>整理未给出确切发布日。文件名以及 YAML 的 <code>published</code>、<code>collected</code> 使用收录日 2026-12-04，不把收录日写成原帖发布时间。</li>
+<li>着色器 4.2 及以上，可商用，不要再分发着色器本身。没有编造下载链接或未写出的节点参数。</li>
+<li>长文 https://x.com/i/article/2126052880423780352 只写在来源信息里，不另立案例。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-04（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

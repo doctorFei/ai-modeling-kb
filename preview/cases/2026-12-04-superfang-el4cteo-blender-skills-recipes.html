@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>把 28 套开源 Blender 技能接进 MiniMax-H3 后的四个坑和可抄配方 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>把 28 套开源 Blender 技能接进 MiniMax-H3 后的四个坑和可抄配方</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-12-04 发布</p>
+      <h1>把 28 套开源 Blender 技能接进 MiniMax-H3 后的四个坑和可抄配方</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://x.com/superfang119/status/2128655531422498941">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">把 EL4CTEO/blender-skills 的 28 套开源技能接进 MiniMax-H3，覆盖刚体布料、闪电、Geometry Nodes、三渲二、ARKit 表情、Cycles 光追和资产 QA，97 组实测后给出四个坑和可抄配方。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/superfang119/status/2128655531422498941" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/superfang119/status/2128655531422498941">原帖</a></li>
+<li><strong>相关链接：</strong> <a href="https://x.com/i/article/2128655181558820864">长文</a></li>
+<li><strong>相关链接：</strong> <a href="https://github.com/EL4CTEO/blender-skills">EL4CTEO/blender-skills</a></li>
+<li><strong>作者：</strong> 方知微（@superfang119）</li>
+<li><strong>发布日期：</strong> 整理未给出确切发布日，YAML published 使用收录日（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-12-04（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 建模帖助手「今晚的 3D 建模帖整理（2026-12-04）」第 2 条</li>
+<li><strong>适用场景：</strong> 商业资产转盘、实拍 VFX、程序化场景。Three.js 适合分镜和运镜预演，碰到真物理、布料、光追和 QA 再搬到 Blender。</li>
+<li><strong>标签：</strong> <code>Blender</code> · <code>工具链</code> · <code>游戏资产</code> · <code>验收</code> · <code>工作流</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>整理未给出安装或调用命令，下面不补写。四个坑和可抄做法按整理原文抄录。</p>
+<p>仓库是 <a href="https://github.com/EL4CTEO/blender-skills">EL4CTEO/blender-skills</a>，覆盖刚体布料、闪电、Geometry Nodes、三渲二、ARKit 表情、Cycles 光追和资产 QA。</p>
+<pre><code class="language-text">先排的 4 个坑：
+- `sim_setup.py` 里 `passive` 传空列表会被当成「未指定」，全场景都变成被动球体碰撞盒，石塔会炸飞。必须同时传非空的 `active` 和 `passive`。
+- `toon_setup.py` 的 `build_group()` 每次会清空全局 NPR_Toon 节点组，二次调用会把前面的材质扯成黑剪影。一次把全场景打包送进去，再关背景轮廓修改器。
+- Blender 5.3 砍掉了 `BLENDER_EEVEE_NEXT`、`use_gtao`、天空节点的 `NISHITA`、旧合成器 `scene.node_tree` 和 `action.fcurves`。
+- 双 GPU 机器跑 Cycles 时，别把 AMD 核显混进渲染队列。
+
+可抄做法：先用 `qa_check.py` 把浮空零件、法线翻转、未应用缩放、缺 UV 扫到 0 错，再用 `turntable.py` 做首尾闭合的 360° 转盘；360° 不要盲堆 Ref2VA，改用 FL2VA 锁正面 + AddGuide 钉三象限 + NormWire。实拍植入要带 Cycles Shadow Catcher：提湿路反射遮罩前先把场景面光藏掉，否则灯斑会污染遮罩。
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>整理未给出确切发布日。文件名以及 YAML 的 <code>published</code>、<code>collected</code> 使用收录日 2026-12-04，不把收录日写成原帖发布时间。</li>
+<li>仓库是 <a href="https://github.com/EL4CTEO/blender-skills">EL4CTEO/blender-skills</a>，不要写成 arjun988/blender-skills。整理未给出安装或调用命令，这里不补写。</li>
+<li>长文 https://x.com/i/article/2128655181558820864 只写在来源信息里，不另立案例。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-04（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
