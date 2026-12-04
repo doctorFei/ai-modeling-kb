@@ -26,7 +26,7 @@
   预览阅读页：[`preview/guides/ue5-pbl-workflow/index.html`](preview/guides/ue5-pbl-workflow/index.html)。在线：<https://doctorfei.github.io/ai-modeling-kb/guides/ue5-pbl-workflow/>  
   本指南根据 Arthur Tasquin 的官方 YouTube 两集教程整理，说明什么是 Physically Based Lighting（PBL，基于物理的照明），以及如何在 Unreal Engine 5 里把它落到项目中。
 
-## 目录（首批 76 条）
+## 目录（首批 82 条）
 
 收录日期以 Asia/Shanghai 为准。下面每条都带标题、来源、日期和一句话要点。
 
@@ -224,8 +224,26 @@
 - [用 Codex 和社区版 Blender MCP 分三轮建一座 3D 城堡](cases/zhihu/2026-11-29-shizhen-codex-blender-mcp-castle.md)  
   来源：石臻说AI · [知乎专栏原文](https://zhuanlan.zhihu.com/p/2061810201972454882) · 2026-07-18（Asia/Shanghai）  
   Codex 用 uvx blender-mcp 的绝对路径连上社区版 Blender MCP，先做只读检查，再分三轮搭城堡、补内院，并用两台相机按当前可用的 Eevee 出图。
-### 小红书（4）
+### 小红书（10）
 
+- [Blender给流萤做表情真不用捏两边](cases/xiaohongshu/2026-12-02-zhengeini-shapekey-helper-firefly-mirror.md)  
+  来源：帧给你你来K · [小红书笔记](https://www.xiaohongshu.com/explore/6b0fe5b1000000002c016dae?xsec_token=AB_fdY9OLW-8i0uqOHQWwNtxEa37vaMHqx4FE1hUAiZmA=&xsec_source=pc_feed) · 2026-12-02（Asia/Shanghai）  
+  在 Blender 5.2 里用 Shape Key Helper 只镜像流萤的脸。整身直接镜像会报 1,482 个顶点找不到镜像点；分离出脸部 3,350 个顶点后，把 wink_L 镜像到空白目标键 wink_R，容差从 0.5% 调到 2.1% 后 0 漏点。
+- [UE5 资产通道渲染完整实操流程](cases/xiaohongshu/2026-12-02-sichen-ue5-movie-render-passes.md)  
+  来源：司晨视觉 · [小红书笔记](https://www.xiaohongshu.com/explore/6b0fea4700000000230398a7?xsec_token=AB_fdY9OLW-8i0uqOHQWwNt1g7PGAzSSEa7JxH4h0pm80=&xsec_source=pc_feed) · 2026-12-02（Asia/Shanghai）  
+  用电影渲染队列输出 UE5 分层通道。静态单帧也要新建单帧序列，无法直接从视口输出分层通道。入口是窗口 > 过场动画 > 电影渲染队列，或在 Sequencer 工具栏渲染按钮旁的三点菜单里选电影渲染队列。高精度优先 .exr 16 位序列，并按通道分文件夹。
+- [deepseek建模超出预期（流程）](cases/xiaohongshu/2026-12-02-guzhiy-deepseek-harness-blender-spacestation.md)  
+  来源：guzhiy · [小红书笔记](https://www.xiaohongshu.com/explore/6b0fd90d000000003400bdcf?xsec_token=AB_fdY9OLW-8i0uqOHQWwNt4LDpoQlb7JVi8ChqO0WVTw=&xsec_source=pc_feed) · 2026-12-02（Asia/Shanghai）  
+  用 deepseek harness 和 Blender 的 dsh blender plugin 做空间站，场景未用现成资产。作者把空间站分成上塔、中间环、下塔，分别生成三视图，再按白膜、铺细节、上材质、地球、小飞船五条提示词推进。
+- [用 AI + Codex 驱动 Blender 还原废土暴雨](cases/xiaohongshu/2026-12-02-qing-codex-eevee-wasteland-rain.md)  
+  来源：Qing · [小红书笔记](https://www.xiaohongshu.com/explore/6b0f1838000000003403ab7f?xsec_token=AB_fdY9OLW-8i0uqOHQWwNt9hSWL16fZgoW8-8700UBpY=&xsec_source=) · 2026-12-02（Asia/Shanghai）  
+  Gemini 统筹拆解与审图，Flow 出图，Tripo 分级转模，Codex 驱动 Blender，全程纯 EEVEE 直出废土暴雨。整理只抄出工作流、四个 EEVEE 要点，以及能看清的半径 32、半径 40、内部偏移 0.004、快速光线追踪分辨率 1:4、最大步数 16。
+- [白模打太极｜19秒逐帧复刻附提示词](cases/xiaohongshu/2026-12-02-wenkesheng-whitemesh-taichi-replace-prompt.md)  
+  来源：文科生学AI · [小红书笔记](https://www.xiaohongshu.com/explore/6b0fcfb1000000002803e5f2?xsec_token=AB_fdY9OLW-8i0uqOHQWwNt7Qq_4rDRexKL6xyt_lQ72s=&xsec_source=pc_feed) · 2026-12-02（Asia/Shanghai）  
+  用一段替换提示词把白模太极视频换成写实角色，保持 9:16 竖屏、约 19 秒，只替换人物外观和场景，保留白模的动作、构图、运镜和节奏。这不是传统三维建模。
+- [褶皱越多的沙发，AI建模越省事！](cases/xiaohongshu/2026-12-02-yizhixianwen-sofa-3dstudio-max-quadremesh.md)  
+  来源：一纸闲文 · [小红书笔记](https://www.xiaohongshu.com/explore/6b0fd8a8000000002003ee5e?xsec_token=AB_fdY9OLW-8i0uqOHQWwNt6Cjux4-7ssvpYykGVUeyKM=&xsec_source=pc_feed) · 2026-12-02（Asia/Shanghai）  
+  褶皱沙发按 AI 出大形、拆件、Max 修形、重拓扑、制作缝线、展 UV 推进。3D Studio 选「上传多视图」，模型「3D生成 - V3.6」，面数 2M，贴图生成开关为开；3ds Max 里用 FFD 和松弛笔刷，再用 Quad Remesh「四边形网格化 1.3」，目标四边形数量 100000。
 - [24h做出国风游戏，制作流程与踩坑](cases/xiaohongshu/2026-11-29-douzhuan-xingyi-qianli-jiangshan-24h.md)  
   来源：斗转Xingyi · [小红书笔记](https://www.xiaohongshu.com/explore/6b0b7f99000000002a02d07b?xsec_token=ABNDPRoThwZG5Qw6DdyFPSuxAQQlf0btHLDjWj-ZDRCLw=) · 2026-11-29（Asia/Shanghai）  
   用 24 小时做浏览器可玩的《入卷：千里江山》：先灰盒验证路线，再用 Tripo 和 Blender 整理 39 个模型，人物减面后进 Mixamo，场景与交互用 Claude Code 和 Three.js。同一项目前一天的笔记补了从原画拆素材到对着画面修改的 4 步。
@@ -309,3 +327,4 @@ ai-modeling-kb/
 - X 建模帖助手「今晚的 3D 建模帖整理」2026-12-02 晚间收了第 1、2、4、5、6、7 条。第 2 条把 @ai_for_success 的主帖与同日讲解帖并成一条，只抄公开指南里整理已写出的要点，后几章需邮箱解锁的内容没有补写。第 3 条（marfin，[原帖](https://x.com/marfinxx/status/2128106940123217957)）只介绍了 [scenario-labs/blender-plugin](https://github.com/scenario-labs/blender-plugin) 的八个角色和交接顺序，没有可复制的安装步骤、命令或 brief，与 2026-12-01 已跳过的同一仓库介绍一样没有收录。第 8 条（Steven，[原帖](https://x.com/stevenc81/status/2128103149642653910)）没有可复制的脚本或着色器，没有收录，也没有自行补写 Three.js 代码。备查的 sprite-stacking 未进主列表，没有单独写成案例。
 - B站视频分析助手「今日 B 站建模流程整理（2026-12-03）」收了 2 条。第 1 条（Pancake_Reserve / [BV1MD16z8Ehn](https://www.bilibili.com/video/BV1MD16z8Ehn/)）简介还写「私信领取skill」，本次没有拿到该 skill，没有补写 skill 内容。第 2 条（Vulcan-Energia / [BV1HqkzzzEj5](https://www.bilibili.com/video/BV1HqkzzzEj5/)）脚本正文（如 make_mask.py）滚动太快，没有完整抄到，没有补写；片中没有讲解如何安装或配置 Grok Bot / DSH Desktop，只演示了已具备本地执行权限时的提示词和结果。完整模板要在评论区扣「尺子」进粉丝群的《不用会Blender操作！5步AI写代码建3D模型》，以及 Tripo 虚幻角色全流程、Higgsfield 智能体入门 Blender、Codex 操作 Grasshopper 等效果展示或只有流程大纲的条目，本次没有收录。
 - X 建模帖助手「今晚的 3D 建模帖整理」2026-12-03 晚间收了第 1、2、3、4、6、7、10 条。第 6 条把 AJ Ghergich（@SEO）的主帖与同条回复并成一条，source_url 用主帖。第 5 条（Lucca Cerf，[原帖](https://x.com/luccacerf/status/2128151578058047730)）只有四步工具交接概述，过薄未收。第 8 条（Ai Arainz，[原帖](https://x.com/iam_mian7/status/2128368640739176768)）仍是 [scenario-labs/blender-plugin](https://github.com/scenario-labs/blender-plugin) 的八个角色和交接顺序，与此前一样因缺少安装步骤未收。第 9 条（Yuzzy Itaba，[原帖](https://x.com/yuzzy_ai/status/2128222665475596711)）只是数据集 [scenario-labs/3d-collection](https://huggingface.co/datasets/scenario-labs/3d-collection) 指针，没有可复制提示词未收，也没有去数据集里补写。两条备查（@samsom32450 [RGB MoCap](https://x.com/samsom32450/status/2128387848785244437)、@WrongNebula [Forma](https://x.com/WrongNebula/status/2128203228391395390)）未进主列表，没有单独写成案例。
+- 小红书助手「每日小红书建模教程整理（2026-12-03）」收了 6 条（发布日均为 2026-12-02，收录日 2026-12-04）。司晨视觉那条图中某张截图的 File Name Format 未加 `{render_pass}/` 前缀，以正文建议为准；未写出的后期处理材质节点没有补写。guzhiy 那条整理未写 dsh blender plugin 的安装界面和软件版本，没有补写安装步骤。Qing 那条正文提到要写 Flow 提示词并训练 Codex，但这两部分原文都没有给出；图中节点和全部参数也因字小无法完整抄录，只保留能看清的数值（半径 32、半径 40、内部偏移 0.004、快速光线追踪分辨率 1:4、最大步数 16）；作者写「总消耗一个半总plus额度」。文科生学AI 那条是白模视频换写实角色的提示词，不是传统三维建模；正文未写「深度动作捕捉」的工具名与参数、Codex 画白色人偶四视图的提示词，以及所用生视频大模型的名称和参数，没有编造。一纸闲文那条四视图本身的出图提示词未给出；缝线制作和 UV 展开只有流程名，没有具体参数，没有补写；网站「3D Studio」界面显示「今日剩余生成次数：5」，是否长期免费需自行判断，没有写成已确认的长期免费工具。帧给你你来K 那条演示模型是《崩坏：星穹铁道》流萤官方 MMD（版权所属 miHoYo，模型编辑：神帝宇），仅作非商用 Blender 技术学习演示；整理只写「GitHub 同名仓库有源码」，没有编造具体仓库 URL。整理末尾打开但未收录的 12 条没有写成案例：零基础打通了 AI+3D 打印自动化工作流（Benson Ke）只有 Hi3D / P3C 五步口号，没有生成和打印参数；让Codex建模，居然能布线分图层了？（Lydia的AI笔记本）是评述他人测试，没有提示词和步骤；Codex接Rhino——建模出图排版(构件版）（刘师傅）只有成果概述，没有提示词或 Rhino 命令；用Codex做的出图技能，V4.1（江森｜墨民｜Jonathan）未给出技能文件、安装步骤和完整提示词；3DMAX建模，古风吊脚楼场景模型制作教学（momo（建模版））详细教程和源文件要在评论口令后领取，未领取；圆明园复刻 | GPT6自动建模（大红袍不是绿茶）只有四步点击入口，没有复刻用的提示词和建模参数；iPad SU导入dwg直接建模（软件小魔仙）没有导入菜单和选项；自制南京路步行街模型（江森｜墨民｜Jonathan）没有天地图贴图步骤；不会Blender，也能做3D了（零号脑洞）只介绍开源仓库 github.com/EL4CTEO/blender-skills，没有安装、调用和示例提示词；城市建模这个系列可以终结了（设计暴风眼）是口号级六步，素材库放在小黄车；不用手搓！5步用AI建3D模型照着做（Jerry康康AI）方法主要在视频里，正文没有命令和提示词；如何用GPT6完成景观设计建模?（建筑学长AI教程）方法主要在视频里，且为平台演示。

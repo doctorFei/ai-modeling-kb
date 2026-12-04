@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blender给流萤做表情真不用捏两边 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">小红书</a>
+        <span>/</span>
+        <span>Blender给流萤做表情真不用捏两边</span>
+      </nav>
+      <p class="eyebrow">小红书 · 2026-12-02 发布</p>
+      <h1>Blender给流萤做表情真不用捏两边</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://www.xiaohongshu.com/explore/6b0fe5b1000000002c016dae?xsec_token=AB_fdY9OLW-8i0uqOHQWwNtxEa37vaMHqx4FE1hUAiZmA=&amp;xsec_source=pc_feed">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">在 Blender 5.2 里用 Shape Key Helper 只镜像流萤的脸。整身直接镜像会报 1,482 个顶点找不到镜像点；分离出脸部 3,350 个顶点后，把 wink_L 镜像到空白目标键 wink_R，容差从 0.5% 调到 2.1% 后 0 漏点。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://www.xiaohongshu.com/explore/6b0fe5b1000000002c016dae?xsec_token=AB_fdY9OLW-8i0uqOHQWwNtxEa37vaMHqx4FE1hUAiZmA=&amp;xsec_source=pc_feed" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://www.xiaohongshu.com/explore/6b0fe5b1000000002c016dae?xsec_token=AB_fdY9OLW-8i0uqOHQWwNtxEa37vaMHqx4FE1hUAiZmA=&amp;xsec_source=pc_feed">小红书笔记</a></li>
+<li><strong>作者：</strong> 帧给你你来K</li>
+<li><strong>发布日期：</strong> 2026-12-02（Asia/Shanghai；页面时间 17:32）</li>
+<li><strong>收录日期：</strong> 2026-12-04（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> 小红书助手「每日小红书建模教程整理（2026-12-03）」第 6 条</li>
+<li><strong>适用场景：</strong> 给左右不对称的角色只镜像脸部形态键：按材质选出脸、眉、眼并按 P 分离，用 _L / _R 后缀配对，先看报错数再调容差，然后把左右滑条同时拉到 1.0 检查眼角、睫毛和卧蚕。</li>
+<li><strong>标签：</strong> <code>Blender</code> · <code>角色</code> · <code>工具链</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<p>演示模型是《崩坏：星穹铁道》流萤官方 MMD（版权所属 miHoYo，模型编辑：神帝宇），仅作非商用 Blender 技术学习演示。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>下面按小红书助手「每日小红书建模教程整理（2026-12-03）」第 6 条逐字抄录。</p>
+<pre><code class="language-text">在 Blender 5.2 实测。整身直接镜像会报 1,482 个顶点找不到镜像点，因为头发、发饰和裙摆左右不对称。
+
+可复现四步：
+1. 编辑模式按材质只选脸、眉、眼，按 P 分离成独立脸部网格（流萤脸部共 3,350 个顶点）。
+2. 只捏好单边表情，左眼眨眼命名为 wink_L，再新建空白目标键 wink_R。用 _L / _R 后缀，方便插件识别配对。
+3. 默认 0.5% 容差还差 31 个细微偏点；调到 2.1% 后再点一键镜像，0 漏点。
+4. 左右滑条同时拉到 1.0，检查眼角、睫毛和卧蚕有没有拉扯或重叠。
+
+避坑：不要对整身硬拉大容差；先看报错数再调容差，只剩个位数偏点时微调 1%–2% 即可。
+
+插件安装：Blender 4.2 及以上，偏好设置 → 获取扩展，搜索 Shape Key Helper，可免费一键安装；GitHub 同名仓库有源码。除了单键镜像，还带批量镜像、对称修复、保留形态键应用修改器，以及 VRM / ARKit 表情辅助。
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>出自小红书助手「每日小红书建模教程整理（2026-12-03）」第 6 条。</li>
+<li>图文，5 张；免费。插件 Shape Key Helper 作者写明免费开源。</li>
+<li>演示模型是《崩坏：星穹铁道》流萤官方 MMD（版权所属 miHoYo，模型编辑：神帝宇），仅作非商用 Blender 技术学习演示。</li>
+<li>整理只写「GitHub 同名仓库有源码」，没有写出具体仓库 URL，这里不补写。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-04（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
