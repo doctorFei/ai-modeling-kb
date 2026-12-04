@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Forma：不到 1MB 的无头 3D 建模引擎（开源） · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">B站</a>
+        <span>/</span>
+        <span>Forma：不到 1MB 的无头 3D 建模引擎（开源）</span>
+      </nav>
+      <p class="eyebrow">B站 · 2026-12-04 发布</p>
+      <h1>Forma：不到 1MB 的无头 3D 建模引擎（开源）</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://www.bilibili.com/video/BV1EekHzmEaT/">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">开源无头引擎 forma 用一小段脚本做布尔开孔并导出 glb、png 和 svg。README 给出 npx 与 cargo 两种快速开始，以及 forma MCP 的 JSON 配置。体积以仓库文档为准：约为 1.7–1.8 MB 原生 / 约 0.8 MB WASM。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://www.bilibili.com/video/BV1EekHzmEaT/" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://www.bilibili.com/video/BV1EekHzmEaT/">B站视频</a></li>
+<li><strong>相关链接：</strong> <a href="https://github.com/wrong-nebula/forma">forma（GPL-3.0）</a></li>
+<li><strong>相关链接：</strong> <a href="https://www.bilibili.com/video/BV1HMk1zXE1y/">不用打开 Blender，AI 也能建模开孔</a>（同日短片，方法与本条重复，不另作一条）</li>
+<li><strong>作者：</strong> AI指挥官Felix</li>
+<li><strong>发布日期：</strong> 2026-12-04（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-12-04（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> B站视频分析助手「今日 B 站建模流程整理（2026-12-04）」第 2 条</li>
+<li><strong>适用场景：</strong> 不打开 Blender，用 forma 的 eval 命令或 MCP，从法兰示例脚本生成带材质的模型并画出剖面。</li>
+<li><strong>标签：</strong> <code>Forma</code> · <code>MCP</code> · <code>工具链</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。forma 仓库为 GPL-3.0 许可。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>B站视频分析助手的整理写明：原片可见 GitHub 仓库页面 <code>wrong-nebula/forma</code>（Public、GPL-3.0），并演示与 Blender 脚本建模的对比。官方简介为空，未见完整口播步骤。1 分 39 秒，2026-12-04 09:53（北京时间）发布。同日还有一条相关短片 <a href="https://www.bilibili.com/video/BV1HMk1zXE1y/">不用打开 Blender，AI 也能建模开孔</a>，方法与本条重复，不另作一条。可复用方法来自原片指向的开源仓库 README。下面按 README 原文抄录两种快速开始和 MCP 配置。不编造 SKILL.md、AGENTS.md 或 forma spec 的正文。</p>
+<p>README 中的两种快速开始方式（原文）：</p>
+<pre><code class="language-bash">npx -y forma-3d eval --strict --out flange.glb --render flange.png --draw flange.svg &lt;&lt;'EOF'
+flange = box(4, 2, 0.4)
+  | mat(&quot;brushed_steel&quot;, color=(0.55, 0.68, 0.85), metallic=0.9, roughness=0.25)
+  | cut(cyl(0.5, 1))
+  | cut(cyl(0.25, 1), at=[(-1.4,-0.5,0), (-1.4,0.5,0), (1.4,-0.5,0), (1.4,0.5,0)])
+section(flange, 0.0)
+EOF
+</code></pre>
+<pre><code class="language-bash">git clone https://github.com/wrong-nebula/forma.git
+cd forma
+cargo build --release
+./target/release/forma eval --strict --out flange.glb --render flange.png --draw flange.svg &lt;&lt;'EOF'
+flange = box(4, 2, 0.4)
+  | mat(&quot;brushed_steel&quot;, color=(0.55, 0.68, 0.85), metallic=0.9, roughness=0.25)
+  | cut(cyl(0.5, 1))
+  | cut(cyl(0.25, 1), at=[(-1.4,-0.5,0), (-1.4,0.5,0), (1.4,-0.5,0), (1.4,0.5,0)])
+section(flange, 0.0)
+EOF
+</code></pre>
+<p>MCP 配置（README 原文）：</p>
+<pre><code class="language-json">{
+  &quot;mcpServers&quot;: {
+    &quot;forma&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [&quot;-y&quot;, &quot;-p&quot;, &quot;forma-3d&quot;, &quot;forma-3d-mcp&quot;]
+    }
+  }
+}
+</code></pre>
+<p>仓库还提供 Agent Skill（<code>SKILL.md</code>）、<code>AGENTS.md</code> 和 <code>forma spec</code> 语言说明。README 写明体积约为 1.7–1.8 MB 原生 / 约 0.8 MB WASM，与片中「约 1MB」的口播略有出入，以仓库文档为准。</p>
+<h2>备注</h2>
+<ul>
+<li>官方简介为空，未见完整口播步骤。可复用方法来自原片指向的开源仓库 README。</li>
+<li>体积以仓库文档 1.7–1.8 MB 原生 / 约 0.8 MB WASM 为准，不要沿用片中「约 1MB」作为精确数字。</li>
+<li>整理只提到仓库还提供 Agent Skill（SKILL.md）、AGENTS.md 和 forma spec 语言说明，这里不编造这些文件的正文。</li>
+<li>案例库里此前没有 Forma 的正式条目（X 备查提及不算已收录）。</li>
+<li>同日相关短片 BV1HMk1zXE1y 方法与本条重复，只在来源信息里提及，不另建条目。</li>
+<li>视频可免费观看，整理写明未见付费墙。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-04（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

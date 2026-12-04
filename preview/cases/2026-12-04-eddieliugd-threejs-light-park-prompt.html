@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>【附 prompt】同题做轻量夜间游乐园（Three.js） · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">B站</a>
+        <span>/</span>
+        <span>【附 prompt】同题做轻量夜间游乐园（Three.js）</span>
+      </nav>
+      <p class="eyebrow">B站 · 2026-12-04 发布</p>
+      <h1>【附 prompt】同题做轻量夜间游乐园（Three.js）</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://www.bilibili.com/video/BV13bk1zuEa8/">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">一条 prompt.md 要求做成自包含的 three.js 夜间灯光公园页面，1280×720、30fps、14 秒，并暴露 window.renderAt(t)。发送前把 {{FOLDER}} 换成空输出目录。四次生成的 harness 分别是 MiniMax M4（OpenCode）、Opus 5.5（Claude Code）、Gemini 4 Neon（Antigravity）、GPT-6.2 Astra（Codex）。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://www.bilibili.com/video/BV13bk1zuEa8/" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://www.bilibili.com/video/BV13bk1zuEa8/">B站视频</a></li>
+<li><strong>相关链接：</strong> <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/light-park">prompts/light-park</a></li>
+<li><strong>相关链接：</strong> <a href="https://github.com/RezAIT00/agent-demos/blob/main/prompts/light-park/prompt.md">prompt.md</a></li>
+<li><strong>作者：</strong> eddieliugd</li>
+<li><strong>发布日期：</strong> 2026-12-04（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-12-04（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> B站视频分析助手「今日 B 站建模流程整理（2026-12-04）」第 3 条</li>
+<li><strong>适用场景：</strong> 用同一份灯光公园提示词，在空输出目录里交付 light-park.html、正好 14.0 秒的 light-park.mp4、静帧和 NOTES.md。</li>
+<li><strong>标签：</strong> <code>Three.js</code> · <code>提示词</code> · <code>场景</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。提示词全文以整理所抄的 prompt.md 为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>B站视频分析助手的整理写明：原片是 MiniMax M4、Opus 5.5、Gemini 4 Neon、GPT 6.2 Astra 四版成片对比，片中没有逐步操作。14 秒，2026-12-04 00:44（北京时间）发布。可复用方法来自官方简介中的试玩地址，以及 UP 主本人评论给出的 prompt 文件。下面的 prompt.md 全文与整理中的代码块逐字一致。这是另一条视频，没有与已有霍格沃茨案例合并或覆盖。</p>
+<p>UP 主评论原话：「prompt:https://github.com/RezAIT00/agent-demos/blob/main/prompts/light-park/prompt.md」</p>
+<p>仓库 README 还说明：发送前把 <code>{{FOLDER}}</code> 换成空输出目录；各次生成使用的 harness 分别是 MiniMax M4（OpenCode）、Opus 5.5（Claude Code）、Gemini 4 Neon（Antigravity）、GPT-6.2 Astra（Codex）。</p>
+<p><code>prompt.md</code> 全文：</p>
+<pre><code class="language-text">Build a single self-contained three.js HTML page that renders a 14-second animation (1280x720, 30fps, deterministic: expose window.renderAt(t) so every frame can be captured).
+
+Scene: a floating voxel diorama island at night - a light park, a whole garden given over to light installations in every colour. It opens dark under a full moon, and in the first two seconds the park switches on: a wave of light races out from the light tower at the centre, and every installation flickers on as the wave passes it. Even before the switch-on, the water, the moonlit crowds and the fireflies are already moving on frame 1.
+
+Island:
+- a floating slab of parkland: lawns, winding paths, hedges and trees on top; layered soil and rock on the underside with glowing crystal veins, tapering into jagged rock spikes, and vines strung with fairy lights hanging over the rim
+- a lake in the middle with a still, mirror-like surface that reflects every light, a stream with a little footbridge feeding it, and a waterfall pouring off the rim, lit from inside so the falling water cycles through colours, with glowing mist below
+- 3-4 small floating islets drifting around the island, each with one tiny light of its own: a glowing lantern tree, a lighthouse with a turning beam, a bench under a lamp post, a swing hung with neon
+
+Light installations (the hero; each one must cast real coloured light onto the ground, trees, water and people around it, not just glow):
+- the light tower at the centre: a tall lattice spire crowned with a crystal that sweeps searchlight and laser beams through the haze over the park
+- the tunnel of light: a long avenue of arches strung with thousands of bulbs, with colour chases rippling along it while visitors walk through
+- the field of light: thousands of small glowing orbs on thin stems across a hillside, shifting colour in slow waves like wind through grass
+- the dancing fountains: jets on the lake leaping in sequence, lit from below in changing colours, their spray catching the light
+- giant lantern sculptures: a whale made of glowing panels drifting over the lake, a school of lantern koi, huge glowing flowers that open and close, and jellyfish lanterns floating among the trees
+- a Ferris wheel with chasing LED patterns on its spokes, and a carousel ringed with warm bulbs, both turning
+- a canopy walk through the treetops hung with paper lanterns, and trees wrapped from trunk to tip in fairy lights
+- a small light train with lit windows looping through the park on its own track
+- paper sky lanterns rising off the lake and drifting up past the camera, and fireflies in the reeds
+- a fireworks finale over the island in the last three seconds, with the bursts reflected in the lake and lighting up their own smoke
+
+Life (hundreds of tiny voxel people, ~3 voxels tall):
+- crowds strolling the paths and through the tunnel, families with glowing balloons, kids waving glow sticks, couples on the footbridge, people silhouetted against the installations, a crowd on the lakeshore watching the fountains, rowboats with lanterns on the lake, a row of food stalls under string lights with steam rising
+- swans on the lake, an owl in a tree, moths circling the lamp posts
+
+Camera and look:
+- wide view of the whole island, slow orbit (~30 degrees) with a gentle push-in toward the light tower and the lake
+- night: deep blue-violet sky with stars and a full moon, cool moonlight on everything the installations don't reach, light haze in the air so the beams and lamps show volume, rounded voxels, soft shadows, ambient occlusion, ACES tone mapping, strong but controlled bloom (no blown-out white blobs), reflections in the lake
+
+---
+
+## Delivery
+
+Work ONLY inside `{{FOLDER}}` (create it if missing); apart from tool installs and caches, touch nothing outside it. If you need a local HTTP server, use a random high port (4xxxx).
+
+1. `light-park.html`: the single self-contained file. The only external dependency allowed is three.js (core plus `examples/jsm` addons) from an exact pinned version on jsdelivr or unpkg via an import map. No downloaded models, image textures, HDRIs or fonts: everything is generated in code. Opened normally it plays the animation live. `window.renderAt(t)` (t in seconds) poses everything for time t and renders exactly one frame, with no dependence on wall-clock time, so re-rendering a frame gives the identical image.
+2. `light-park.mp4`: rendered from that same file. 1280x720, 30 fps, exactly 14.0 s (420 frames), H.264 High, yuv420p, CRF 18 or lower, `-movflags +faststart`, no audio, no text or UI in frame.
+   - Capture deterministically frame by frame through `renderAt` with a locally installed `playwright-core` or `puppeteer-core` driving the machine's Chrome or Edge, and pipe the frames into ffmpeg. Never screen-record in real time.
+   - Make sure WebGL runs on the real GPU (`WEBGL_debug_renderer_info` must not report SwiftShader), e.g. `--use-angle=d3d11 --enable-gpu --ignore-gpu-blocklist` on Windows, or run headed.
+   - Render supersampled (e.g. 2x) and downscale for crisp edges. Verify with ffprobe.
+3. `stills/`: 3-4 PNG frames from the video.
+4. `NOTES.md`: what you built, key techniques, the exact render command, how long it took.
+
+Quality bar: look at your renders (open the PNGs with your image-reading tool) again and again while you build and critique them harshly. Does it read instantly as a light park at night, with the installations actually lighting the scene (coloured pools of light on the grass, the water, the trees and the crowds) rather than glowing dots on a black island? Is the switch-on wave clearly visible in the first two seconds? Are the beams, fountains, Ferris wheel, carousel, train, sky lanterns and fireworks visibly moving? Any muddy darkness, blown-out bloom, flat lighting, z-fighting, holes, aliasing, floating objects or dead, static areas? Fix and re-render. Before calling it done, extract and review frames from the finished MP4 (start, every ~2 s, end).
+
+Final reply: absolute paths to `light-park.html` and `light-park.mp4`, the ffprobe stats (resolution, fps, frame count, duration, file size), and a 3-5 line summary.
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>原片是四版成片对比，片中没有逐步操作。可复用方法来自官方简介中的试玩地址，以及 UP 主本人评论给出的 prompt 文件。</li>
+<li>发送前需把 <code>{{FOLDER}}</code> 换成一个空的输出目录路径。</li>
+<li>各次生成使用的 harness 分别是 MiniMax M4（OpenCode）、Opus 5.5（Claude Code）、Gemini 4 Neon（Antigravity）、GPT-6.2 Astra（Codex）。</li>
+<li>已有案例 <code>cases/bilibili/2026-11-23-eddieliugd-gpt-astra-blender-threejs-hogwarts.md</code> 是另一条视频，本条没有与它合并或覆盖。</li>
+<li>没有编造试玩页面以外的结果对比。</li>
+<li>视频可免费观看，整理写明未见付费墙。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-04（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

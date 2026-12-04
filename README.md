@@ -26,7 +26,7 @@
   预览阅读页：[`preview/guides/ue5-pbl-workflow/index.html`](preview/guides/ue5-pbl-workflow/index.html)。在线：<https://doctorfei.github.io/ai-modeling-kb/guides/ue5-pbl-workflow/>  
   本指南根据 Arthur Tasquin 的官方 YouTube 两集教程整理，说明什么是 Physically Based Lighting（PBL，基于物理的照明），以及如何在 Unreal Engine 5 里把它落到项目中。
 
-## 目录（首批 82 条）
+## 目录（首批 85 条）
 
 收录日期以 Asia/Shanghai 为准。下面每条都带标题、来源、日期和一句话要点。
 
@@ -256,8 +256,17 @@
 - [Blender第28课｜手把手教你做立体的五角星](cases/xiaohongshu/2026-11-28-qinglong-blender-pentagram.md)  
   来源：青龙 · [小红书笔记](https://www.xiaohongshu.com/explore/6b0ae9a80000000025008198?xsec_token=ABSLBkHshUfu_nfzkOW6HYYKDYx60AZe9Cw_gwUMDKWWM=) · 2026-11-28（Asia/Shanghai）  
   在 Blender 4.5.2 LTS 里用 10 边柱体做立体五角星：线框中选顶点，侧面把 X 和 Y 缩到 0.47，再沿 Z 轴压扁。第 5 步只写了「选中这些顶点」。
-### B站（9）
+### B站（12）
 
+- [Forma：不到 1MB 的无头 3D 建模引擎（开源）](cases/bilibili/2026-12-04-felix-forma-headless-3d-engine.md)  
+  来源：AI指挥官Felix · [B站视频](https://www.bilibili.com/video/BV1EekHzmEaT/) · 2026-12-04（Asia/Shanghai）  
+  开源无头引擎 forma 用一小段脚本做布尔开孔并导出 glb、png 和 svg。README 给出 npx 与 cargo 两种快速开始，以及 forma MCP 的 JSON 配置。体积以仓库文档为准：约为 1.7–1.8 MB 原生 / 约 0.8 MB WASM。
+- [【附 prompt】同题做轻量夜间游乐园（Three.js）](cases/bilibili/2026-12-04-eddieliugd-threejs-light-park-prompt.md)  
+  来源：eddieliugd · [B站视频](https://www.bilibili.com/video/BV13bk1zuEa8/) · 2026-12-04（Asia/Shanghai）  
+  一条 prompt.md 要求做成自包含的 three.js 夜间灯光公园页面，1280×720、30fps、14 秒，并暴露 window.renderAt(t)。发送前把 {{FOLDER}} 换成空输出目录。四次生成的 harness 分别是 MiniMax M4（OpenCode）、Opus 5.5（Claude Code）、Gemini 4 Neon（Antigravity）、GPT-6.2 Astra（Codex）。
+- [开源 3D 城市沙盘创作 Skill（Codex + Blender MCP）](cases/bilibili/2026-12-04-kyrie-city-sandbox-blender-mcp.md)  
+  来源：Kyrie的AI实验室 · [B站视频](https://www.bilibili.com/video/BV13tkpzrEV8/) · 2026-12-04（Asia/Shanghai）  
+  把 city-sandbox 克隆到 .agents/skills/city-sandbox，在新的 Codex 会话输入 $city-sandbox。制作顺序是选区取数（OSM）、街区白模、试做一座地标、精模回填、整城美术，再交付可双击打开的 HTML。原片是成片与制作片段展示，未见逐步口播。
 - [用可执行本地命令的 Agent 从彩色贴图做金属度 ID 掩膜](cases/bilibili/2026-12-03-vulcan-energia-agent-metallic-id-mask.md)  
   来源：Vulcan-Energia · [B站视频](https://www.bilibili.com/video/BV1HqkzzzEj5/) · 2026-12-03（Asia/Shanghai）  
   把含金属与非金属区域的彩色贴图放到本地文件夹，再向能读写本地文件并运行脚本的 Agent 发送提示词，把金属度高的部分变成纯白、金属度低的部分变成纯黑。DSH 那条提示词在 720P 画面完整可见；Grok Bot 那条右侧被裁切，Agent 按「高金属度 = 白色、低金属度 = 黑色」处理，输出 T_player_036_zankou_new_03_d_metallic_mask.png（4096×4096，仅纯白与纯黑）。
@@ -328,3 +337,4 @@ ai-modeling-kb/
 - B站视频分析助手「今日 B 站建模流程整理（2026-12-03）」收了 2 条。第 1 条（Pancake_Reserve / [BV1MD16z8Ehn](https://www.bilibili.com/video/BV1MD16z8Ehn/)）简介还写「私信领取skill」，本次没有拿到该 skill，没有补写 skill 内容。第 2 条（Vulcan-Energia / [BV1HqkzzzEj5](https://www.bilibili.com/video/BV1HqkzzzEj5/)）脚本正文（如 make_mask.py）滚动太快，没有完整抄到，没有补写；片中没有讲解如何安装或配置 Grok Bot / DSH Desktop，只演示了已具备本地执行权限时的提示词和结果。完整模板要在评论区扣「尺子」进粉丝群的《不用会Blender操作！5步AI写代码建3D模型》，以及 Tripo 虚幻角色全流程、Higgsfield 智能体入门 Blender、Codex 操作 Grasshopper 等效果展示或只有流程大纲的条目，本次没有收录。
 - X 建模帖助手「今晚的 3D 建模帖整理」2026-12-03 晚间收了第 1、2、3、4、6、7、10 条。第 6 条把 AJ Ghergich（@SEO）的主帖与同条回复并成一条，source_url 用主帖。第 5 条（Lucca Cerf，[原帖](https://x.com/luccacerf/status/2128151578058047730)）只有四步工具交接概述，过薄未收。第 8 条（Ai Arainz，[原帖](https://x.com/iam_mian7/status/2128368640739176768)）仍是 [scenario-labs/blender-plugin](https://github.com/scenario-labs/blender-plugin) 的八个角色和交接顺序，与此前一样因缺少安装步骤未收。第 9 条（Yuzzy Itaba，[原帖](https://x.com/yuzzy_ai/status/2128222665475596711)）只是数据集 [scenario-labs/3d-collection](https://huggingface.co/datasets/scenario-labs/3d-collection) 指针，没有可复制提示词未收，也没有去数据集里补写。两条备查（@samsom32450 [RGB MoCap](https://x.com/samsom32450/status/2128387848785244437)、@WrongNebula [Forma](https://x.com/WrongNebula/status/2128203228391395390)）未进主列表，没有单独写成案例。
 - 小红书助手「每日小红书建模教程整理（2026-12-03）」收了 6 条（发布日均为 2026-12-02，收录日 2026-12-04）。司晨视觉那条图中某张截图的 File Name Format 未加 `{render_pass}/` 前缀，以正文建议为准；未写出的后期处理材质节点没有补写。guzhiy 那条整理未写 dsh blender plugin 的安装界面和软件版本，没有补写安装步骤。Qing 那条正文提到要写 Flow 提示词并训练 Codex，但这两部分原文都没有给出；图中节点和全部参数也因字小无法完整抄录，只保留能看清的数值（半径 32、半径 40、内部偏移 0.004、快速光线追踪分辨率 1:4、最大步数 16）；作者写「总消耗一个半总plus额度」。文科生学AI 那条是白模视频换写实角色的提示词，不是传统三维建模；正文未写「深度动作捕捉」的工具名与参数、Codex 画白色人偶四视图的提示词，以及所用生视频大模型的名称和参数，没有编造。一纸闲文那条四视图本身的出图提示词未给出；缝线制作和 UV 展开只有流程名，没有具体参数，没有补写；网站「3D Studio」界面显示「今日剩余生成次数：5」，是否长期免费需自行判断，没有写成已确认的长期免费工具。帧给你你来K 那条演示模型是《崩坏：星穹铁道》流萤官方 MMD（版权所属 miHoYo，模型编辑：神帝宇），仅作非商用 Blender 技术学习演示；整理只写「GitHub 同名仓库有源码」，没有编造具体仓库 URL。整理末尾打开但未收录的 12 条没有写成案例：零基础打通了 AI+3D 打印自动化工作流（Benson Ke）只有 Hi3D / P3C 五步口号，没有生成和打印参数；让Codex建模，居然能布线分图层了？（Lydia的AI笔记本）是评述他人测试，没有提示词和步骤；Codex接Rhino——建模出图排版(构件版）（刘师傅）只有成果概述，没有提示词或 Rhino 命令；用Codex做的出图技能，V4.1（江森｜墨民｜Jonathan）未给出技能文件、安装步骤和完整提示词；3DMAX建模，古风吊脚楼场景模型制作教学（momo（建模版））详细教程和源文件要在评论口令后领取，未领取；圆明园复刻 | GPT6自动建模（大红袍不是绿茶）只有四步点击入口，没有复刻用的提示词和建模参数；iPad SU导入dwg直接建模（软件小魔仙）没有导入菜单和选项；自制南京路步行街模型（江森｜墨民｜Jonathan）没有天地图贴图步骤；不会Blender，也能做3D了（零号脑洞）只介绍开源仓库 github.com/EL4CTEO/blender-skills，没有安装、调用和示例提示词；城市建模这个系列可以终结了（设计暴风眼）是口号级六步，素材库放在小黄车；不用手搓！5步用AI建3D模型照着做（Jerry康康AI）方法主要在视频里，正文没有命令和提示词；如何用GPT6完成景观设计建模?（建筑学长AI教程）方法主要在视频里，且为平台演示。
+- B站视频分析助手「今日 B 站建模流程整理（2026-12-04）」收了 3 条。第 1 条（Kyrie的AI实验室 / [BV13tkpzrEV8](https://www.bilibili.com/video/BV13tkpzrEV8/)）原片是成片与制作片段展示，未见官方字幕，也没有逐步操作口播；可复用方法来自官方简介指向的开源仓库 [city-sandbox](https://github.com/Kyrie11123/city-sandbox)。没有编造 SKILL.md 全文、整理未抄出的提示词，或 Blender MCP 的具体安装步骤。第 2 条（AI指挥官Felix / [BV1EekHzmEaT](https://www.bilibili.com/video/BV1EekHzmEaT/)）官方简介为空，未见完整口播步骤；体积以仓库文档 1.7–1.8 MB 原生 / 约 0.8 MB WASM 为准，没有沿用片中「约 1MB」作为精确数字。同日相关短片 [不用打开 Blender，AI 也能建模开孔](https://www.bilibili.com/video/BV1HMk1zXE1y/) 方法重复，只在来源信息里提及，没有另建条目。整理只提到仓库还提供 Agent Skill（SKILL.md）、AGENTS.md 和 forma spec，没有编造这些文件的正文；此前 X 备查里的 Forma 提及不算已收录。第 3 条（eddieliugd / [BV13bk1zuEa8](https://www.bilibili.com/video/BV13bk1zuEa8/)）原片是四版成片对比，片中没有逐步操作；发送前需把 `{{FOLDER}}` 换成空输出目录；各次 harness 分别是 MiniMax M4（OpenCode）、Opus 5.5（Claude Code）、Gemini 4 Neon（Antigravity）、GPT-6.2 Astra（Codex）。没有与已有霍格沃茨案例合并或覆盖，也没有编造试玩页面以外的结果对比。其余多为效果展示、广告，或提示词在片中看不清，没有编条目凑数。
