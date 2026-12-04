@@ -1,5 +1,208 @@
 [
   {
+    "slug": "2026-12-04-trentlog-popup-atlas-blender-threejs",
+    "title": "Blender MCP + Three.js「Pop-up Atlas」提示词要点",
+    "group": "x",
+    "author": "Trent Log（@thetrentlog）",
+    "source_url": "https://x.com/thetrentlog/status/2128506023648661950",
+    "published": "2026-12-04",
+    "collected": "2026-12-04",
+    "summary": "做浏览器 3D 漫游玩具 Pop-up Atlas，用 Blender MCP 做铰链地块并导出 glTF；整理只给出提示词原文要点，作者说这套在 M1 Air 上本地跑过。",
+    "tags": [
+      "Three.js",
+      "Blender",
+      "提示词",
+      "场景",
+      "工作流"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-04-trentlog-popup-atlas-blender-threejs.md"
+  },
+  {
+    "slug": "2026-12-04-freeman1266-minimax-threejs-ink-landscape",
+    "title": "MiniMax M4 的完整 Three.js「水墨山水」提示词",
+    "group": "x",
+    "author": "老金（@freeman1266）",
+    "source_url": "https://x.com/freeman1266/status/2128806447400272372",
+    "published": "2026-12-04",
+    "collected": "2026-12-04",
+    "summary": "用现代 Three.js 单文件 HTML 做水墨山水网页，提示词覆盖宣纸底、指数雾、NPR 山峦、镜像湖面和花瓣视差。",
+    "tags": [
+      "Three.js",
+      "提示词",
+      "场景"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-04-freeman1266-minimax-threejs-ink-landscape.md"
+  },
+  {
+    "slug": "2026-12-04-akokoi-tripo-bianjing-asset-batch",
+    "title": "Tripo 做「汴京」33 个模型的成本与参考图做法",
+    "group": "x",
+    "author": "WY（@akokoi1）",
+    "source_url": "https://x.com/akokoi1/status/2128787747196604562",
+    "published": "2026-12-04",
+    "collected": "2026-12-04",
+    "summary": "33 个模型全部成功，约 1,970 credits（约 19.70 美元）；最稳管线是先 image-to-image 出概念图，再做 image-to-model。",
+    "tags": [
+      "Tripo",
+      "场景",
+      "游戏资产",
+      "工作流"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-04-akokoi-tripo-bianjing-asset-batch.md"
+  },
+  {
+    "slug": "2026-12-04-weytant-anime-eye-parallax-shader",
+    "title": "动漫眼睛的三种做法，以及免费鸣潮风视差着色器用法",
+    "group": "x",
+    "author": "Weytant（@Weytant_V）",
+    "source_url": "https://x.com/Weytant_V/status/2128477702638153973",
+    "published": "2026-12-04",
+    "collected": "2026-12-04",
+    "summary": "同一模型上对比了扁平图层、透镜和视差（鸣潮做法），并附赠 Blender 着色器，4.2 及以上，可商用，不要再分发着色器本身。",
+    "tags": [
+      "Blender",
+      "角色",
+      "游戏资产",
+      "工作流"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-04-weytant-anime-eye-parallax-shader.md"
+  },
+  {
+    "slug": "2026-12-04-nagi-mpfb-armor-weight-transfer",
+    "title": "图生 3D 骑士绑骨：用 MPFB 人体给铠甲做权重中转",
+    "group": "x",
+    "author": "ナギ｜海外AIウォッチ（@nagi_aiwatch）",
+    "source_url": "https://x.com/nagi_aiwatch/status/2128801979262718238",
+    "published": "2026-12-04",
+    "collected": "2026-12-04",
+    "summary": "在 M4 Pro 24GB 上，用 Claude Code + Blender 5 MCP，从一张概念图做到带绑定和 PBR、可进 UE5 的骑士；胳膊沉进胸甲时，用 MPFB 人体做权重中转。",
+    "tags": [
+      "Blender",
+      "角色",
+      "游戏资产",
+      "Unreal",
+      "工作流"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-04-nagi-mpfb-armor-weight-transfer.md"
+  },
+  {
+    "slug": "2026-12-04-semichenko-blender-mcp-clay-rebuild",
+    "title": "扫描蛋糕翻成泥塑，以及动画角色的泥塑对照重建",
+    "group": "x",
+    "author": "Semichenko（@semichenkko）",
+    "source_url": "https://x.com/semichenkko/status/2128833135638958513",
+    "published": "2026-12-04",
+    "collected": "2026-12-04",
+    "summary": "两段流程都给 .glb 参考，要求只对照、不把参考几何拷进成品：蛋糕扫描翻成泥塑，以及动画角色从一块连通灰泥做对照重建。",
+    "tags": [
+      "Blender",
+      "MCP",
+      "提示词",
+      "工作流"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-04-semichenko-blender-mcp-clay-rebuild.md"
+  },
+  {
+    "slug": "2026-12-04-superfang-el4cteo-blender-skills-recipes",
+    "title": "把 28 套开源 Blender 技能接进 MiniMax-H3 后的四个坑和可抄配方",
+    "group": "x",
+    "author": "方知微（@superfang119）",
+    "source_url": "https://x.com/superfang119/status/2128655531422498941",
+    "published": "2026-12-04",
+    "collected": "2026-12-04",
+    "summary": "把 EL4CTEO/blender-skills 的 28 套开源技能接进 MiniMax-H3，覆盖刚体布料、闪电、Geometry Nodes、三渲二、ARKit 表情、Cycles 光追和资产 QA，97 组实测后给出四个坑和可抄配方。",
+    "tags": [
+      "Blender",
+      "工具链",
+      "游戏资产",
+      "验收",
+      "工作流"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-04-superfang-el4cteo-blender-skills-recipes.md"
+  },
+  {
+    "slug": "2026-12-04-ileri-headless-blender-no-gpu-pipeline",
+    "title": "无 GPU 也能跑通的 AI + 无头 Blender 短片管线（6 步）",
+    "group": "x",
+    "author": "ileri（@0xileri）",
+    "source_url": "https://x.com/0xileri/status/2128510427634032702",
+    "published": "2026-12-04",
+    "collected": "2026-12-04",
+    "summary": "用 AI 写 Blender Python，在无 GPU 机器上出 16:9、1080p 短片；需要 Blender 4.5 LTS、ffmpeg、python3-numpy，没 GPU 就用 Xvfb，因为 EEVEE 需要虚拟显示。",
+    "tags": [
+      "Blender",
+      "提示词",
+      "场景",
+      "工作流"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-04-ileri-headless-blender-no-gpu-pipeline.md"
+  },
+  {
+    "slug": "2026-12-04-reignswords-finiyang-game-art-60-30-10",
+    "title": "游戏美术四步：先钉死 60/30/10、3×2 图集和 54px",
+    "group": "x",
+    "author": "ReignSwords（@ReignSwords）",
+    "source_url": "https://x.com/ReignSwords/status/2128824305278505220",
+    "published": "2026-12-04",
+    "collected": "2026-12-04",
+    "summary": "先钉死 60% 主底色、30% 材质中灰和 10% 点睛色，再用一张 3:2 画布出 3×2 共 6 枚图标，并写死缩到 54px 依然清晰可读。",
+    "tags": [
+      "提示词",
+      "游戏资产",
+      "场景",
+      "工作流"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-04-reignswords-finiyang-game-art-60-30-10.md"
+  },
+  {
+    "slug": "2026-12-04-adiix-claude-blender-mcp-vertical-short",
+    "title": "用 Claude Code + Blender MCP 做 16 秒竖屏短片的「3D 导演」提示词要点",
+    "group": "x",
+    "author": "AdiiX（@adiix_official）",
+    "source_url": "https://x.com/adiix_official/status/2128831802638795052",
+    "published": "2026-12-04",
+    "collected": "2026-12-04",
+    "summary": "先装 Claude Code、Blender 5.2+、FFmpeg 和 Blender MCP，再按「3D 导演」要点做 16 秒竖屏（1080×1920、30fps、483 帧），分阶段验收后用 blender -b 后台出片。",
+    "tags": [
+      "Blender",
+      "Claude",
+      "提示词",
+      "场景",
+      "工作流"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-04-adiix-claude-blender-mcp-vertical-short.md"
+  },
+  {
     "slug": "2026-12-03-leaf-sanren-blender-previz-v2v-prompt",
     "title": "Blender 灰模底片再用可复制 V2V 提示词做成电影感成片",
     "group": "x",

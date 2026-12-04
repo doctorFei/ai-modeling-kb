@@ -26,13 +26,43 @@
   预览阅读页：[`preview/guides/ue5-pbl-workflow/index.html`](preview/guides/ue5-pbl-workflow/index.html)。在线：<https://doctorfei.github.io/ai-modeling-kb/guides/ue5-pbl-workflow/>  
   本指南根据 Arthur Tasquin 的官方 YouTube 两集教程整理，说明什么是 Physically Based Lighting（PBL，基于物理的照明），以及如何在 Unreal Engine 5 里把它落到项目中。
 
-## 目录（首批 85 条）
+## 目录（首批 95 条）
 
 收录日期以 Asia/Shanghai 为准。下面每条都带标题、来源、日期和一句话要点。
 
 
-### X（原 Twitter）（54）
+### X（原 Twitter）（64）
 
+- [Blender MCP + Three.js「Pop-up Atlas」提示词要点](cases/x/2026-12-04-trentlog-popup-atlas-blender-threejs.md)  
+  来源：Trent Log（@thetrentlog） · [原帖](https://x.com/thetrentlog/status/2128506023648661950) · 2026-12-04（Asia/Shanghai）  
+  做浏览器 3D 漫游玩具 Pop-up Atlas，用 Blender MCP 做铰链地块并导出 glTF；整理只给出提示词原文要点，作者说这套在 M1 Air 上本地跑过。
+- [MiniMax M4 的完整 Three.js「水墨山水」提示词](cases/x/2026-12-04-freeman1266-minimax-threejs-ink-landscape.md)  
+  来源：老金（@freeman1266） · [原帖](https://x.com/freeman1266/status/2128806447400272372) · 2026-12-04（Asia/Shanghai）  
+  用现代 Three.js 单文件 HTML 做水墨山水网页，提示词覆盖宣纸底、指数雾、NPR 山峦、镜像湖面和花瓣视差。
+- [Tripo 做「汴京」33 个模型的成本与参考图做法](cases/x/2026-12-04-akokoi-tripo-bianjing-asset-batch.md)  
+  来源：WY（@akokoi1） · [原帖](https://x.com/akokoi1/status/2128787747196604562) · 2026-12-04（Asia/Shanghai）  
+  33 个模型全部成功，约 1,970 credits（约 19.70 美元）；最稳管线是先 image-to-image 出概念图，再做 image-to-model。
+- [动漫眼睛的三种做法，以及免费鸣潮风视差着色器用法](cases/x/2026-12-04-weytant-anime-eye-parallax-shader.md)  
+  来源：Weytant（@Weytant_V） · [原帖](https://x.com/Weytant_V/status/2128477702638153973) · 2026-12-04（Asia/Shanghai）  
+  同一模型上对比了扁平图层、透镜和视差（鸣潮做法），并附赠 Blender 着色器，4.2 及以上，可商用，不要再分发着色器本身。
+- [图生 3D 骑士绑骨：用 MPFB 人体给铠甲做权重中转](cases/x/2026-12-04-nagi-mpfb-armor-weight-transfer.md)  
+  来源：ナギ｜海外AIウォッチ（@nagi_aiwatch） · [原帖](https://x.com/nagi_aiwatch/status/2128801979262718238) · 2026-12-04（Asia/Shanghai）  
+  在 M4 Pro 24GB 上，用 Claude Code + Blender 5 MCP，从一张概念图做到带绑定和 PBR、可进 UE5 的骑士；胳膊沉进胸甲时，用 MPFB 人体做权重中转。
+- [扫描蛋糕翻成泥塑，以及动画角色的泥塑对照重建](cases/x/2026-12-04-semichenko-blender-mcp-clay-rebuild.md)  
+  来源：Semichenko（@semichenkko） · [原帖](https://x.com/semichenkko/status/2128833135638958513) · 2026-12-04（Asia/Shanghai）  
+  两段流程都给 .glb 参考，要求只对照、不把参考几何拷进成品：蛋糕扫描翻成泥塑，以及动画角色从一块连通灰泥做对照重建。
+- [把 28 套开源 Blender 技能接进 MiniMax-H3 后的四个坑和可抄配方](cases/x/2026-12-04-superfang-el4cteo-blender-skills-recipes.md)  
+  来源：方知微（@superfang119） · [原帖](https://x.com/superfang119/status/2128655531422498941) · 2026-12-04（Asia/Shanghai）  
+  把 EL4CTEO/blender-skills 的 28 套开源技能接进 MiniMax-H3，覆盖刚体布料、闪电、Geometry Nodes、三渲二、ARKit 表情、Cycles 光追和资产 QA，97 组实测后给出四个坑和可抄配方。
+- [无 GPU 也能跑通的 AI + 无头 Blender 短片管线（6 步）](cases/x/2026-12-04-ileri-headless-blender-no-gpu-pipeline.md)  
+  来源：ileri（@0xileri） · [原帖](https://x.com/0xileri/status/2128510427634032702) · 2026-12-04（Asia/Shanghai）  
+  用 AI 写 Blender Python，在无 GPU 机器上出 16:9、1080p 短片；需要 Blender 4.5 LTS、ffmpeg、python3-numpy，没 GPU 就用 Xvfb，因为 EEVEE 需要虚拟显示。
+- [游戏美术四步：先钉死 60/30/10、3×2 图集和 54px](cases/x/2026-12-04-reignswords-finiyang-game-art-60-30-10.md)  
+  来源：ReignSwords（@ReignSwords） · [原帖](https://x.com/ReignSwords/status/2128824305278505220) · 2026-12-04（Asia/Shanghai）  
+  先钉死 60% 主底色、30% 材质中灰和 10% 点睛色，再用一张 3:2 画布出 3×2 共 6 枚图标，并写死缩到 54px 依然清晰可读。
+- [用 Claude Code + Blender MCP 做 16 秒竖屏短片的「3D 导演」提示词要点](cases/x/2026-12-04-adiix-claude-blender-mcp-vertical-short.md)  
+  来源：AdiiX（@adiix_official） · [原帖](https://x.com/adiix_official/status/2128831802638795052) · 2026-12-04（Asia/Shanghai）  
+  先装 Claude Code、Blender 5.2+、FFmpeg 和 Blender MCP，再按「3D 导演」要点做 16 秒竖屏（1080×1920、30fps、483 帧），分阶段验收后用 blender -b 后台出片。
 - [Blender 灰模底片再用可复制 V2V 提示词做成电影感成片](cases/x/2026-12-03-leaf-sanren-blender-previz-v2v-prompt.md)  
   来源：Leaf Yeah!（@leaf_sanren） · [原帖](https://x.com/leaf_sanren/status/2128338279980519907) · 2026-12-03（Asia/Shanghai）  
   虚构场景数据不够细时，先用 Blender 做一个大概的预演底片，再交给视频模型按原机位重绘。
@@ -338,3 +368,4 @@ ai-modeling-kb/
 - X 建模帖助手「今晚的 3D 建模帖整理」2026-12-03 晚间收了第 1、2、3、4、6、7、10 条。第 6 条把 AJ Ghergich（@SEO）的主帖与同条回复并成一条，source_url 用主帖。第 5 条（Lucca Cerf，[原帖](https://x.com/luccacerf/status/2128151578058047730)）只有四步工具交接概述，过薄未收。第 8 条（Ai Arainz，[原帖](https://x.com/iam_mian7/status/2128368640739176768)）仍是 [scenario-labs/blender-plugin](https://github.com/scenario-labs/blender-plugin) 的八个角色和交接顺序，与此前一样因缺少安装步骤未收。第 9 条（Yuzzy Itaba，[原帖](https://x.com/yuzzy_ai/status/2128222665475596711)）只是数据集 [scenario-labs/3d-collection](https://huggingface.co/datasets/scenario-labs/3d-collection) 指针，没有可复制提示词未收，也没有去数据集里补写。两条备查（@samsom32450 [RGB MoCap](https://x.com/samsom32450/status/2128387848785244437)、@WrongNebula [Forma](https://x.com/WrongNebula/status/2128203228391395390)）未进主列表，没有单独写成案例。
 - 小红书助手「每日小红书建模教程整理（2026-12-03）」收了 6 条（发布日均为 2026-12-02，收录日 2026-12-04）。司晨视觉那条图中某张截图的 File Name Format 未加 `{render_pass}/` 前缀，以正文建议为准；未写出的后期处理材质节点没有补写。guzhiy 那条整理未写 dsh blender plugin 的安装界面和软件版本，没有补写安装步骤。Qing 那条正文提到要写 Flow 提示词并训练 Codex，但这两部分原文都没有给出；图中节点和全部参数也因字小无法完整抄录，只保留能看清的数值（半径 32、半径 40、内部偏移 0.004、快速光线追踪分辨率 1:4、最大步数 16）；作者写「总消耗一个半总plus额度」。文科生学AI 那条是白模视频换写实角色的提示词，不是传统三维建模；正文未写「深度动作捕捉」的工具名与参数、Codex 画白色人偶四视图的提示词，以及所用生视频大模型的名称和参数，没有编造。一纸闲文那条四视图本身的出图提示词未给出；缝线制作和 UV 展开只有流程名，没有具体参数，没有补写；网站「3D Studio」界面显示「今日剩余生成次数：5」，是否长期免费需自行判断，没有写成已确认的长期免费工具。帧给你你来K 那条演示模型是《崩坏：星穹铁道》流萤官方 MMD（版权所属 miHoYo，模型编辑：神帝宇），仅作非商用 Blender 技术学习演示；整理只写「GitHub 同名仓库有源码」，没有编造具体仓库 URL。整理末尾打开但未收录的 12 条没有写成案例：零基础打通了 AI+3D 打印自动化工作流（Benson Ke）只有 Hi3D / P3C 五步口号，没有生成和打印参数；让Codex建模，居然能布线分图层了？（Lydia的AI笔记本）是评述他人测试，没有提示词和步骤；Codex接Rhino——建模出图排版(构件版）（刘师傅）只有成果概述，没有提示词或 Rhino 命令；用Codex做的出图技能，V4.1（江森｜墨民｜Jonathan）未给出技能文件、安装步骤和完整提示词；3DMAX建模，古风吊脚楼场景模型制作教学（momo（建模版））详细教程和源文件要在评论口令后领取，未领取；圆明园复刻 | GPT6自动建模（大红袍不是绿茶）只有四步点击入口，没有复刻用的提示词和建模参数；iPad SU导入dwg直接建模（软件小魔仙）没有导入菜单和选项；自制南京路步行街模型（江森｜墨民｜Jonathan）没有天地图贴图步骤；不会Blender，也能做3D了（零号脑洞）只介绍开源仓库 github.com/EL4CTEO/blender-skills，没有安装、调用和示例提示词；城市建模这个系列可以终结了（设计暴风眼）是口号级六步，素材库放在小黄车；不用手搓！5步用AI建3D模型照着做（Jerry康康AI）方法主要在视频里，正文没有命令和提示词；如何用GPT6完成景观设计建模?（建筑学长AI教程）方法主要在视频里，且为平台演示。
 - B站视频分析助手「今日 B 站建模流程整理（2026-12-04）」收了 3 条。第 1 条（Kyrie的AI实验室 / [BV13tkpzrEV8](https://www.bilibili.com/video/BV13tkpzrEV8/)）原片是成片与制作片段展示，未见官方字幕，也没有逐步操作口播；可复用方法来自官方简介指向的开源仓库 [city-sandbox](https://github.com/Kyrie11123/city-sandbox)。没有编造 SKILL.md 全文、整理未抄出的提示词，或 Blender MCP 的具体安装步骤。第 2 条（AI指挥官Felix / [BV1EekHzmEaT](https://www.bilibili.com/video/BV1EekHzmEaT/)）官方简介为空，未见完整口播步骤；体积以仓库文档 1.7–1.8 MB 原生 / 约 0.8 MB WASM 为准，没有沿用片中「约 1MB」作为精确数字。同日相关短片 [不用打开 Blender，AI 也能建模开孔](https://www.bilibili.com/video/BV1HMk1zXE1y/) 方法重复，只在来源信息里提及，没有另建条目。整理只提到仓库还提供 Agent Skill（SKILL.md）、AGENTS.md 和 forma spec，没有编造这些文件的正文；此前 X 备查里的 Forma 提及不算已收录。第 3 条（eddieliugd / [BV13bk1zuEa8](https://www.bilibili.com/video/BV13bk1zuEa8/)）原片是四版成片对比，片中没有逐步操作；发送前需把 `{{FOLDER}}` 换成空输出目录；各次 harness 分别是 MiniMax M4（OpenCode）、Opus 5.5（Claude Code）、Gemini 4 Neon（Antigravity）、GPT-6.2 Astra（Codex）。没有与已有霍格沃茨案例合并或覆盖，也没有编造试玩页面以外的结果对比。其余多为效果展示、广告，或提示词在片中看不清，没有编条目凑数。
+- X 建模帖助手「今晚的 3D 建模帖整理（2026-12-04）」十条全部收录（第 6 条蛋糕扫描版与动画对照版两帖合并为一条）。整理未给出确切发布日，文件名与 YAML published/collected 一律用收录日 2026-12-04。第 1 条（AdiiX）只抄安装命令和「提示词原文要点」，没有补写完整 PROMPT；其中 blender-skills 是 [arjun988/blender-skills](https://github.com/arjun988/blender-skills)，不要和第 2 条的 EL4CTEO/blender-skills 搞混。第 2 条（方知微）仓库是 [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)，整理未给出安装或调用命令，没有补写；长文只作相关链接。第 3 条（ileri）六步与已写出的数值按整理抄录，没有编造规则文件正文或未给出的脚本。第 4 条（Weytant）着色器 4.2 及以上，可商用，不要再分发着色器本身；没有编造下载链接或未写出的节点参数。第 5 条（ナギ｜海外AIウォッチ）工序写成了带编号的 Python 脚本，但脚本正文未抄出，没有补写；代码 MIT，模型和贴图 CC BY-NC 4.0。第 6 条（Semichenko）蛋糕 7 步按流程原文抄录，动画对照版只有流程概述，没有补写全文 PROMPT。第 7 条（ReignSwords 整理 FiniYang）图标图集提示词与 `depthNorm = clamp(1.0 - exp(-vDepth * 2.55), 0.0, 1.0)` 按整理逐字抄录，没有编造其余 7 行着色器代码；FiniYang 原帖不另建条。第 8 条（WY）没有编造未写出的提示词。第 9 条（老金）提示词代码块按整理逐字抄录，回复只作相关链接；整理指出「镜像湖面」被前山挡住，只露出一角。第 10 条（Trent Log）只抄「提示词原文要点」，没有补写完整 PROMPT。

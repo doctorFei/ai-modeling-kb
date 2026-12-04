@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>游戏美术四步：先钉死 60/30/10、3×2 图集和 54px · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>游戏美术四步：先钉死 60/30/10、3×2 图集和 54px</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-12-04 发布</p>
+      <h1>游戏美术四步：先钉死 60/30/10、3×2 图集和 54px</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://x.com/ReignSwords/status/2128824305278505220">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">先钉死 60% 主底色、30% 材质中灰和 10% 点睛色，再用一张 3:2 画布出 3×2 共 6 枚图标，并写死缩到 54px 依然清晰可读。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/ReignSwords/status/2128824305278505220" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/ReignSwords/status/2128824305278505220">原帖</a></li>
+<li><strong>相关链接：</strong> <a href="https://x.com/FiniYang/status/2128085231114596514">FiniYang 的原帖</a></li>
+<li><strong>作者：</strong> ReignSwords（@ReignSwords）</li>
+<li><strong>发布日期：</strong> 整理未给出确切发布日，YAML published 使用收录日（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-12-04（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 建模帖助手「今晚的 3D 建模帖整理（2026-12-04）」第 7 条</li>
+<li><strong>适用场景：</strong> 独立游戏 UI、图标和场景风格统一。先把几个数钉死，再进建模。</li>
+<li><strong>标签：</strong> <code>提示词</code> · <code>游戏资产</code> · <code>场景</code> · <code>工作流</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>四步、图标图集提示词骨架和水深公式按整理原文抄录。整理只抄了 8 行着色器里的一句，这里不编造其余 7 行。</p>
+<pre><code class="language-text">四步：
+1. 定锚：60% 主底色 + 30% 材质中灰 + 10% 点睛色，再写物理材质词，荧光蓝紫直接禁用。
+2. 图集：一张 3:2 画布一次出 3×2 共 6 枚同风图标，提示词必须写死「缩到 54px 依然清晰可读」。
+3. 落地：接触阴影贴花 + 真实顶点水深 + 冷暖双色温。水深核心是这 8 行里的一句：`depthNorm = clamp(1.0 - exp(-vDepth * 2.55), 0.0, 1.0)`，浅滩透卵石、深水沉青碧。
+4. 角色：中性灰底标准 A-Pose 定妆图先锁材质和剪影，再进建模。
+</code></pre>
+<p>可复制的图标图集提示词骨架（换 6 格物体描述即可）：</p>
+<pre><code class="language-text">Game UI production sprite atlas, 3:2 canvas, 3x2 grid (x=1/3,2/3; y=1/2). NO gutters, borders, letters, text, numbers, symbols or watermark. Uniform dark lacquer background (#162421), 12% margin, 3/4 view per tile. Style: antique Han mineral pigments, gold-ochre dry-brush, weathered timber. Material volume and broad lit edges must read clearly shrunk to 54px. Cells: [1] watchtower crossbow [2] trebuchet [3] red war drum [4] military camp tent [5] bronze tiger tally [6] Han fortress gate.
+</code></pre>
+<p>工具分工也写死了：2D 图标图集交给 Codex ImageGen，风格定调和原型交给 Gemini 4 Neon，3D 着色器和逐帧光影纠偏交给 GPT-6.2 Astra。</p>
+<h2>备注</h2>
+<ul>
+<li>整理未给出确切发布日。文件名以及 YAML 的 <code>published</code>、<code>collected</code> 使用收录日 2026-12-04，不把收录日写成原帖发布时间。</li>
+<li>图标图集提示词与整理代码块逐字一致。水深公式保持整理原文，没有改写。整理只抄了 8 行里的一句，没有编造其余 7 行着色器代码。</li>
+<li>FiniYang 原帖 https://x.com/FiniYang/status/2128085231114596514 只写在来源信息里，不另立案例。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-04（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
