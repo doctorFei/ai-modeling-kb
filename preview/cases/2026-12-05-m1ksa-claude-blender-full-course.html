@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>用 Claude 在 Blender 里从空场景做到可导出模型 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>用 Claude 在 Blender 里从空场景做到可导出模型</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-12-05 发布</p>
+      <h1>用 Claude 在 Blender 里从空场景做到可导出模型</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://x.com/m1ksa444/status/2129172769057185901">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">Claude 不会一次性「生成模型」，而是一步步操作 Blender、自己渲图、再改错；它对能用渲染或测量验收的硬表面（道具、载具、建筑）更快，脸、手、头发要多轮人工把关。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/m1ksa444/status/2129172769057185901" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/m1ksa444/status/2129172769057185901">原帖</a></li>
+<li><strong>相关链接：</strong> <a href="https://x.com/i/article/2129170101135986688">How to Build a 3D Model in Blender with Claude (Full Course)</a></li>
+<li><strong>相关链接：</strong> <a href="https://x.com/m1ksa444/status/2129181531339964520">同日相关演示：先做完海滨赛车再换 Tripo 车</a></li>
+<li><strong>相关链接：</strong> <a href="https://github.com/ahujasid/mcp-for-blender">MCP for Blender</a></li>
+<li><strong>作者：</strong> m1ksa（@m1ksa444）</li>
+<li><strong>发布日期：</strong> 整理未给出确切发布日，YAML published 使用收录日（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-12-05（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 建模帖助手「今晚的 3D 建模帖整理（2026-12-05）」第 1 条</li>
+<li><strong>适用场景：</strong> 分步搭建、用渲染验收，建筑和道具优先。可直接当成项目简报和质检清单。</li>
+<li><strong>标签：</strong> <code>Blender</code> · <code>Claude</code> · <code>提示词</code> · <code>工作流</code> · <code>验收</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>下面只读验收提示词、六个简报习惯、灯笼五关和报 bug 格式按整理原文抄录。完整 CLAUDE.md 模板在长文配图里，整理未给出模板正文，下面不补写；只保留整理已写的最重要一条。MCP 仓库是 https://github.com/ahujasid/mcp-for-blender ，安装命令以仓库 README 为准，整理未给出安装命令，下面不补写。</p>
+<pre><code class="language-text">需要：近年版本的 Blender、Claude Code（Opus 5.5 或 Fable 5.2，先用 medium effort）、开源 MCP for Blender（原 blender-mcp，以仓库 README 的安装命令为准）、以及每次开干前另存一份 `.blend`。
+
+接通后先发一条只读提示词：
+Inspect the open Blender scene. Read only, change nothing. List every object with its type, location and dimensions, and the active camera. Use the Blender tools, not shell commands. If no Blender tools are available, stop and tell me.
+若能列出默认立方体、相机和灯，连接才算活。
+
+作者建议在项目里放 `CLAUDE.md`（完整模板在长文配图里），最重要的一条是：模型必须能从脚本重建，方便明天改、下个模型也能复用。
+
+六个简报习惯：一次只做一个部件；写清 done 的标准；写明哪些不能动；要三机位渲染和对象列表作证明；要它汇报改了什么；只给具体修改，不说「再真实一点」。
+
+以一盏桌面灯笼为示例，分五关：① 先写规格再 blockout，对上剪影再加细节；② 倒角、对称、布尔和清理（松散件、法线、应用缩放）；③ 只用程序化材质，两套光照下都要过关；④ 最好另开一个只看渲染的评审对话，一次只修一个问题并出前后对比；⑤ 导出 `.glb`（嵌入贴图）和 `.fbx`，确认比例轴向，并把重建脚本存进 `/scripts`。角色要先绑骨、做深蹲/抬手/转头测试，再做材质。
+
+报 bug 的格式：步骤、预期、实际，先查原因再改；连续两次修失败就回滚，不要在坏结果上叠第三次。
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>整理未给出确切发布日。文件名以及 YAML 的 <code>published</code>、<code>collected</code> 使用收录日 2026-12-05，不把收录日写成原帖发布时间。当晚整理覆盖上海时间约 12 月 4 日 20:57 至 12 月 5 日 20:55。</li>
+<li>长文 https://x.com/i/article/2129170101135986688 只写在来源信息里，不另立案例。完整 CLAUDE.md 模板在长文配图里，这里不补写。</li>
+<li>同日相关演示 https://x.com/m1ksa444/status/2129181531339964520 并入本条，不另开条目：先用 Fable 5.2 做出完整海滨赛车（含物理和圈数），再用 Tripo 出 5 辆车，最后才替换资产。原则是「先把游戏做完，再换模型」，这样对比里只有车在变。</li>
+<li>MCP 仓库按整理写为 https://github.com/ahujasid/mcp-for-blender （原 blender-mcp）。整理未给出安装命令，以仓库 README 的安装命令为准，这里不编造。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-05（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

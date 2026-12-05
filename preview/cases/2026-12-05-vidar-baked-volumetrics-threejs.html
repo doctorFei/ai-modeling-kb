@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>把室内灯光烘进体积纹理，Three.js 里的雾不再实时算灯 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>把室内灯光烘进体积纹理，Three.js 里的雾不再实时算灯</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-12-05 发布</p>
+      <h1>把室内灯光烘进体积纹理，Three.js 里的雾不再实时算灯</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://x.com/vidar_0208/status/2129139272376570092">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">把 David Matos 的 Baked Volumetrics（Unity 内置管线，MIT）移植到 three.js r170：这是一张给雾用的 lightmap。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/vidar_0208/status/2129139272376570092" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/vidar_0208/status/2129139272376570092">原帖</a></li>
+<li><strong>作者：</strong> Vidar（@vidar_0208）</li>
+<li><strong>发布日期：</strong> 整理未给出确切发布日，YAML published 使用收录日（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-12-05（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 建模帖助手「今晚的 3D 建模帖整理（2026-12-05）」第 3 条</li>
+<li><strong>适用场景：</strong> 灯不动的 VR / 手机室内、教堂、隧道和展厅。做建筑室内漫游时保住离线光照，又要在浏览器里跑得动。</li>
+<li><strong>标签：</strong> <code>Three.js</code> · <code>场景</code> · <code>工作流</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>他把 David Matos 的 Baked Volumetrics（Unity 内置管线，MIT）移植到 three.js r170：这是一张给雾用的 lightmap。四步做法、作者参数、代价与适用场景按整理原文抄录。整理未给出 three.js 移植仓库或着色器源码，下面不补写。</p>
+<pre><code class="language-text">做法：
+1. 给房间套一个盒子并切成小格子。
+2. 烘焙一次：每个格子累加各盏灯经阴影射线到达的光，再加一次地板和墙的反弹；RGB 存颜色，A 存雾密度。
+3. 运行时在半分辨率上沿视线步进，碰到深度缓冲就停，从这张 3D 纹理累加颜色和密度。
+4. 放大时选深度最接近全分辨率的那个低分辨率像素，再把雾叠到场景上。
+
+作者的参数：体积 72×36×60 格，约 8.5 cm 一格，RGBA float，密度恒定 0.16 / 米；浏览器 CPU 烘焙 15–17 秒（月光、一盏聚光、5 个彩色灯泡，加一次反弹）；运行时 64 步、每步 12 cm，在 960×540 上计算再升到 1920×1080。源码的半分辨率是线性累加，他的步长下会过曝或消失，改成了 Beer-Lambert；烘出的空气光偏暗，颜色乘了 6。
+
+代价：灯在运行时移动时，桌面受光会变，空气里的光锥还停在烘焙位置；8 cm 格子会糊掉锐利阴影；角色走进光束也不会裁切它。适合灯不动的 VR / 手机室内、教堂、隧道和展厅。
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>整理未给出确切发布日。文件名以及 YAML 的 <code>published</code>、<code>collected</code> 使用收录日 2026-12-05，不把收录日写成原帖发布时间。当晚整理覆盖上海时间约 12 月 4 日 20:57 至 12 月 5 日 20:55。</li>
+<li>整理未给出 three.js 移植仓库或着色器源码。这里不编造仓库链接，也不补写着色器代码。</li>
+<li>整理写：和昨天 Steven 把 Blender 光照烘成 light map 再拿到 Three.js 相乘是同一类思路，只是这次针对体积雾。这只是关联说明。整理没有给出对应案例 slug，这里不编造。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-05（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
