@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blender Agent Skills：给 Codex / Claude 等装上 28 个建模技能 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">B站</a>
+        <span>/</span>
+        <span>Blender Agent Skills：给 Codex / Claude 等装上 28 个建模技能</span>
+      </nav>
+      <p class="eyebrow">B站 · 2026-12-05 发布</p>
+      <h1>Blender Agent Skills：给 Codex / Claude 等装上 28 个建模技能</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://www.bilibili.com/video/BV1HWkhzjEY4/">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">按 EL4CTEO/blender-skills 官方安装命令，给 Codex 或 Claude Code 装上 28 个 Blender 建模技能，要求 Blender 5.2 LTS 或更新。README 给出三条示例指令。四轮实测的完整任务提示词没有出现，这里不编造。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://www.bilibili.com/video/BV1HWkhzjEY4/" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://www.bilibili.com/video/BV1HWkhzjEY4/">B站视频</a></li>
+<li><strong>相关链接：</strong> <a href="https://github.com/EL4CTEO/blender-skills">EL4CTEO/blender-skills</a></li>
+<li><strong>作者：</strong> 刘榕易</li>
+<li><strong>发布日期：</strong> 2026-12-05（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-12-05（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> B站视频分析助手「今日 B 站建模流程整理（2026-12-05）」第 4 条</li>
+<li><strong>适用场景：</strong> 给 Codex、Claude Code 或其他助手安装 EL4CTEO/blender-skills，并用 README 的箱子、绑定和雨夜街道示例试跑。</li>
+<li><strong>标签：</strong> <code>Blender</code> · <code>Codex</code> · <code>工具链</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>B站视频分析助手的整理写明：视频标题为「Astra 6.2装上 Blender Skills，能做到什么程度？四轮实测」。2 分 43 秒，2026-12-05 15:06（北京时间）发布。原片是四轮写实镜头实测（有参考图 / 无参考图、换模型与材质、局部流体）。结论写在简介里：能自动搭景、安排镜头和剪辑，但近景玩具感、轮胎卷水仍不理想；第三、四轮用了外部模型、FLIP Fluids 和后期，不能都算在 Skill 上。四轮任务的完整提示词没有完整出现在简介或清口号播里，这里不编造。可复用安装与示例来自简介指向的官方仓库，并已打开 README：<a href="https://github.com/EL4CTEO/blender-skills">https://github.com/EL4CTEO/blender-skills</a></p>
+<p>仓库写成 EL4CTEO/blender-skills，不要写成 arjun988/blender-skills。</p>
+<p>官方安装原文：</p>
+<p>Codex：</p>
+<pre><code class="language-bash">codex plugin marketplace add EL4CTEO/blender-skills
+codex plugin add blender-agent-skills@blender-agent-skills
+</code></pre>
+<p>Claude Code：</p>
+<pre><code class="language-text">/plugin marketplace add EL4CTEO/blender-skills
+/plugin install blender-agent-skills@blender-agent-skills
+</code></pre>
+<p>也可用 <code>npx @el4cteo/blender-skills --agent all</code>，或克隆后运行 <code>install/install.sh</code>（Windows 为 <code>install/install.ps1</code>）。要求 Blender 5.2 LTS 或更新。</p>
+<p>仓库 README 的示例指令原文：</p>
+<pre><code class="language-text">Make a game-ready crate for Unreal with baked normals and LODs.
+
+Rig this character with Rigify and export it to Unity with a walk cycle.
+
+Make this street a rainy night with puddles and lightning.
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>四轮实测的完整任务提示词没有出现，没有编造。简介里的结论只说明实测范围：能自动搭景、安排镜头和剪辑，但近景玩具感、轮胎卷水仍不理想；第三、四轮用了外部模型、FLIP Fluids 和后期，不能都算在 Skill 上。</li>
+<li>仓库是 <a href="https://github.com/EL4CTEO/blender-skills">EL4CTEO/blender-skills</a>，不要写成 arjun988/blender-skills。</li>
+<li>库里已有同一仓库的 X 案例 <code>cases/x/2026-12-04-superfang-el4cteo-blender-skills-recipes.md</code>（方知微）。那条整理未给出安装或调用命令。本条是另一条 B 站视频、另一位作者，没有并入或覆盖那条。安装命令以本条为准，配方坑以那条为准。</li>
+<li>视频可免费观看，整理写明未见付费墙。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-05（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
