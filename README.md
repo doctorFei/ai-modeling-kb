@@ -26,13 +26,31 @@
   预览阅读页：[`preview/guides/ue5-pbl-workflow/index.html`](preview/guides/ue5-pbl-workflow/index.html)。在线：<https://doctorfei.github.io/ai-modeling-kb/guides/ue5-pbl-workflow/>  
   本指南根据 Arthur Tasquin 的官方 YouTube 两集教程整理，说明什么是 Physically Based Lighting（PBL，基于物理的照明），以及如何在 Unreal Engine 5 里把它落到项目中。
 
-## 目录（首批 100 条）
+## 目录（首批 106 条）
 
 收录日期以 Asia/Shanghai 为准。下面每条都带标题、来源、日期和一句话要点。
 
 
-### X（原 Twitter）（64）
+### X（原 Twitter）（70）
 
+- [Hy3D 3.6 出 200 万面机甲，Blender 只负责看图和打光](cases/x/2026-12-05-rewind-hy3d-mech-blender-lookdev.md)  
+  来源：rewind（@rewind02） · [原帖](https://x.com/rewind02/status/2128850990262579298) · 2026-12-05（Asia/Shanghai）  
+  让 Hy3D 3.6 承担重几何，Blender 只管造型呈现；200 万面时面罩和胸甲特写仍撑得住细节，更适合概念展示和 lookdev。
+- [Tripo 出带动画模型，再在 Blender 里正交渲成 8 向像素精灵](cases/x/2026-12-05-crazycloudcc-tripo-blender-8dir-pixel.md)  
+  来源：Alex（@crazycloudcc） · [原帖](https://x.com/crazycloudcc/status/2129150724198289645) · 2026-12-05（Asia/Shanghai）  
+  Tripo 尽量用 T 姿或 A 姿出模并套 Walk / Run，Blender 把相机和灯光固定在世界空间，正交渲 8 向序列帧再缩成像素精灵。
+- [一段可直接复制的 WebGL2 提示词，零依赖做出可交互 3D 磁带机](cases/x/2026-12-05-achow-webgl2-cassette-player-prompt.md)  
+  来源：阿Chow（@aChow_hz） · [原帖](https://x.com/aChow_hz/status/2129179013642088714) · 2026-12-05（Asia/Shanghai）  
+  用原生 WebGL2 和手写 GLSL ES 3.00 写一个单文件、零依赖的可交互 3D 磁带随身听，提示词覆盖硬性约束、物体设计、渲染和交互。
+- [把 Selene-07 拆成 107 个零件，做成 10 个阶段的装配动画](cases/x/2026-12-05-lummox-selene07-assembly-animation.md)  
+  来源：Lummox（@Lummox_eth） · [原帖](https://x.com/Lummox_eth/status/2129176711413518361) · 2026-12-05（Asia/Shanghai）  
+  把月球机器人 Selene-07 拆成 107 个真实零件、10 个装配阶段，自下而上装配，并让脚本画面和落座帧对齐，当作给 Codex / Fable 的分镜简报。
+- [把室内灯光烘进体积纹理，Three.js 里的雾不再实时算灯](cases/x/2026-12-05-vidar-baked-volumetrics-threejs.md)  
+  来源：Vidar（@vidar_0208） · [原帖](https://x.com/vidar_0208/status/2129139272376570092) · 2026-12-05（Asia/Shanghai）  
+  把 David Matos 的 Baked Volumetrics（Unity 内置管线，MIT）移植到 three.js r170：这是一张给雾用的 lightmap。
+- [用 Claude 在 Blender 里从空场景做到可导出模型](cases/x/2026-12-05-m1ksa-claude-blender-full-course.md)  
+  来源：m1ksa（@m1ksa444） · [原帖](https://x.com/m1ksa444/status/2129172769057185901) · 2026-12-05（Asia/Shanghai）  
+  Claude 不会一次性「生成模型」，而是一步步操作 Blender、自己渲图、再改错；它对能用渲染或测量验收的硬表面（道具、载具、建筑）更快，脸、手、头发要多轮人工把关。
 - [Blender MCP + Three.js「Pop-up Atlas」提示词要点](cases/x/2026-12-04-trentlog-popup-atlas-blender-threejs.md)  
   来源：Trent Log（@thetrentlog） · [原帖](https://x.com/thetrentlog/status/2128506023648661950) · 2026-12-04（Asia/Shanghai）  
   做浏览器 3D 漫游玩具 Pop-up Atlas，用 Blender MCP 做铰链地块并导出 glTF；整理只给出提示词原文要点，作者说这套在 M1 Air 上本地跑过。
@@ -385,3 +403,4 @@ ai-modeling-kb/
 - B站视频分析助手「今日 B 站建模流程整理（2026-12-04）」收了 3 条。第 1 条（Kyrie的AI实验室 / [BV13tkpzrEV8](https://www.bilibili.com/video/BV13tkpzrEV8/)）原片是成片与制作片段展示，未见官方字幕，也没有逐步操作口播；可复用方法来自官方简介指向的开源仓库 [city-sandbox](https://github.com/Kyrie11123/city-sandbox)。没有编造 SKILL.md 全文、整理未抄出的提示词，或 Blender MCP 的具体安装步骤。第 2 条（AI指挥官Felix / [BV1EekHzmEaT](https://www.bilibili.com/video/BV1EekHzmEaT/)）官方简介为空，未见完整口播步骤；体积以仓库文档 1.7–1.8 MB 原生 / 约 0.8 MB WASM 为准，没有沿用片中「约 1MB」作为精确数字。同日相关短片 [不用打开 Blender，AI 也能建模开孔](https://www.bilibili.com/video/BV1HMk1zXE1y/) 方法重复，只在来源信息里提及，没有另建条目。整理只提到仓库还提供 Agent Skill（SKILL.md）、AGENTS.md 和 forma spec，没有编造这些文件的正文；此前 X 备查里的 Forma 提及不算已收录。第 3 条（eddieliugd / [BV13bk1zuEa8](https://www.bilibili.com/video/BV13bk1zuEa8/)）原片是四版成片对比，片中没有逐步操作；发送前需把 `{{FOLDER}}` 换成空输出目录；各次 harness 分别是 MiniMax M4（OpenCode）、Opus 5.5（Claude Code）、Gemini 4 Neon（Antigravity）、GPT-6.2 Astra（Codex）。没有与已有霍格沃茨案例合并或覆盖，也没有编造试玩页面以外的结果对比。其余多为效果展示、广告，或提示词在片中看不清，没有编条目凑数。
 - X 建模帖助手「今晚的 3D 建模帖整理（2026-12-04）」十条全部收录（第 6 条蛋糕扫描版与动画对照版两帖合并为一条）。整理未给出确切发布日，文件名与 YAML published/collected 一律用收录日 2026-12-04。第 1 条（AdiiX）只抄安装命令和「提示词原文要点」，没有补写完整 PROMPT；其中 blender-skills 是 [arjun988/blender-skills](https://github.com/arjun988/blender-skills)，不要和第 2 条的 EL4CTEO/blender-skills 搞混。第 2 条（方知微）仓库是 [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)，整理未给出安装或调用命令，没有补写；长文只作相关链接。第 3 条（ileri）六步与已写出的数值按整理抄录，没有编造规则文件正文或未给出的脚本。第 4 条（Weytant）着色器 4.2 及以上，可商用，不要再分发着色器本身；没有编造下载链接或未写出的节点参数。第 5 条（ナギ｜海外AIウォッチ）工序写成了带编号的 Python 脚本，但脚本正文未抄出，没有补写；代码 MIT，模型和贴图 CC BY-NC 4.0。第 6 条（Semichenko）蛋糕 7 步按流程原文抄录，动画对照版只有流程概述，没有补写全文 PROMPT。第 7 条（ReignSwords 整理 FiniYang）图标图集提示词与 `depthNorm = clamp(1.0 - exp(-vDepth * 2.55), 0.0, 1.0)` 按整理逐字抄录，没有编造其余 7 行着色器代码；FiniYang 原帖不另建条。第 8 条（WY）没有编造未写出的提示词。第 9 条（老金）提示词代码块按整理逐字抄录，回复只作相关链接；整理指出「镜像湖面」被前山挡住，只露出一角。第 10 条（Trent Log）只抄「提示词原文要点」，没有补写完整 PROMPT。
 - B站视频分析助手「今日 B 站建模流程整理（2026-12-05）」收了 5 条。第 1 条（杰德哥Jed / [BV1UdkWz3EQy](https://www.bilibili.com/video/BV1UdkWz3EQy/)）四句提示词按片中对话框逐字抄录；官方单独发布的 Codex Skill 当时未找到，没有补写安装步骤，用的是 MCP 加载的 Blender 官方自带提示词；画面边角的会员充值提示没有写成付费墙。第 2 条（Happy佬 / [BV1oxk4ztE7g](https://www.bilibili.com/video/BV1oxk4ztE7g/)）未抄到修复后的完整插件源码（代码在手机截图里部分被裁切），只保留能看清的首条提示词和步骤；成品面板多出的滑动折痕和按 X/Y/Z 顶点对齐是模型额外加的，不在首条提示词里；DeepSeek 说明按「原文大意」转述，没有加引号扩写。第 3 条（不吃苹果的赫萝 / [BV1cukezWExU](https://www.bilibili.com/video/BV1cukezWExU/)）安装命令与 SKILL 调用按整理代码块逐字抄录；原片 brief 未出现，没有补写。第 4 条（刘榕易 / [BV1HWkhzjEY4](https://www.bilibili.com/video/BV1HWkhzjEY4/)）未抄到四轮实测完整提示词；仓库是 [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)，不要写成 arjun988；库中已有同仓库的 X 案例（方知微，[配方坑](cases/x/2026-12-04-superfang-el4cteo-blender-skills-recipes.md)），安装命令以本条为准、配方坑以那条为准，没有合并或覆盖。第 5 条（赛博雪豹 / [BV1WskWzYErf](https://www.bilibili.com/video/BV1WskWzYErf/)）是当天整理对昨天漏检的补录，简介原文逐字抄录，没有当成普通文生视频提示词，也没有引入整理未写的生成式工具。
+- X 建模帖助手「今晚的 3D 建模帖整理」2026-12-05 晚间收了第 1、2、3、5、6、7 条。第 4 条（Rayward，[goodspeed2011/step-to-glb](https://github.com/goodspeed2011/step-to-glb)）只有一句 `convert this .stp to glb`、仓库和丢面警告，整理未给出安装或调用命令，没有收录。第 8 条（黑箱之外）明确不是开箱即用管线，只是 13 个开源工具的工序地图，没有收录。备查 Forma 已有 B 站条目，不另开 X 条。m1ksa 的完整 CLAUDE.md 模板在长文配图里，没有补写。Alex 的完整 `render_8dir.py`、`pixelize.py` 和给 Tripo / 改脚本用的提示词在长文配图里，没有补写。Vidar 的 three.js 移植未给出仓库或着色器源码，没有补写。Lummox 没有完整 Fable 提示词，只保留分镜要点，没有编造完整 PROMPT。

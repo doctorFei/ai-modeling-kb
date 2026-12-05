@@ -1,5 +1,122 @@
 [
   {
+    "slug": "2026-12-05-rewind-hy3d-mech-blender-lookdev",
+    "title": "Hy3D 3.6 出 200 万面机甲，Blender 只负责看图和打光",
+    "group": "x",
+    "author": "rewind（@rewind02）",
+    "source_url": "https://x.com/rewind02/status/2128850990262579298",
+    "published": "2026-12-05",
+    "collected": "2026-12-05",
+    "summary": "让 Hy3D 3.6 承担重几何，Blender 只管造型呈现；200 万面时面罩和胸甲特写仍撑得住细节，更适合概念展示和 lookdev。",
+    "tags": [
+      "Blender",
+      "角色",
+      "工作流"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-05-rewind-hy3d-mech-blender-lookdev.md"
+  },
+  {
+    "slug": "2026-12-05-crazycloudcc-tripo-blender-8dir-pixel",
+    "title": "Tripo 出带动画模型，再在 Blender 里正交渲成 8 向像素精灵",
+    "group": "x",
+    "author": "Alex（@crazycloudcc）",
+    "source_url": "https://x.com/crazycloudcc/status/2129150724198289645",
+    "published": "2026-12-05",
+    "collected": "2026-12-05",
+    "summary": "Tripo 尽量用 T 姿或 A 姿出模并套 Walk / Run，Blender 把相机和灯光固定在世界空间，正交渲 8 向序列帧再缩成像素精灵。",
+    "tags": [
+      "Tripo",
+      "Blender",
+      "角色",
+      "工作流"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-05-crazycloudcc-tripo-blender-8dir-pixel.md"
+  },
+  {
+    "slug": "2026-12-05-achow-webgl2-cassette-player-prompt",
+    "title": "一段可直接复制的 WebGL2 提示词，零依赖做出可交互 3D 磁带机",
+    "group": "x",
+    "author": "阿Chow（@aChow_hz）",
+    "source_url": "https://x.com/aChow_hz/status/2129179013642088714",
+    "published": "2026-12-05",
+    "collected": "2026-12-05",
+    "summary": "用原生 WebGL2 和手写 GLSL ES 3.00 写一个单文件、零依赖的可交互 3D 磁带随身听，提示词覆盖硬性约束、物体设计、渲染和交互。",
+    "tags": [
+      "提示词",
+      "场景",
+      "工作流"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-05-achow-webgl2-cassette-player-prompt.md"
+  },
+  {
+    "slug": "2026-12-05-lummox-selene07-assembly-animation",
+    "title": "把 Selene-07 拆成 107 个零件，做成 10 个阶段的装配动画",
+    "group": "x",
+    "author": "Lummox（@Lummox_eth）",
+    "source_url": "https://x.com/Lummox_eth/status/2129176711413518361",
+    "published": "2026-12-05",
+    "collected": "2026-12-05",
+    "summary": "把月球机器人 Selene-07 拆成 107 个真实零件、10 个装配阶段，自下而上装配，并让脚本画面和落座帧对齐，当作给 Codex / Fable 的分镜简报。",
+    "tags": [
+      "Blender",
+      "工作流",
+      "提示词"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-05-lummox-selene07-assembly-animation.md"
+  },
+  {
+    "slug": "2026-12-05-vidar-baked-volumetrics-threejs",
+    "title": "把室内灯光烘进体积纹理，Three.js 里的雾不再实时算灯",
+    "group": "x",
+    "author": "Vidar（@vidar_0208）",
+    "source_url": "https://x.com/vidar_0208/status/2129139272376570092",
+    "published": "2026-12-05",
+    "collected": "2026-12-05",
+    "summary": "把 David Matos 的 Baked Volumetrics（Unity 内置管线，MIT）移植到 three.js r170：这是一张给雾用的 lightmap。",
+    "tags": [
+      "Three.js",
+      "场景",
+      "工作流"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-05-vidar-baked-volumetrics-threejs.md"
+  },
+  {
+    "slug": "2026-12-05-m1ksa-claude-blender-full-course",
+    "title": "用 Claude 在 Blender 里从空场景做到可导出模型",
+    "group": "x",
+    "author": "m1ksa（@m1ksa444）",
+    "source_url": "https://x.com/m1ksa444/status/2129172769057185901",
+    "published": "2026-12-05",
+    "collected": "2026-12-05",
+    "summary": "Claude 不会一次性「生成模型」，而是一步步操作 Blender、自己渲图、再改错；它对能用渲染或测量验收的硬表面（道具、载具、建筑）更快，脸、手、头发要多轮人工把关。",
+    "tags": [
+      "Blender",
+      "Claude",
+      "提示词",
+      "工作流",
+      "验收"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/x/2026-12-05-m1ksa-claude-blender-full-course.md"
+  },
+  {
     "slug": "2026-12-04-trentlog-popup-atlas-blender-threejs",
     "title": "Blender MCP + Three.js「Pop-up Atlas」提示词要点",
     "group": "x",

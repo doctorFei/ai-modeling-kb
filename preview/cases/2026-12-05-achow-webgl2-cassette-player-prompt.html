@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一段可直接复制的 WebGL2 提示词，零依赖做出可交互 3D 磁带机 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">X（原 Twitter）</a>
+        <span>/</span>
+        <span>一段可直接复制的 WebGL2 提示词，零依赖做出可交互 3D 磁带机</span>
+      </nav>
+      <p class="eyebrow">X（原 Twitter） · 2026-12-05 发布</p>
+      <h1>一段可直接复制的 WebGL2 提示词，零依赖做出可交互 3D 磁带机</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://x.com/aChow_hz/status/2129179013642088714">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">用原生 WebGL2 和手写 GLSL ES 3.00 写一个单文件、零依赖的可交互 3D 磁带随身听，提示词覆盖硬性约束、物体设计、渲染和交互。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://x.com/aChow_hz/status/2129179013642088714" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://x.com/aChow_hz/status/2129179013642088714">原帖</a></li>
+<li><strong>作者：</strong> 阿Chow（@aChow_hz）</li>
+<li><strong>发布日期：</strong> 整理未给出确切发布日，YAML published 使用收录日（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-12-05（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> X 建模帖助手「今晚的 3D 建模帖整理（2026-12-05）」第 6 条</li>
+<li><strong>适用场景：</strong> 做 Three.js 或网页 3D 展示时，把程序化几何、PBR 材质分层和交互拾取写成提示词模板。</li>
+<li><strong>标签：</strong> <code>提示词</code> · <code>场景</code> · <code>工作流</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>这是完整提示词，可直接拿去让编程代理写一个单文件演示。提示词原文与整理逐字一致，没有增删或改写。</p>
+<pre><code class="language-text">做一个独立的 HTML 文件，用原生 WebGL2 和手写 GLSL ES 3.00 渲染一台可交互的 3D 磁带随身听。
+
+【硬性约束】只有一个 `.html` 文件，零依赖：不用 Three.js 或任何库，不加载任何外部图片、字体、模型、CDN。所有几何体在 JavaScript 里程序化生成，所有贴图和屏幕内容在着色器里程序化绘制。双击文件即可在最新版 Chrome 里运行，控制台不能有报错，在普通笔记本上保持 60fps。
+
+【物体设计】一台 1980 年代风格的便携磁带机，设计语言参考 Dieter Rams / Teenage Engineering。机身是带倒角的圆角矩形板状体，哑光奶白色塑料外壳，配一处橙色点缀色；正面半透明仓盖要看到两个卷轴、齿孔和两边不同的带厚；侧面一排实体按键（播放、停止、快进、倒带、弹出），顶部有带刻度的金属音量旋钮；正面单色点阵屏显示曲目编号、播放时间和跳动的电平条；丝印小字用 Canvas 2D 光栅化成纹理。
+
+【渲染】逐像素 PBR：塑料、拉丝金属、半透明仓盖要能分开；程序化摄影棚环境光，不用环境贴图文件；屏幕用 SDF 绘制，带轻微像素格栅和辉光；地面有接触阴影，背景是带细网格线的浅色设计稿风格。
+
+【交互】拖拽旋转、滚轮缩放，带惯性和阻尼，松手后缓慢回正；射线拾取按键和下沉动画，音量旋钮可拖转；播放时卷轴转速随带厚变化，快进/倒带加速，弹出时仓盖带阻尼打开。用 Web Audio API 合成按键咔哒声，并播放《茉莉花》，带轻微磁带底噪和抖晃。
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>整理未给出确切发布日。文件名以及 YAML 的 <code>published</code>、<code>collected</code> 使用收录日 2026-12-05，不把收录日写成原帖发布时间。当晚整理覆盖上海时间约 12 月 4 日 20:57 至 12 月 5 日 20:55。</li>
+<li>提示词代码块与整理逐字一致，没有增删或改写。约束写明不用 Three.js；整理把它当作网页 3D 展示的提示词模板，不是 Three.js 工程步骤。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-05（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
