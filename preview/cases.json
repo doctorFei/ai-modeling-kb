@@ -1782,6 +1782,44 @@
     "markdown": "cases/xiaohongshu/2026-11-28-qinglong-blender-pentagram.md"
   },
   {
+    "slug": "2026-12-05-liurongyi-el4cteo-blender-skills-install",
+    "title": "Blender Agent Skills：给 Codex / Claude 等装上 28 个建模技能",
+    "group": "bilibili",
+    "author": "刘榕易",
+    "source_url": "https://www.bilibili.com/video/BV1HWkhzjEY4/",
+    "published": "2026-12-05",
+    "collected": "2026-12-05",
+    "summary": "按 EL4CTEO/blender-skills 官方安装命令，给 Codex 或 Claude Code 装上 28 个 Blender 建模技能，要求 Blender 5.2 LTS 或更新。README 给出三条示例指令。四轮实测的完整任务提示词没有出现，这里不编造。",
+    "tags": [
+      "Blender",
+      "Codex",
+      "工具链"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/bilibili/2026-12-05-liurongyi-el4cteo-blender-skills-install.md"
+  },
+  {
+    "slug": "2026-12-05-holoiallo-omni3d-studio-skill",
+    "title": "Omni3D Studio：一个 Skill 接入 18 套三维引擎（开源仓库）",
+    "group": "bilibili",
+    "author": "不吃苹果的赫萝",
+    "source_url": "https://www.bilibili.com/video/BV1cukezWExU/",
+    "published": "2026-12-05",
+    "collected": "2026-12-05",
+    "summary": "Omni3D Studio 不是视频生成模型，而是用 Skill 驱动真实 3D 管线，接入 Blender、Houdini、UE5、Godot 4、After Effects 等。安装命令按官方 README 抄录，规划任务调用 o3d route 并带 enrich 与 tier。原片那句具体 brief 没有出现，这里不补写。",
+    "tags": [
+      "Blender",
+      "工具链",
+      "提示词"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/bilibili/2026-12-05-holoiallo-omni3d-studio-skill.md"
+  },
+  {
     "slug": "2026-12-04-felix-forma-headless-3d-engine",
     "title": "Forma：不到 1MB 的无头 3D 建模引擎（开源）",
     "group": "bilibili",
@@ -1801,6 +1839,26 @@
     "markdown": "cases/bilibili/2026-12-04-felix-forma-headless-3d-engine.md"
   },
   {
+    "slug": "2026-12-04-saiboxuebao-minimax-m4-dimension-reduction",
+    "title": "MiniMax M4 一轮出程序化短片《降维》",
+    "group": "bilibili",
+    "author": "赛博雪豹",
+    "source_url": "https://www.bilibili.com/video/BV1WskWzYErf/",
+    "published": "2026-12-04",
+    "collected": "2026-12-05",
+    "summary": "用 Blender（Cycles）、three.js 和 Python 做约 90 秒的程序化短片《降维》，从四维超立方体降到零维，不引入其他生成式工具。方法是官方简介原文，不是文生视频提示词。",
+    "tags": [
+      "Blender",
+      "Three.js",
+      "程序化",
+      "提示词"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/bilibili/2026-12-04-saiboxuebao-minimax-m4-dimension-reduction.md"
+  },
+  {
     "slug": "2026-12-04-eddieliugd-threejs-light-park-prompt",
     "title": "【附 prompt】同题做轻量夜间游乐园（Three.js）",
     "group": "bilibili",
@@ -1818,6 +1876,26 @@
     "images": [],
     "video": "",
     "markdown": "cases/bilibili/2026-12-04-eddieliugd-threejs-light-park-prompt.md"
+  },
+  {
+    "slug": "2026-12-04-jed-codex-blender-product-promo",
+    "title": "一张产品图到 3D 宣传片：Codex + Blender（附 4 句提示词）",
+    "group": "bilibili",
+    "author": "杰德哥Jed",
+    "source_url": "https://www.bilibili.com/video/BV1UdkWz3EQy/",
+    "published": "2026-12-04",
+    "collected": "2026-12-05",
+    "summary": "先在指定文件夹装上 Blender 5.3.0 Windows x64 便携版并配置 Blender Lab 官方 MCP，再把一张哑黑双把面盆龙头产品图和四句提示词发给 Codex，完成建模、短测试片和改运镜。官方单独发布的 Codex Skill 当时未找到，用的是 MCP 加载的官方自带提示词。",
+    "tags": [
+      "Codex",
+      "Blender",
+      "MCP",
+      "提示词"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/bilibili/2026-12-04-jed-codex-blender-product-promo.md"
   },
   {
     "slug": "2026-12-04-kyrie-city-sandbox-blender-mcp",
@@ -1840,6 +1918,25 @@
     "images": [],
     "video": "",
     "markdown": "cases/bilibili/2026-12-04-kyrie-city-sandbox-blender-mcp.md"
+  },
+  {
+    "slug": "2026-12-04-happylao-deepseek-blender-crease-addon",
+    "title": "用 DeepSeek 写 Blender「边线折痕」插件",
+    "group": "bilibili",
+    "author": "Happy佬",
+    "source_url": "https://www.bilibili.com/video/BV1oxk4ztE7g/",
+    "published": "2026-12-04",
+    "collected": "2026-12-05",
+    "summary": "用一条完整提示词让 DeepSeek 写 Blender 插件，把选中边线折痕设为 0.3、0.5、0.8、0，或清除该物体全部折痕。较新版本会因折痕 API 变化报错。修复后的完整源码在手机截图里被裁切，这里不补写。",
+    "tags": [
+      "Blender",
+      "DeepSeek",
+      "提示词"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/bilibili/2026-12-04-happylao-deepseek-blender-crease-addon.md"
   },
   {
     "slug": "2026-12-03-vulcan-energia-agent-metallic-id-mask",

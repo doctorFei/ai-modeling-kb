@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Omni3D Studio：一个 Skill 接入 18 套三维引擎（开源仓库） · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">B站</a>
+        <span>/</span>
+        <span>Omni3D Studio：一个 Skill 接入 18 套三维引擎（开源仓库）</span>
+      </nav>
+      <p class="eyebrow">B站 · 2026-12-05 发布</p>
+      <h1>Omni3D Studio：一个 Skill 接入 18 套三维引擎（开源仓库）</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://www.bilibili.com/video/BV1cukezWExU/">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">Omni3D Studio 不是视频生成模型，而是用 Skill 驱动真实 3D 管线，接入 Blender、Houdini、UE5、Godot 4、After Effects 等。安装命令按官方 README 抄录，规划任务调用 o3d route 并带 enrich 与 tier。原片那句具体 brief 没有出现，这里不补写。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://www.bilibili.com/video/BV1cukezWExU/" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://www.bilibili.com/video/BV1cukezWExU/">B站视频</a></li>
+<li><strong>相关链接：</strong> <a href="https://github.com/holoiallo/omni3d-studio">omni3d-studio（MIT）</a></li>
+<li><strong>作者：</strong> 不吃苹果的赫萝</li>
+<li><strong>发布日期：</strong> 2026-12-05（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-12-05（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> B站视频分析助手「今日 B 站建模流程整理（2026-12-05）」第 3 条</li>
+<li><strong>适用场景：</strong> 在 Windows 或跨平台按官方命令安装 holoiallo/omni3d-studio，再用 o3d route 把一句 brief 交给已接入的三维引擎。</li>
+<li><strong>标签：</strong> <code>Blender</code> · <code>工具链</code> · <code>提示词</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。omni3d-studio 仓库为 MIT 许可。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>B站视频分析助手的整理写明：视频标题为「一句话生成3D视频的上限在哪？一个skill接入18套软件引擎！」。43 秒，2026-12-05 17:41（北京时间）发布。原片本身是夜雨公路跑车的成片展示，画面没有打出那句「一句话」的原文，也未见官方字幕。可复用方法来自简介和 UP 主本人评论指向的 MIT 仓库，并已打开仓库 README 与 SKILL 说明。原片那句具体 brief 没有出现在简介、评论或画面里，这里不补写。</p>
+<p>仓库：<a href="https://github.com/holoiallo/omni3d-studio">https://github.com/holoiallo/omni3d-studio</a></p>
+<p>官方 README 写明：这不是视频生成模型，而是用 Skill 驱动真实 3D 管线；接入 Blender、Houdini、UE5、Godot 4、After Effects，以及 Project Chrono、Genesis、MuJoCo、Hunyuan3D-2mini、Build123d 等。Windows 安装原文如下。</p>
+<p>PowerShell 一键向导：</p>
+<pre><code class="language-powershell">irm https://raw.githubusercontent.com/holoiallo/omni3d-studio/main/scripts/install-windows.ps1 | iex
+</code></pre>
+<p>克隆后静默安装：</p>
+<pre><code class="language-powershell">git clone https://github.com/holoiallo/omni3d-studio.git
+cd omni3d-studio
+.\scripts\install-windows.ps1 -NonInteractive -Profile standard -Software &quot;core&quot; -Assets &quot;studio-hdri,pbr-essentials&quot;
+</code></pre>
+<p>跨平台手动安装：</p>
+<pre><code class="language-bash">git clone https://github.com/holoiallo/omni3d-studio.git
+cd omni3d-studio
+python -X utf8 -m o3d setup --profile standard --add-to-path
+python -X utf8 install.py --target all --detected-only
+o3d doctor --smoke --json
+</code></pre>
+<p>SKILL 说明里，规划任务的调用是 <code>o3d route "&lt;user brief&gt;" --enrich --tier &lt;lite|pro|ultra&gt;</code>，也可注册到 Codex、Claude Code、Cursor、Antigravity、WorkBuddy 等。</p>
+<h2>备注</h2>
+<ul>
+<li>安装命令与整理中的代码块逐字一致。</li>
+<li>原片那句具体 brief 没有出现，没有补写。调用式里的 <code>&lt;user brief&gt;</code> 只是 SKILL 说明中的占位符。</li>
+<li>与已收录的 city-sandbox 案例同类，都是用 Skill 接入本机三维流程，但是另一条视频、另一个仓库，没有合并。</li>
+<li>视频可免费观看，整理写明未见付费墙。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-05（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
