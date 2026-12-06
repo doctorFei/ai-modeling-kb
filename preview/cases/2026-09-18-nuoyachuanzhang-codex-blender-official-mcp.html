@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>用 Codex 和官方 Blender MCP 改当前工程，并做出网页小游戏与追逐预演 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">知乎</a>
+        <span>/</span>
+        <span>用 Codex 和官方 Blender MCP 改当前工程，并做出网页小游戏与追逐预演</span>
+      </nav>
+      <p class="eyebrow">知乎 · 2026-09-18 发布</p>
+      <h1>用 Codex 和官方 Blender MCP 改当前工程，并做出网页小游戏与追逐预演</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://zhuanlan.zhihu.com/p/2084209805825258212">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">Codex + GPT-6 Astra 用官方 MCP 插件 1.0.3 连上本机 Blender 5.2.1 LTS，在脚本直跑、看屏幕点界面和 MCP 接当前工程里选通路，再按整理已写清的请求做测试场景、GLB 网页小游戏和 15 秒追逐预演。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://zhuanlan.zhihu.com/p/2084209805825258212" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://zhuanlan.zhihu.com/p/2084209805825258212">知乎专栏原文</a></li>
+<li><strong>作者：</strong> 诺鸭船长</li>
+<li><strong>发布日期：</strong> 2026-09-18（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-12-06（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> 知乎助手「2026-12-06 每日整理」第 1 条</li>
+<li><strong>适用场景：</strong> 已打开的 Blender 工程要反复改时接官方 MCP；想先出东西可以先从脚本开始。也可把导出的 GLB 做成无需登录的网页探索小游戏，或先做 15 秒追逐预演，再按整理里的写法交给视频模型重做场景和运镜。</li>
+<li><strong>标签：</strong> <code>Blender</code> · <code>Blender MCP</code> · <code>Codex</code> · <code>GPT-6 Astra</code> · <code>提示词</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>知乎助手 2026-12-06 的每日整理写出了三种通路、MCP 步骤和安全注意。官方插件的完整安装包步骤整理未逐步写出，下面不补写，已抄步骤以官方说明为准。餐厅参考图那一次的原始建模提示词文中没有完整给出，下面不补写。可改写的请求按整理已写清的字句抄出，不扩成整理里没有的完整提示词。</p>
+<p>环境：Codex + GPT-6 Astra，本机 Blender 5.2.1 LTS，官方 MCP 插件 1.0.3（要求 Blender 5.1+）。</p>
+<p>三种通路：脚本直跑、看屏幕点界面、MCP 接当前工程。想先出东西可以从脚本开始，要反复改打开的工程再接 MCP。</p>
+<p>MCP 步骤：启用插件，点 Start MCP Bridge Server，确认 “Server is running”，本机 <code>127.0.0.1:9876</code>，只允许本机访问。作者这次没勾 Auto Start，下次要手动开桥。</p>
+<p>安全注意：先保存工程副本，不用时关掉服务，不要为了排错关闭全部安全选项。</p>
+<p>下面这些是整理已经写清、可直接改写的请求。除「不要覆盖我正在编辑的工程」外，整理没有另给整段提示词，这里不扩写。</p>
+<pre><code class="language-text">检查安装并建临时测试场景、「不要覆盖我正在编辑的工程」
+按官方项目配 MCP，读出当前对象和相机，并说明下次如何启动
+把导出的 GLB 做成无需登录的网页探索小游戏，先定故事再做点击角色、检查物件、记录线索，保留自由观察，交付可编辑工程、网页源码和可部署目录并实际打开检查
+15 秒追逐预演（吉普车逃跑、恐龙追赶、越过峡谷断桥），车、恐龙、桥分别可编辑，先给关键帧确认空间再出完整预演
+</code></pre>
+<p>给视频模型的写法：</p>
+<pre><code class="language-text">保留彩色角色外形，灰白模型只参考空间关系和故事顺序，场景、造型、运镜全部重做
+</code></pre>
+<h2>备注</h2>
+<ul>
+<li>整理标明这篇是此前未推过的 9 月免费全文。原文标题是「上帝之手Blender丨从入门到榨干」。</li>
+<li>官方 MCP 插件的完整安装包步骤整理未逐步写出，上面只保留已抄的启用和开桥步骤，没有补写，以官方说明为准。</li>
+<li>餐厅参考图那一次的原始建模提示词文中没有完整给出，没有补写。</li>
+<li>边界：MCP 不会自动提高美术质量；图片没画出的背面要补建，不能精确还原；复杂动画仍要骨骼；白模只适合排空间和路线，不能要求视频模型逐动作照做。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-06（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

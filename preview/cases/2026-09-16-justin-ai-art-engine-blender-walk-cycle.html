@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>用 AI Art Engine 复现 GPT Astra 的「看屏幕 + 操作 Blender」效果 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">知乎</a>
+        <span>/</span>
+        <span>用 AI Art Engine 复现 GPT Astra 的「看屏幕 + 操作 Blender」效果</span>
+      </nav>
+      <p class="eyebrow">知乎 · 2026-09-16 发布</p>
+      <h1>用 AI Art Engine 复现 GPT Astra 的「看屏幕 + 操作 Blender」效果</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://zhuanlan.zhihu.com/p/2083641474235815227">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">开源桌面应用 AI Art Engine（Justin-sky/ai-art-engine，6.3.0+）接 Blender，从文生 3D 和三视图走到 humanoid 骨骼，再把走路循环调成接触帧与过渡帧，并渲染 GIF 和 MP4。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://zhuanlan.zhihu.com/p/2083641474235815227" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://zhuanlan.zhihu.com/p/2083641474235815227">知乎专栏原文</a></li>
+<li><strong>作者：</strong> Justin</li>
+<li><strong>发布日期：</strong> 2026-09-16（Asia/Shanghai；整理给出的是编辑日）</li>
+<li><strong>收录日期：</strong> 2026-12-06（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> 知乎助手「2026-12-06 每日整理」第 2 条</li>
+<li><strong>适用场景：</strong> 在作者的开源桌面应用里，把三视图角色做成带骨骼的 Blender 模型，并把 GLB 的骨骼动画调成可预览的走路循环。贵的几何重建和蒙皮交给 Meshy 或 Tripo。</li>
+<li><strong>标签：</strong> <code>Blender</code> · <code>Blender MCP</code> · <code>角色</code> · <code>提示词</code> · <code>工作流</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>知乎助手 2026-12-06 的每日整理写出了插件选择、端口和下面几句可改写对话。整理未给出 AI Art Engine 的完整安装命令，下面不补写，以仓库 README 为准。三视图只保留整理写出的设定，不扩成完整提示词。</p>
+<p>环境：GitHub 上的开源桌面应用（<code>Justin-sky/ai-art-engine</code>，6.3.0+）。文章本身是免费全文，不是付费专栏。整套流程要装作者的应用，再加 DeepSeek 等文本模型 key，以及 Meshy/Tripo/Hyper3D 的图生 3D key，本地参考图还需要对象存储。</p>
+<p>Blender 插件二选一：社区 <code>ahujasid/blender-mcp</code> 的 <code>addon.py</code>，或官方 Blender Lab MCP，两者协议不兼容，要在设置里选对；默认 <code>localhost:9876</code>。Blender 必须开着且窗口不要最小化，否则截图会失败。建议先 Plan 再 Craft；safe mode 默认只允许 <code>bpy/bmesh/mathutils</code>。</p>
+<p>可直接改写的对话（引号内按整理逐字抄出）：</p>
+<pre><code class="language-text">文生 3D：一只 Q 版魔幻战士，卡通风格，带骨骼绑定
+</code></pre>
+<p>三视图设定（整理写出的设定，不是另编的完整提示词）：16 岁少女剑客，左正中侧右背，日系赛璐璐，纯白背景。</p>
+<pre><code class="language-text">@三视图 把这个角色转成 3D 模型，带骨骼绑定，rig 用 humanoid
+</code></pre>
+<p>在 Blender 里把 GLB 的骨骼动画调成走路循环。整理逐字抄出的那一句是：</p>
+<pre><code class="language-text">接触帧、过渡帧各做两个并镜像，做完截张视口图给我看
+</code></pre>
+<p>再渲染 GIF 和 MP4 预览。</p>
+<p>闭环顺序是 <code>get_scene_info</code> → <code>execute_blender_code</code> → <code>get_viewport_screenshot</code> → 再改 → <code>export_scene</code>。</p>
+<h2>备注</h2>
+<ul>
+<li>整理标明这篇是免费全文，不是付费专栏。原文标题是：用 AI Art Engine 复现 GPT Astra 的「看屏幕 + 操作 Blender」效果。</li>
+<li>整理给出的日期是编辑于 2026-09-16。YAML <code>published</code> 和上面的发布日期用这一天。</li>
+<li>仓库名是整理写明的 <code>Justin-sky/ai-art-engine</code>（6.3.0+）。整理未给出完整安装命令，也没有给出仓库 URL，上面不补写，以仓库 README 为准。整套流程要装作者开源桌面应用，并需要文本模型 key、Meshy/Tripo/Hyper3D 图生 3D key，本地参考图还需要对象存储。</li>
+<li>社区插件是整理写明的 <code>ahujasid/blender-mcp</code>。不要写成 arjun988，也不要写成 EL4CTEO。</li>
+<li>边界：贵的几何重建和蒙皮交给 Meshy/Tripo，本地模型做编排和精修；Blender 关掉则整组工具失败；Luma/Lux3D 不支持 rig。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-06（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
