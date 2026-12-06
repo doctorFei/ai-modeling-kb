@@ -170,6 +170,108 @@ def date_label(item: dict) -> str:
     return ""
 
 
+_FENCE = re.compile(r"```[^\n]*\n(.*?)```", re.S)
+_QUOTE = re.compile(r"(?:^|\n)((?:>[^\n]*(?:\n|$))+)")
+_INSTALL_LINE = re.compile(
+    r"^(?:git clone|npx |pip[0-9]? |npm |pnpm |yarn |uv |curl |codex mcp|codex plugin|/plugin )",
+    re.I,
+)
+_SUMMARY_PREFIXES = ("关键做法", "提示词原文要点")
+_IMAGE_MAGIC = (b"\xff\xd8", b"\x89PNG", b"GIF8", b"RIFF")
+_MIN_COVER_BYTES = 8 * 1024
+# A copied prompt or step block shorter than this is only a mention, not reusable body.
+_MIN_PROMPT_CHARS = 80
+
+
+def prompt_section(body: str) -> str:
+    """Return the reusable-prompt section, ignoring headings inside code fences."""
+    lines = body.splitlines()
+    start = None
+    for index, line in enumerate(lines):
+        if line.startswith("## 可复制的提示词或关键步骤"):
+            start = index + 1
+            break
+    if start is None:
+        return ""
+    in_fence = False
+    end = len(lines)
+    for index in range(start, len(lines)):
+        if lines[index].startswith("```"):
+            in_fence = not in_fence
+            continue
+        if not in_fence and lines[index].startswith("## "):
+            end = index
+            break
+    return "\n".join(lines[start:end])
+
+
+def _is_install_block(text: str) -> bool:
+    lines = [line.strip() for line in text.splitlines() if line.strip()]
+    return bool(lines) and all(_INSTALL_LINE.match(line) for line in lines)
+
+
+def reusable_prompt_texts(body: str) -> list[str]:
+    """Copied prompt or step text inside the prompt section.
+
+    Counts fenced code and contiguous blockquotes. Does not count the YAML
+    summary, install-only commands, or blocks the page itself labels as a
+    summary because the full prompt was not copied.
+    """
+    section = prompt_section(body)
+    texts: list[str] = []
+    for raw in _FENCE.findall(section):
+        text = raw.strip()
+        if not text or text.startswith(_SUMMARY_PREFIXES) or _is_install_block(text):
+            continue
+        texts.append(text)
+    outside_fences = _FENCE.sub("", section)
+    for raw in _QUOTE.findall(outside_fences):
+        text = re.sub(r"^> ?", "", raw, flags=re.M).strip()
+        if text and not text.startswith(_SUMMARY_PREFIXES):
+            texts.append(text)
+    return texts
+
+
+def has_reusable_prompt(body: str) -> bool:
+    texts = reusable_prompt_texts(body)
+    return sum(len(text) for text in texts) >= _MIN_PROMPT_CHARS
+
+
+def has_real_cover(item: dict) -> bool:
+    """True when the catalog card can show a real cover file.
+
+    Cards render item['cover']. An empty field becomes the placeholder
+    「原帖未附结果图」, so a media file that is not wired to cover does not count.
+    """
+    cover = item.get("cover") or ""
+    if not cover or any(token in cover.lower() for token in ("placeholder", "missing", "todo")):
+        return False
+    path = ROOT / cover
+    if not path.is_file():
+        return False
+    if path.suffix.lower() not in {".jpg", ".jpeg", ".png", ".webp", ".gif"}:
+        return False
+    if path.stat().st_size < _MIN_COVER_BYTES:
+        return False
+    head = path.read_bytes()[:12]
+    return head.startswith(_IMAGE_MAGIC)
+
+
+def annotate_visibility(items: list[dict]) -> None:
+    for item in items:
+        item["has_prompt"] = has_reusable_prompt(item.get("body") or "")
+        item["has_cover"] = has_real_cover(item)
+        item["public"] = bool(item["has_prompt"] and item["has_cover"])
+        if item["public"]:
+            item["withheld_reason"] = ""
+        elif not item["has_prompt"] and not item["has_cover"]:
+            item["withheld_reason"] = "缺提示词和效果图"
+        elif not item["has_prompt"]:
+            item["withheld_reason"] = "缺提示词"
+        else:
+            item["withheld_reason"] = "缺效果图"
+
+
 def media_list(item: dict) -> list[str]:
     images = item.get("images") or []
     if isinstance(images, str):
@@ -389,9 +491,9 @@ def build_home(items: list[dict], guides: list[dict] | None = None) -> str:
   <main>
     <section class="hero">
       <div class="wrap">
-        <p class="eyebrow">提示词与流程 · 首批整理</p>
+        <p class="eyebrow">提示词与效果图 · 公开目录</p>
         <h1>把能复用的建模方法，放在一起慢慢看。</h1>
-        <p class="lead">这是一个 AI 建模案例和知识库，专门收录带详细提示词或完整制作流程的 3D / AI 建模案例。来源是已经整理过的 X 帖、知乎文章、小红书笔记、B站视频和相关公开长文。每条都写明原作者和出处，方便你对照原文学习，把步骤或提示词复制到自己的 Codex、Claude 或 Blender 工作里。</p>
+        <p class="lead">这是一个 AI 建模案例和知识库。公开目录只放同时写有可复用提示词、并附有原帖效果图的 3D / AI 建模案例。来源是已经整理过的 X 帖、知乎文章、小红书笔记、B站视频和相关公开长文。每条都写明原作者和出处，方便你对照原文学习，把提示词复制到自己的 Codex、Claude 或 Blender 工作里。</p>
       </div>
     </section>
 
@@ -401,15 +503,15 @@ def build_home(items: list[dict], guides: list[dict] | None = None) -> str:
         <div class="how-grid">
           <article class="how-card">
             <h3>这是什么</h3>
-            <p>一份按案例拆开的方法库，不是效果图合集，也不是把别人的作品写成自己的。你在这里看到的是可复用的提示词、分步流程和工作流。</p>
+            <p>一份按案例拆开的方法库，不是效果图合集，也不是把别人的作品写成自己的。公开目录里的每一条都同时有可复制的提示词和原帖效果图。</p>
           </article>
           <article class="how-card">
             <h3>收哪些，不收哪些</h3>
-            <p>只收有方法可跟做的内容：较完整的 prompt、分步流程、建模 / 材质 / 布线 / 场景步骤。纯效果展示、空泛推荐、广告和没有方法说明的帖子不收。找不到的提示词不会被编出来。</p>
+            <p>公开目录只保留两样都齐的案例：页面里有可复用的提示词正文，并且卡片能显示真实效果图。只在摘要里提到提示词、或封面是占位符和缺图的，先不出现在目录里。找不到的提示词不会被编出来，缺封面也不会补图。</p>
           </article>
           <article class="how-card">
             <h3>怎么浏览和复制</h3>
-            <p>可以用上方来源和主题筛选，或直接搜索标题、作者和要点。点进卡片阅读全文。提示词和步骤在深色代码块里，右上角可以一键复制。</p>
+            <p>可以用上方来源和主题筛选，或直接搜索标题、作者和要点。点进卡片阅读全文。提示词在深色代码块里，右上角可以一键复制。未进入目录的案例页仍可通过直链打开。</p>
           </article>
           <article class="how-card">
             <h3>以后怎么更新</h3>
@@ -422,7 +524,7 @@ def build_home(items: list[dict], guides: list[dict] | None = None) -> str:
     <section class="catalog" id="catalog">
       <div class="wrap">
         <h2>案例目录</h2>
-        <p>当前共 {n} 条：X {nx} 条，知乎 {nz} 条，小红书 {nxhs} 条，B站 {nb} 条。按发布或收录日期排列，新的在前。</p>
+        <p>公开目录当前共 {n} 条：X {nx} 条，知乎 {nz} 条，小红书 {nxhs} 条，B站 {nb} 条。只列出同时有可复用提示词和真实效果图的案例，按发布或收录日期排列，新的在前。还缺提示词或效果图的条目仍保留在仓库里，可用直链打开，补齐后重新生成预览页就会回到目录。</p>
         <div class="toolbar">
           <input class="search" type="search" data-search placeholder="搜索标题、作者、要点或标签">
           <div class="pills" aria-label="按来源筛选">
@@ -526,12 +628,22 @@ def publish_guides(guides: list[dict], preview: Path) -> None:
             shutil.copytree(images, dest / "images")
 
 
-def write_readme(items: list[dict], guides: list[dict] | None = None) -> None:
+def write_readme(
+    items: list[dict],
+    guides: list[dict] | None = None,
+    *,
+    withheld: list[dict] | None = None,
+) -> None:
     guides = guides or []
+    withheld = withheld or []
     by_group: dict[str, list] = {}
     for it in items:
         by_group.setdefault(it["group"], []).append(it)
     n = len(items)
+    nx = len(by_group.get("x", []))
+    nz = len(by_group.get("zhihu", []))
+    nxhs = len(by_group.get("xiaohongshu", []))
+    nb = len(by_group.get("bilibili", []))
 
     def bullets(rows):
         lines = []
@@ -571,13 +683,13 @@ def write_readme(items: list[dict], guides: list[dict] | None = None) -> None:
 
     text = f"""# AI 建模案例库
 
-这是王鹏飞的 AI 建模提示词与流程案例库。它把已经在 X、知乎、小红书、B站等处整理过的、**带详细提示词或完整制作流程**的 3D / AI 建模案例，写成统一的 Markdown，并配一个方便阅读的预览页。
+这是王鹏飞的 AI 建模提示词与流程案例库。它把已经在 X、知乎、小红书、B站等处整理过的 3D / AI 建模案例写成统一的 Markdown，并配一个方便阅读的预览页。公开目录只列出同时有可复用提示词和真实效果图的条目。
 
 案例都注明原作者和出处，**不是本库作者的原创作品**。完整原文以源链接为准。
 
 ## 怎么浏览
 
-- **推荐：** 用浏览器打开 [`preview/index.html`](preview/index.html)。每张卡片上方是原帖效果图，下面是标题和一句话简介；原帖没有结果图的会标明。点进去可以看图，有视频的可以在页面里播放短预览，并复制提示词或步骤。
+- **推荐：** 用浏览器打开 [`preview/index.html`](preview/index.html)。公开目录每张卡片上方是原帖效果图，下面是标题和一句话简介。点进去可以看图，有视频的可以在页面里播放短预览，并复制提示词。
 - 也可以直接阅读本目录里的 Markdown。每篇都包含：标题、来源链接、作者、日期、一句话要点、可复制的提示词或关键步骤、适用场景和标签。
 - 案例库已经在这个 GitHub 仓库：[doctorFei/ai-modeling-kb](https://github.com/doctorFei/ai-modeling-kb)。本地阅读：用浏览器打开 [`preview/index.html`](preview/index.html)（可以直接双击该文件）。
 - 在线预览：<https://doctorfei.github.io/ai-modeling-kb/>（打开后就是 `preview/index.html`）。要等仓库 [Settings → Pages](https://github.com/doctorFei/ai-modeling-kb/settings/pages) 里把 Source 设为 **GitHub Actions**，并且 `.github/workflows/pages.yml` 在 `main` 上成功跑完，这个地址才会打开。
@@ -585,11 +697,18 @@ def write_readme(items: list[dict], guides: list[dict] | None = None) -> None:
 
 ## 收录标准
 
-只收有可复用方法的内容，例如较完整的 prompt、分步流程、工作流，以及建模、材质、布线或场景搭建步骤。
+仓库仍保存已经整理的案例页。预览页上的公开目录更严：必须同时满足下面两条，才会出现在目录卡片里。
 
-不收：纯效果展示、空泛推荐、没有方法说明的帖子、广告。提示词若没有在整理记录或原文中出现，本库不会编造。
+1. **有可复用提示词。** 在「可复制的提示词或关键步骤」一节里，有围栏代码块或连续引用块抄下的提示词或步骤原文。安装命令，以及页面标明「没有完整提示词 / 只保留要点」的摘要块，不算。只在摘要里写「有提示词」也不算。
+2. **有真实效果图。** YAML 的 `cover` 指向仓库里真实的封面图，目录卡片会显示这张图。占位符、缺图标记和打不开的路径不算。
 
-{guides_block}## 目录（首批 {n} 条）
+不收进公开目录：纯效果展示、空泛推荐、没有可复制提示词正文，或没有真实封面的案例。提示词若没有在整理记录或原文中出现，本库不会编造，也不会为了上目录去补封面。
+
+{guides_block}## 公开目录（{n} 条）
+
+公开目录当前共 {n} 条：X {nx} 条，知乎 {nz} 条，小红书 {nxhs} 条，B站 {nb} 条。另有 {len(withheld)} 条已从公开目录撤下，案例页、素材和 Markdown 都还在仓库里。清单见 [`preview/removed-cases.json`](preview/removed-cases.json)。
+
+恢复一条撤下的案例：补上可复用提示词正文，或补上真实封面并写入该案例的 `cover` 字段，然后重新运行 `scripts/build_preview.py`。公开与否由这两项重新计算，不需要单独改隐藏开关。
 
 收录日期以 Asia/Shanghai 为准。下面每条都带标题、来源、日期和一句话要点。
 
@@ -647,19 +766,61 @@ ai-modeling-kb/
     print("wrote README.md")
 
 
+def write_removed(items: list[dict]) -> None:
+    withheld = [it for it in items if not it.get("public")]
+    by_reason: dict[str, int] = {}
+    for it in withheld:
+        reason = it.get("withheld_reason") or ""
+        by_reason[reason] = by_reason.get(reason, 0) + 1
+    payload = {
+        "criteria": {
+            "prompt": "「可复制的提示词或关键步骤」一节中，围栏代码块或连续引用块里的提示词/步骤原文合计不少于 80 字。不计 YAML 摘要、纯安装命令，以及以「关键做法」「提示词原文要点」开头的摘要块。",
+            "cover": "YAML cover 指向仓库内真实图片（jpg/png/webp/gif，大于 8KB，文件头为图片），目录卡片会显示该图。占位符、缺图标记和打不开的路径不算。",
+            "restore": "补上可复用提示词正文，或补上真实封面并写入 cover 后，重新运行 scripts/build_preview.py。公开与否会按上述规则重算。",
+        },
+        "counts": {
+            "total": len(items),
+            "public": len(items) - len(withheld),
+            "withheld": len(withheld),
+            "by_reason": by_reason,
+        },
+        "cases": [
+            {
+                "slug": it["slug"],
+                "title": it["title"],
+                "group": it["group"],
+                "author": it.get("author"),
+                "markdown": it["rel"],
+                "page": f"preview/cases/{it['slug']}.html",
+                "reason": it.get("withheld_reason") or "",
+                "has_prompt": bool(it.get("has_prompt")),
+                "has_cover": bool(it.get("has_cover")),
+            }
+            for it in withheld
+        ],
+    }
+    (PREVIEW / "removed-cases.json").write_text(
+        json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+
+
 def main() -> None:
     items = load_cases()
     guides = load_guides()
     if not items:
         raise SystemExit("no cases found")
+    annotate_visibility(items)
+    public_items = [it for it in items if it["public"]]
+    withheld = [it for it in items if not it["public"]]
     (PREVIEW / "cases").mkdir(parents=True, exist_ok=True)
-    (PREVIEW / "index.html").write_text(build_home(items, guides=guides), encoding="utf-8")
+    (PREVIEW / "index.html").write_text(build_home(public_items, guides=guides), encoding="utf-8")
     show_guides = bool(guides)
     for it in items:
         out = PREVIEW / "cases" / f"{it['slug']}.html"
         out.write_text(build_case(it, show_guides=show_guides), encoding="utf-8")
     publish_guides(guides, PREVIEW)
-    # machine-readable index for later updates
+    # machine-readable index for later updates; public is recomputed, not hand-edited
     index = [
         {
             "slug": it["slug"],
@@ -675,12 +836,20 @@ def main() -> None:
             "images": media_list(it),
             "video": it.get("video") or "",
             "markdown": it["rel"],
+            "public": bool(it["public"]),
+            "has_prompt": bool(it["has_prompt"]),
+            "has_cover": bool(it["has_cover"]),
+            "withheld_reason": it.get("withheld_reason") or "",
         }
         for it in items
     ]
-    (PREVIEW / "cases.json").write_text(json.dumps(index, ensure_ascii=False, indent=2), encoding="utf-8")
-    write_readme(items, guides)
-    print(f"preview built: {len(items)} cases, {len(guides)} guides")
+    (PREVIEW / "cases.json").write_text(json.dumps(index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    write_removed(items)
+    write_readme(public_items, guides, withheld=withheld)
+    print(
+        f"preview built: {len(public_items)} public / {len(items)} cases, "
+        f"{len(withheld)} withheld, {len(guides)} guides"
+    )
 
 
 if __name__ == "__main__":

@@ -16,7 +16,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-05-rewind-hy3d-mech-blender-lookdev.md"
+    "markdown": "cases/x/2026-12-05-rewind-hy3d-mech-blender-lookdev.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-05-crazycloudcc-tripo-blender-8dir-pixel",
@@ -36,7 +40,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-05-crazycloudcc-tripo-blender-8dir-pixel.md"
+    "markdown": "cases/x/2026-12-05-crazycloudcc-tripo-blender-8dir-pixel.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-05-achow-webgl2-cassette-player-prompt",
@@ -55,7 +63,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-05-achow-webgl2-cassette-player-prompt.md"
+    "markdown": "cases/x/2026-12-05-achow-webgl2-cassette-player-prompt.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-05-lummox-selene07-assembly-animation",
@@ -74,7 +86,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-05-lummox-selene07-assembly-animation.md"
+    "markdown": "cases/x/2026-12-05-lummox-selene07-assembly-animation.md",
+    "public": false,
+    "has_prompt": false,
+    "has_cover": false,
+    "withheld_reason": "缺提示词和效果图"
   },
   {
     "slug": "2026-12-05-vidar-baked-volumetrics-threejs",
@@ -93,7 +109,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-05-vidar-baked-volumetrics-threejs.md"
+    "markdown": "cases/x/2026-12-05-vidar-baked-volumetrics-threejs.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-05-m1ksa-claude-blender-full-course",
@@ -114,7 +134,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-05-m1ksa-claude-blender-full-course.md"
+    "markdown": "cases/x/2026-12-05-m1ksa-claude-blender-full-course.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-04-trentlog-popup-atlas-blender-threejs",
@@ -135,7 +159,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-04-trentlog-popup-atlas-blender-threejs.md"
+    "markdown": "cases/x/2026-12-04-trentlog-popup-atlas-blender-threejs.md",
+    "public": false,
+    "has_prompt": false,
+    "has_cover": false,
+    "withheld_reason": "缺提示词和效果图"
   },
   {
     "slug": "2026-12-04-freeman1266-minimax-threejs-ink-landscape",
@@ -154,7 +182,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-04-freeman1266-minimax-threejs-ink-landscape.md"
+    "markdown": "cases/x/2026-12-04-freeman1266-minimax-threejs-ink-landscape.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-04-akokoi-tripo-bianjing-asset-batch",
@@ -174,7 +206,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-04-akokoi-tripo-bianjing-asset-batch.md"
+    "markdown": "cases/x/2026-12-04-akokoi-tripo-bianjing-asset-batch.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-04-weytant-anime-eye-parallax-shader",
@@ -194,7 +230,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-04-weytant-anime-eye-parallax-shader.md"
+    "markdown": "cases/x/2026-12-04-weytant-anime-eye-parallax-shader.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-04-nagi-mpfb-armor-weight-transfer",
@@ -215,7 +255,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-04-nagi-mpfb-armor-weight-transfer.md"
+    "markdown": "cases/x/2026-12-04-nagi-mpfb-armor-weight-transfer.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-04-semichenko-blender-mcp-clay-rebuild",
@@ -235,7 +279,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-04-semichenko-blender-mcp-clay-rebuild.md"
+    "markdown": "cases/x/2026-12-04-semichenko-blender-mcp-clay-rebuild.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-04-superfang-el4cteo-blender-skills-recipes",
@@ -256,7 +304,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-04-superfang-el4cteo-blender-skills-recipes.md"
+    "markdown": "cases/x/2026-12-04-superfang-el4cteo-blender-skills-recipes.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-04-ileri-headless-blender-no-gpu-pipeline",
@@ -276,7 +328,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-04-ileri-headless-blender-no-gpu-pipeline.md"
+    "markdown": "cases/x/2026-12-04-ileri-headless-blender-no-gpu-pipeline.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-04-reignswords-finiyang-game-art-60-30-10",
@@ -296,7 +352,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-04-reignswords-finiyang-game-art-60-30-10.md"
+    "markdown": "cases/x/2026-12-04-reignswords-finiyang-game-art-60-30-10.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-04-adiix-claude-blender-mcp-vertical-short",
@@ -317,7 +377,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-04-adiix-claude-blender-mcp-vertical-short.md"
+    "markdown": "cases/x/2026-12-04-adiix-claude-blender-mcp-vertical-short.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-03-leaf-sanren-blender-previz-v2v-prompt",
@@ -337,7 +401,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-03-leaf-sanren-blender-previz-v2v-prompt.md"
+    "markdown": "cases/x/2026-12-03-leaf-sanren-blender-previz-v2v-prompt.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-03-seo-claude-code-muskoka-cabin",
@@ -358,7 +426,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-03-seo-claude-code-muskoka-cabin.md"
+    "markdown": "cases/x/2026-12-03-seo-claude-code-muskoka-cabin.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-03-brucemoku-tripo-monster-procedural-animation",
@@ -379,7 +451,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-03-brucemoku-tripo-monster-procedural-animation.md"
+    "markdown": "cases/x/2026-12-03-brucemoku-tripo-monster-procedural-animation.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-03-rewind02-lucia-multiview-blender-unreal",
@@ -400,7 +476,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-03-rewind02-lucia-multiview-blender-unreal.md"
+    "markdown": "cases/x/2026-12-03-rewind02-lucia-multiview-blender-unreal.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-03-cutetoxicguy-hy3d-local-comfyui",
@@ -421,7 +501,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-03-cutetoxicguy-hy3d-local-comfyui.md"
+    "markdown": "cases/x/2026-12-03-cutetoxicguy-hy3d-local-comfyui.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-03-zhanweic-blender-cli-changan-night-review",
@@ -442,7 +526,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-03-zhanweic-blender-cli-changan-night-review.md"
+    "markdown": "cases/x/2026-12-03-zhanweic-blender-cli-changan-night-review.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-03-lawrencew-zen-threejs-skills-pitfalls",
@@ -463,7 +551,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-03-lawrencew-zen-threejs-skills-pitfalls.md"
+    "markdown": "cases/x/2026-12-03-lawrencew-zen-threejs-skills-pitfalls.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-02-rewind02-fable-blender-python-flying-vehicle",
@@ -484,7 +576,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-02-rewind02-fable-blender-python-flying-vehicle.md"
+    "markdown": "cases/x/2026-12-02-rewind02-fable-blender-python-flying-vehicle.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-02-openaidevs-codex-svg-3d-design-plugin",
@@ -504,7 +600,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-02-openaidevs-codex-svg-3d-design-plugin.md"
+    "markdown": "cases/x/2026-12-02-openaidevs-codex-svg-3d-design-plugin.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-02-curieuxexplorer-blender-kling-storyboard",
@@ -524,7 +624,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-02-curieuxexplorer-blender-kling-storyboard.md"
+    "markdown": "cases/x/2026-12-02-curieuxexplorer-blender-kling-storyboard.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-02-4rblaber-claude-code-blender-system-prompt",
@@ -544,7 +648,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-02-4rblaber-claude-code-blender-system-prompt.md"
+    "markdown": "cases/x/2026-12-02-4rblaber-claude-code-blender-system-prompt.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-02-0xkapri-tuplano-3d-plan-to-blender-house",
@@ -565,7 +673,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-02-0xkapri-tuplano-3d-plan-to-blender-house.md"
+    "markdown": "cases/x/2026-12-02-0xkapri-tuplano-3d-plan-to-blender-house.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-02-ai-for-success-blender-mcp-youtube-studio",
@@ -586,7 +698,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-02-ai-for-success-blender-mcp-youtube-studio.md"
+    "markdown": "cases/x/2026-12-02-ai-for-success-blender-mcp-youtube-studio.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-01-octopusaia-blender-skills-codex",
@@ -607,7 +723,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-01-octopusaia-blender-skills-codex.md"
+    "markdown": "cases/x/2026-12-01-octopusaia-blender-skills-codex.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-01-rewind02-fable-ue5-rainy-street",
@@ -628,7 +748,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-01-rewind02-fable-ue5-rainy-street.md"
+    "markdown": "cases/x/2026-12-01-rewind02-fable-ue5-rainy-street.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-01-tripoai-codex-studio-mcp-scene-assembly",
@@ -649,7 +773,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-01-tripoai-codex-studio-mcp-scene-assembly.md"
+    "markdown": "cases/x/2026-12-01-tripoai-codex-studio-mcp-scene-assembly.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-01-lumenxbt-bodycam-zombie-asset-pipeline",
@@ -670,7 +798,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-01-lumenxbt-bodycam-zombie-asset-pipeline.md"
+    "markdown": "cases/x/2026-12-01-lumenxbt-bodycam-zombie-asset-pipeline.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-01-galo2027-cinematic-city-miniature",
@@ -691,7 +823,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-01-galo2027-cinematic-city-miniature.md"
+    "markdown": "cases/x/2026-12-01-galo2027-cinematic-city-miniature.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-01-neviannn-cliff-windmill-village-ue5",
@@ -712,7 +848,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-12-01-neviannn-cliff-windmill-village-ue5.md"
+    "markdown": "cases/x/2026-12-01-neviannn-cliff-windmill-village-ue5.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-30-cutetoxicguy-tripo-studio-mcp",
@@ -733,7 +873,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-11-30-cutetoxicguy-tripo-studio-mcp.md"
+    "markdown": "cases/x/2026-11-30-cutetoxicguy-tripo-studio-mcp.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-30-communismharuh1-cxp-character-forge",
@@ -754,7 +898,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-11-30-communismharuh1-cxp-character-forge.md"
+    "markdown": "cases/x/2026-11-30-communismharuh1-cxp-character-forge.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-30-cutetoxicguy-mojulo-recipe-compiler",
@@ -776,7 +924,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-11-30-cutetoxicguy-mojulo-recipe-compiler.md"
+    "markdown": "cases/x/2026-11-30-cutetoxicguy-mojulo-recipe-compiler.md",
+    "public": false,
+    "has_prompt": false,
+    "has_cover": false,
+    "withheld_reason": "缺提示词和效果图"
   },
   {
     "slug": "2026-11-30-saccc-c-tripo-canvas-huaqiangbei-scene",
@@ -798,7 +950,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-11-30-saccc-c-tripo-canvas-huaqiangbei-scene.md"
+    "markdown": "cases/x/2026-11-30-saccc-c-tripo-canvas-huaqiangbei-scene.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-30-maxt3chno-blender-mcp-clawed-gauntlet",
@@ -819,7 +975,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-11-30-maxt3chno-blender-mcp-clawed-gauntlet.md"
+    "markdown": "cases/x/2026-11-30-maxt3chno-blender-mcp-clawed-gauntlet.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-30-terrylinooo-blender-skills-tripo-qa-lod",
@@ -840,7 +1000,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-11-30-terrylinooo-blender-skills-tripo-qa-lod.md"
+    "markdown": "cases/x/2026-11-30-terrylinooo-blender-skills-tripo-qa-lod.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-29-cutetoxicguy-golem-mcp-character-pipeline",
@@ -861,7 +1025,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-11-29-cutetoxicguy-golem-mcp-character-pipeline.md"
+    "markdown": "cases/x/2026-11-29-cutetoxicguy-golem-mcp-character-pipeline.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-29-tree-industries-metahuman-head-body-fit",
@@ -882,7 +1050,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-11-29-tree-industries-metahuman-head-body-fit.md"
+    "markdown": "cases/x/2026-11-29-tree-industries-metahuman-head-body-fit.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-29-terrylinooo-tripo-boss-rig-checks",
@@ -904,7 +1076,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-11-29-terrylinooo-tripo-boss-rig-checks.md"
+    "markdown": "cases/x/2026-11-29-terrylinooo-tripo-boss-rig-checks.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-29-0xkern-sell-3d-without-modeling",
@@ -925,7 +1101,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-11-29-0xkern-sell-3d-without-modeling.md"
+    "markdown": "cases/x/2026-11-29-0xkern-sell-3d-without-modeling.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-29-motionviz-blender53-three-model-pipeline",
@@ -947,7 +1127,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-11-29-motionviz-blender53-three-model-pipeline.md"
+    "markdown": "cases/x/2026-11-29-motionviz-blender53-three-model-pipeline.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-29-tanp9jo-blender-skills",
@@ -969,7 +1153,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-11-29-tanp9jo-blender-skills.md"
+    "markdown": "cases/x/2026-11-29-tanp9jo-blender-skills.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-28-thirteen-opensource-3d-game-repos",
@@ -992,7 +1180,11 @@
       "preview/media/2026-11-28-thirteen-opensource-3d-game-repos/cover.jpg"
     ],
     "video": "preview/media/2026-11-28-thirteen-opensource-3d-game-repos/video.mp4",
-    "markdown": "cases/x/2026-11-28-thirteen-opensource-3d-game-repos.md"
+    "markdown": "cases/x/2026-11-28-thirteen-opensource-3d-game-repos.md",
+    "public": false,
+    "has_prompt": false,
+    "has_cover": true,
+    "withheld_reason": "缺提示词"
   },
   {
     "slug": "2026-11-28-blender-codex-threejs-digital-twin",
@@ -1013,7 +1205,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-11-28-blender-codex-threejs-digital-twin.md"
+    "markdown": "cases/x/2026-11-28-blender-codex-threejs-digital-twin.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-28-photo-to-unity-foliage-pipeline",
@@ -1037,7 +1233,11 @@
       "preview/media/2026-11-28-photo-to-unity-foliage-pipeline/cover.jpg"
     ],
     "video": "preview/media/2026-11-28-photo-to-unity-foliage-pipeline/video.mp4",
-    "markdown": "cases/x/2026-11-28-photo-to-unity-foliage-pipeline.md"
+    "markdown": "cases/x/2026-11-28-photo-to-unity-foliage-pipeline.md",
+    "public": false,
+    "has_prompt": false,
+    "has_cover": true,
+    "withheld_reason": "缺提示词"
   },
   {
     "slug": "2026-11-28-tripo-claude-blender-character-pipeline",
@@ -1061,7 +1261,11 @@
       "preview/media/2026-11-28-tripo-claude-blender-character-pipeline/cover.jpg"
     ],
     "video": "preview/media/2026-11-28-tripo-claude-blender-character-pipeline/video.mp4",
-    "markdown": "cases/x/2026-11-28-tripo-claude-blender-character-pipeline.md"
+    "markdown": "cases/x/2026-11-28-tripo-claude-blender-character-pipeline.md",
+    "public": true,
+    "has_prompt": true,
+    "has_cover": true,
+    "withheld_reason": ""
   },
   {
     "slug": "2026-11-28-threejs-agent-four-qa-checks",
@@ -1082,7 +1286,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-11-28-threejs-agent-four-qa-checks.md"
+    "markdown": "cases/x/2026-11-28-threejs-agent-four-qa-checks.md",
+    "public": false,
+    "has_prompt": false,
+    "has_cover": false,
+    "withheld_reason": "缺提示词和效果图"
   },
   {
     "slug": "2026-11-28-part-based-mechanical-rig-pipeline",
@@ -1105,7 +1313,11 @@
       "preview/media/2026-11-28-part-based-mechanical-rig-pipeline/cover.jpg"
     ],
     "video": "preview/media/2026-11-28-part-based-mechanical-rig-pipeline/video.mp4",
-    "markdown": "cases/x/2026-11-28-part-based-mechanical-rig-pipeline.md"
+    "markdown": "cases/x/2026-11-28-part-based-mechanical-rig-pipeline.md",
+    "public": false,
+    "has_prompt": false,
+    "has_cover": true,
+    "withheld_reason": "缺提示词"
   },
   {
     "slug": "2026-11-28-gemini-blender-mcp-greybox-hero-street",
@@ -1126,7 +1338,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-11-28-gemini-blender-mcp-greybox-hero-street.md"
+    "markdown": "cases/x/2026-11-28-gemini-blender-mcp-greybox-hero-street.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-28-godot-interactive-kyoto-moss-garden",
@@ -1149,7 +1365,11 @@
       "preview/media/2026-11-28-godot-interactive-kyoto-moss-garden/cover.jpg"
     ],
     "video": "preview/media/2026-11-28-godot-interactive-kyoto-moss-garden/video.mp4",
-    "markdown": "cases/x/2026-11-28-godot-interactive-kyoto-moss-garden.md"
+    "markdown": "cases/x/2026-11-28-godot-interactive-kyoto-moss-garden.md",
+    "public": false,
+    "has_prompt": false,
+    "has_cover": true,
+    "withheld_reason": "缺提示词"
   },
   {
     "slug": "2026-11-28-comfyui-triposr-blender-godot-chain",
@@ -1171,7 +1391,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-11-28-comfyui-triposr-blender-godot-chain.md"
+    "markdown": "cases/x/2026-11-28-comfyui-triposr-blender-godot-chain.md",
+    "public": false,
+    "has_prompt": false,
+    "has_cover": false,
+    "withheld_reason": "缺提示词和效果图"
   },
   {
     "slug": "2026-11-28-unsloth-desktop-local-llm-mcp",
@@ -1196,7 +1420,11 @@
       "preview/media/2026-11-28-unsloth-desktop-local-llm-mcp/cover.jpg"
     ],
     "video": "preview/media/2026-11-28-unsloth-desktop-local-llm-mcp/video.mp4",
-    "markdown": "cases/x/2026-11-28-unsloth-desktop-local-llm-mcp.md"
+    "markdown": "cases/x/2026-11-28-unsloth-desktop-local-llm-mcp.md",
+    "public": false,
+    "has_prompt": false,
+    "has_cover": true,
+    "withheld_reason": "缺提示词"
   },
   {
     "slug": "2026-11-28-blender-mcp-sideview-desert-eagle-prop",
@@ -1220,7 +1448,11 @@
       "preview/media/2026-11-28-blender-mcp-sideview-desert-eagle-prop/cover.jpg"
     ],
     "video": "preview/media/2026-11-28-blender-mcp-sideview-desert-eagle-prop/video.mp4",
-    "markdown": "cases/x/2026-11-28-blender-mcp-sideview-desert-eagle-prop.md"
+    "markdown": "cases/x/2026-11-28-blender-mcp-sideview-desert-eagle-prop.md",
+    "public": true,
+    "has_prompt": true,
+    "has_cover": true,
+    "withheld_reason": ""
   },
   {
     "slug": "2026-11-28-formulasearch-chengdu-digital-sandbox",
@@ -1244,7 +1476,11 @@
       "preview/media/2026-11-28-formulasearch-chengdu-digital-sandbox/cover.jpg"
     ],
     "video": "preview/media/2026-11-28-formulasearch-chengdu-digital-sandbox/video.mp4",
-    "markdown": "cases/x/2026-11-28-formulasearch-chengdu-digital-sandbox.md"
+    "markdown": "cases/x/2026-11-28-formulasearch-chengdu-digital-sandbox.md",
+    "public": false,
+    "has_prompt": false,
+    "has_cover": true,
+    "withheld_reason": "缺提示词"
   },
   {
     "slug": "2026-11-28-threejs-glsl-lidar-flooded-shibuya",
@@ -1265,7 +1501,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/x/2026-11-28-threejs-glsl-lidar-flooded-shibuya.md"
+    "markdown": "cases/x/2026-11-28-threejs-glsl-lidar-flooded-shibuya.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-23-maxt3chno-norse-war-throne-prompt",
@@ -1288,7 +1528,11 @@
       "preview/media/2026-11-23-maxt3chno-norse-war-throne-prompt/cover.jpg"
     ],
     "video": "preview/media/2026-11-23-maxt3chno-norse-war-throne-prompt/video.mp4",
-    "markdown": "cases/x/2026-11-23-maxt3chno-norse-war-throne-prompt.md"
+    "markdown": "cases/x/2026-11-23-maxt3chno-norse-war-throne-prompt.md",
+    "public": true,
+    "has_prompt": true,
+    "has_cover": true,
+    "withheld_reason": ""
   },
   {
     "slug": "2026-11-22-cfenghub-offroad-threejs-prompt",
@@ -1310,7 +1554,11 @@
       "preview/media/2026-11-22-cfenghub-offroad-threejs-prompt/cover.jpg"
     ],
     "video": "preview/media/2026-11-22-cfenghub-offroad-threejs-prompt/video.mp4",
-    "markdown": "cases/x/2026-11-22-cfenghub-offroad-threejs-prompt.md"
+    "markdown": "cases/x/2026-11-22-cfenghub-offroad-threejs-prompt.md",
+    "public": true,
+    "has_prompt": true,
+    "has_cover": true,
+    "withheld_reason": ""
   },
   {
     "slug": "2026-11-18-muratgpt-floorplan-to-3d-tour-prompt",
@@ -1333,7 +1581,11 @@
       "preview/media/2026-11-18-muratgpt-floorplan-to-3d-tour-prompt/cover.jpg"
     ],
     "video": "preview/media/2026-11-18-muratgpt-floorplan-to-3d-tour-prompt/video.mp4",
-    "markdown": "cases/x/2026-11-18-muratgpt-floorplan-to-3d-tour-prompt.md"
+    "markdown": "cases/x/2026-11-18-muratgpt-floorplan-to-3d-tour-prompt.md",
+    "public": true,
+    "has_prompt": true,
+    "has_cover": true,
+    "withheld_reason": ""
   },
   {
     "slug": "2026-11-16-kobataka-vibe-modeling-study-65-tips",
@@ -1360,7 +1612,11 @@
       "preview/media/2026-11-16-kobataka-vibe-modeling-study-65-tips/3.jpg"
     ],
     "video": "preview/media/2026-11-16-kobataka-vibe-modeling-study-65-tips/video.mp4",
-    "markdown": "cases/x/2026-11-16-kobataka-vibe-modeling-study-65-tips.md"
+    "markdown": "cases/x/2026-11-16-kobataka-vibe-modeling-study-65-tips.md",
+    "public": false,
+    "has_prompt": false,
+    "has_cover": true,
+    "withheld_reason": "缺提示词"
   },
   {
     "slug": "2026-11-15-hayashimon-old-station-steps",
@@ -1384,7 +1640,11 @@
       "preview/media/2026-11-15-hayashimon-old-station-steps/cover.jpg"
     ],
     "video": "preview/media/2026-11-15-hayashimon-old-station-steps/video.mp4",
-    "markdown": "cases/x/2026-11-15-hayashimon-old-station-steps.md"
+    "markdown": "cases/x/2026-11-15-hayashimon-old-station-steps.md",
+    "public": true,
+    "has_prompt": true,
+    "has_cover": true,
+    "withheld_reason": ""
   },
   {
     "slug": "2026-11-14-sorenxet-seaside-pier-eight-steps",
@@ -1407,7 +1667,11 @@
       "preview/media/2026-11-14-sorenxet-seaside-pier-eight-steps/cover.jpg"
     ],
     "video": "preview/media/2026-11-14-sorenxet-seaside-pier-eight-steps/video.mp4",
-    "markdown": "cases/x/2026-11-14-sorenxet-seaside-pier-eight-steps.md"
+    "markdown": "cases/x/2026-11-14-sorenxet-seaside-pier-eight-steps.md",
+    "public": true,
+    "has_prompt": true,
+    "has_cover": true,
+    "withheld_reason": ""
   },
   {
     "slug": "2026-11-13-rewind-handdrawn-valley-nine-steps",
@@ -1429,7 +1693,11 @@
       "preview/media/2026-11-13-rewind-handdrawn-valley-nine-steps/cover.jpg"
     ],
     "video": "preview/media/2026-11-13-rewind-handdrawn-valley-nine-steps/video.mp4",
-    "markdown": "cases/x/2026-11-13-rewind-handdrawn-valley-nine-steps.md"
+    "markdown": "cases/x/2026-11-13-rewind-handdrawn-valley-nine-steps.md",
+    "public": true,
+    "has_prompt": true,
+    "has_cover": true,
+    "withheld_reason": ""
   },
   {
     "slug": "2026-11-09-sorenxet-studio-apartment-seven-steps",
@@ -1453,7 +1721,11 @@
       "preview/media/2026-11-09-sorenxet-studio-apartment-seven-steps/cover.jpg"
     ],
     "video": "preview/media/2026-11-09-sorenxet-studio-apartment-seven-steps/video.mp4",
-    "markdown": "cases/x/2026-11-09-sorenxet-studio-apartment-seven-steps.md"
+    "markdown": "cases/x/2026-11-09-sorenxet-studio-apartment-seven-steps.md",
+    "public": true,
+    "has_prompt": true,
+    "has_cover": true,
+    "withheld_reason": ""
   },
   {
     "slug": "2026-11-07-trymirage-rainy-80s-kitchen",
@@ -1476,7 +1748,11 @@
       "preview/media/2026-11-07-trymirage-rainy-80s-kitchen/cover.jpg"
     ],
     "video": "preview/media/2026-11-07-trymirage-rainy-80s-kitchen/video.mp4",
-    "markdown": "cases/x/2026-11-07-trymirage-rainy-80s-kitchen.md"
+    "markdown": "cases/x/2026-11-07-trymirage-rainy-80s-kitchen.md",
+    "public": true,
+    "has_prompt": true,
+    "has_cover": true,
+    "withheld_reason": ""
   },
   {
     "slug": "2026-10-10-hayashimon-late-night-laundry",
@@ -1500,7 +1776,11 @@
       "preview/media/2026-10-10-hayashimon-late-night-laundry/cover.jpg"
     ],
     "video": "preview/media/2026-10-10-hayashimon-late-night-laundry/video.mp4",
-    "markdown": "cases/x/2026-10-10-hayashimon-late-night-laundry.md"
+    "markdown": "cases/x/2026-10-10-hayashimon-late-night-laundry.md",
+    "public": true,
+    "has_prompt": true,
+    "has_cover": true,
+    "withheld_reason": ""
   },
   {
     "slug": "2026-11-29-lingyi-houzi-claude-blender-lowpoly-mage",
@@ -1521,7 +1801,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/zhihu/2026-11-29-lingyi-houzi-claude-blender-lowpoly-mage.md"
+    "markdown": "cases/zhihu/2026-11-29-lingyi-houzi-claude-blender-lowpoly-mage.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-28-allen-blender-visual-craft-stray",
@@ -1543,7 +1827,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/zhihu/2026-11-28-allen-blender-visual-craft-stray.md"
+    "markdown": "cases/zhihu/2026-11-28-allen-blender-visual-craft-stray.md",
+    "public": false,
+    "has_prompt": false,
+    "has_cover": false,
+    "withheld_reason": "缺提示词和效果图"
   },
   {
     "slug": "2026-11-28-hahakity-aircraft-carrier-blender-mcp",
@@ -1564,7 +1852,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/zhihu/2026-11-28-hahakity-aircraft-carrier-blender-mcp.md"
+    "markdown": "cases/zhihu/2026-11-28-hahakity-aircraft-carrier-blender-mcp.md",
+    "public": false,
+    "has_prompt": false,
+    "has_cover": false,
+    "withheld_reason": "缺提示词和效果图"
   },
   {
     "slug": "2026-11-28-kazike-gpt6-astra-blender-qiniandian",
@@ -1586,7 +1878,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/zhihu/2026-11-28-kazike-gpt6-astra-blender-qiniandian.md"
+    "markdown": "cases/zhihu/2026-11-28-kazike-gpt6-astra-blender-qiniandian.md",
+    "public": false,
+    "has_prompt": false,
+    "has_cover": false,
+    "withheld_reason": "缺提示词和效果图"
   },
   {
     "slug": "2026-11-26-techcat-claude-blueprint-floorplan-building",
@@ -1608,7 +1904,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/zhihu/2026-11-26-techcat-claude-blueprint-floorplan-building.md"
+    "markdown": "cases/zhihu/2026-11-26-techcat-claude-blueprint-floorplan-building.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-25-laojin-gemini-neon-blender-mcp-assets",
@@ -1630,7 +1930,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/zhihu/2026-11-25-laojin-gemini-neon-blender-mcp-assets.md"
+    "markdown": "cases/zhihu/2026-11-25-laojin-gemini-neon-blender-mcp-assets.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-29-jackcui-mimo-blender-suzhou-garden",
@@ -1653,7 +1957,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/zhihu/2026-11-29-jackcui-mimo-blender-suzhou-garden.md"
+    "markdown": "cases/zhihu/2026-11-29-jackcui-mimo-blender-suzhou-garden.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-09-18-nuoyachuanzhang-codex-blender-official-mcp",
@@ -1674,7 +1982,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/zhihu/2026-09-18-nuoyachuanzhang-codex-blender-official-mcp.md"
+    "markdown": "cases/zhihu/2026-09-18-nuoyachuanzhang-codex-blender-official-mcp.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-09-16-justin-ai-art-engine-blender-walk-cycle",
@@ -1695,7 +2007,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/zhihu/2026-09-16-justin-ai-art-engine-blender-walk-cycle.md"
+    "markdown": "cases/zhihu/2026-09-16-justin-ai-art-engine-blender-walk-cycle.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-09-14-bierhuoke-blender-speaker-bpy-spec",
@@ -1715,7 +2031,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/zhihu/2026-09-14-bierhuoke-blender-speaker-bpy-spec.md"
+    "markdown": "cases/zhihu/2026-09-14-bierhuoke-blender-speaker-bpy-spec.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-29-dongshu-reasonix-deepseek-blender-mcp",
@@ -1736,7 +2056,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/zhihu/2026-11-29-dongshu-reasonix-deepseek-blender-mcp.md"
+    "markdown": "cases/zhihu/2026-11-29-dongshu-reasonix-deepseek-blender-mcp.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-29-shizhen-codex-blender-mcp-castle",
@@ -1758,7 +2082,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/zhihu/2026-11-29-shizhen-codex-blender-mcp-castle.md"
+    "markdown": "cases/zhihu/2026-11-29-shizhen-codex-blender-mcp-castle.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-02-zhengeini-shapekey-helper-firefly-mirror",
@@ -1777,7 +2105,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/xiaohongshu/2026-12-02-zhengeini-shapekey-helper-firefly-mirror.md"
+    "markdown": "cases/xiaohongshu/2026-12-02-zhengeini-shapekey-helper-firefly-mirror.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-02-sichen-ue5-movie-render-passes",
@@ -1796,7 +2128,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/xiaohongshu/2026-12-02-sichen-ue5-movie-render-passes.md"
+    "markdown": "cases/xiaohongshu/2026-12-02-sichen-ue5-movie-render-passes.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-02-guzhiy-deepseek-harness-blender-spacestation",
@@ -1817,7 +2153,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/xiaohongshu/2026-12-02-guzhiy-deepseek-harness-blender-spacestation.md"
+    "markdown": "cases/xiaohongshu/2026-12-02-guzhiy-deepseek-harness-blender-spacestation.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-02-qing-codex-eevee-wasteland-rain",
@@ -1838,7 +2178,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/xiaohongshu/2026-12-02-qing-codex-eevee-wasteland-rain.md"
+    "markdown": "cases/xiaohongshu/2026-12-02-qing-codex-eevee-wasteland-rain.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-02-wenkesheng-whitemesh-taichi-replace-prompt",
@@ -1857,7 +2201,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/xiaohongshu/2026-12-02-wenkesheng-whitemesh-taichi-replace-prompt.md"
+    "markdown": "cases/xiaohongshu/2026-12-02-wenkesheng-whitemesh-taichi-replace-prompt.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-02-yizhixianwen-sofa-3dstudio-max-quadremesh",
@@ -1876,7 +2224,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/xiaohongshu/2026-12-02-yizhixianwen-sofa-3dstudio-max-quadremesh.md"
+    "markdown": "cases/xiaohongshu/2026-12-02-yizhixianwen-sofa-3dstudio-max-quadremesh.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-29-douzhuan-xingyi-qianli-jiangshan-24h",
@@ -1898,7 +2250,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/xiaohongshu/2026-11-29-douzhuan-xingyi-qianli-jiangshan-24h.md"
+    "markdown": "cases/xiaohongshu/2026-11-29-douzhuan-xingyi-qianli-jiangshan-24h.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-29-shuangqichuan-deepseek-blender-ai-valley",
@@ -1919,7 +2275,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/xiaohongshu/2026-11-29-shuangqichuan-deepseek-blender-ai-valley.md"
+    "markdown": "cases/xiaohongshu/2026-11-29-shuangqichuan-deepseek-blender-ai-valley.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-28-ai-friend-2014-imac-blender-mcp",
@@ -1939,7 +2299,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/xiaohongshu/2026-11-28-ai-friend-2014-imac-blender-mcp.md"
+    "markdown": "cases/xiaohongshu/2026-11-28-ai-friend-2014-imac-blender-mcp.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-28-qinglong-blender-pentagram",
@@ -1958,7 +2322,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/xiaohongshu/2026-11-28-qinglong-blender-pentagram.md"
+    "markdown": "cases/xiaohongshu/2026-11-28-qinglong-blender-pentagram.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-05-liurongyi-el4cteo-blender-skills-install",
@@ -1977,7 +2345,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/bilibili/2026-12-05-liurongyi-el4cteo-blender-skills-install.md"
+    "markdown": "cases/bilibili/2026-12-05-liurongyi-el4cteo-blender-skills-install.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-05-holoiallo-omni3d-studio-skill",
@@ -1996,7 +2368,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/bilibili/2026-12-05-holoiallo-omni3d-studio-skill.md"
+    "markdown": "cases/bilibili/2026-12-05-holoiallo-omni3d-studio-skill.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-04-felix-forma-headless-3d-engine",
@@ -2015,7 +2391,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/bilibili/2026-12-04-felix-forma-headless-3d-engine.md"
+    "markdown": "cases/bilibili/2026-12-04-felix-forma-headless-3d-engine.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-04-saiboxuebao-minimax-m4-dimension-reduction",
@@ -2035,7 +2415,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/bilibili/2026-12-04-saiboxuebao-minimax-m4-dimension-reduction.md"
+    "markdown": "cases/bilibili/2026-12-04-saiboxuebao-minimax-m4-dimension-reduction.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-04-eddieliugd-threejs-light-park-prompt",
@@ -2054,7 +2438,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/bilibili/2026-12-04-eddieliugd-threejs-light-park-prompt.md"
+    "markdown": "cases/bilibili/2026-12-04-eddieliugd-threejs-light-park-prompt.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-04-jed-codex-blender-product-promo",
@@ -2074,7 +2462,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/bilibili/2026-12-04-jed-codex-blender-product-promo.md"
+    "markdown": "cases/bilibili/2026-12-04-jed-codex-blender-product-promo.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-04-kyrie-city-sandbox-blender-mcp",
@@ -2096,7 +2488,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/bilibili/2026-12-04-kyrie-city-sandbox-blender-mcp.md"
+    "markdown": "cases/bilibili/2026-12-04-kyrie-city-sandbox-blender-mcp.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-04-happylao-deepseek-blender-crease-addon",
@@ -2115,7 +2511,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/bilibili/2026-12-04-happylao-deepseek-blender-crease-addon.md"
+    "markdown": "cases/bilibili/2026-12-04-happylao-deepseek-blender-crease-addon.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-03-vulcan-energia-agent-metallic-id-mask",
@@ -2136,7 +2536,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/bilibili/2026-12-03-vulcan-energia-agent-metallic-id-mask.md"
+    "markdown": "cases/bilibili/2026-12-03-vulcan-energia-agent-metallic-id-mask.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-02-pancake-reserve-astra-blender-rainy-guangzhou",
@@ -2156,7 +2560,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/bilibili/2026-12-02-pancake-reserve-astra-blender-rainy-guangzhou.md"
+    "markdown": "cases/bilibili/2026-12-02-pancake-reserve-astra-blender-rainy-guangzhou.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-02-kedaibiao-simpson-meshy-deepseek-harness",
@@ -2176,7 +2584,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/bilibili/2026-12-02-kedaibiao-simpson-meshy-deepseek-harness.md"
+    "markdown": "cases/bilibili/2026-12-02-kedaibiao-simpson-meshy-deepseek-harness.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-12-01-zihuoliaoyuan-tripo-calico-cat-blender",
@@ -2198,7 +2610,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/bilibili/2026-12-01-zihuoliaoyuan-tripo-calico-cat-blender.md"
+    "markdown": "cases/bilibili/2026-12-01-zihuoliaoyuan-tripo-calico-cat-blender.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-30-evanz86-gpt-astra-threejs-floating-new-york",
@@ -2219,7 +2635,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/bilibili/2026-11-30-evanz86-gpt-astra-threejs-floating-new-york.md"
+    "markdown": "cases/bilibili/2026-11-30-evanz86-gpt-astra-threejs-floating-new-york.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-28-xunuo-gpt-astra-blender-mcp-roblox-murasame-hairpin",
@@ -2240,7 +2660,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/bilibili/2026-11-28-xunuo-gpt-astra-blender-mcp-roblox-murasame-hairpin.md"
+    "markdown": "cases/bilibili/2026-11-28-xunuo-gpt-astra-blender-mcp-roblox-murasame-hairpin.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-23-eddieliugd-gpt-astra-blender-threejs-hogwarts",
@@ -2261,7 +2685,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/bilibili/2026-11-23-eddieliugd-gpt-astra-blender-threejs-hogwarts.md"
+    "markdown": "cases/bilibili/2026-11-23-eddieliugd-gpt-astra-blender-threejs-hogwarts.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-20-bendannrenzhe-gemini-tripo-blender-mcp-character",
@@ -2283,7 +2711,11 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/bilibili/2026-11-20-bendannrenzhe-gemini-tripo-blender-mcp-character.md"
+    "markdown": "cases/bilibili/2026-11-20-bendannrenzhe-gemini-tripo-blender-mcp-character.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   },
   {
     "slug": "2026-11-19-jijikaiwen-forge3d-codex-skill",
@@ -2304,6 +2736,10 @@
     "cover": "",
     "images": [],
     "video": "",
-    "markdown": "cases/bilibili/2026-11-19-jijikaiwen-forge3d-codex-skill.md"
+    "markdown": "cases/bilibili/2026-11-19-jijikaiwen-forge3d-codex-skill.md",
+    "public": false,
+    "has_prompt": true,
+    "has_cover": false,
+    "withheld_reason": "缺效果图"
   }
 ]
