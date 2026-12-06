@@ -1961,6 +1961,25 @@
     "markdown": "cases/xiaohongshu/2026-11-28-qinglong-blender-pentagram.md"
   },
   {
+    "slug": "2026-12-06-eddieliugd-minimax-satellite-ring-prompt",
+    "title": "《星环的诞生》完整提示词：纯代码做卫星解体成环",
+    "group": "bilibili",
+    "author": "eddieliugd",
+    "source_url": "https://www.bilibili.com/video/BV1joCKz6EPo/",
+    "published": "2026-12-06",
+    "collected": "2026-12-06",
+    "summary": "一条完整提示词要求独立完成 45 秒电影感科幻动画《星环的诞生》，交付单文件 Birth-of-a-Ring.html，断网双击能跑。正片是 M4、GPT-6.3 Astra、GPT-6.2 Astra 与 Google Neon 的四分屏对比；试玩地址无。M4 开雷霆大思考跑了三个多小时，另外三个 20～40 分钟。只截最后一帧容易误判，考点是轨道算没算对。",
+    "tags": [
+      "Three.js",
+      "提示词",
+      "程序化"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/bilibili/2026-12-06-eddieliugd-minimax-satellite-ring-prompt.md"
+  },
+  {
     "slug": "2026-12-05-liurongyi-el4cteo-blender-skills-install",
     "title": "Blender Agent Skills：给 Codex / Claude 等装上 28 个建模技能",
     "group": "bilibili",
@@ -1997,6 +2016,26 @@
     "images": [],
     "video": "",
     "markdown": "cases/bilibili/2026-12-05-holoiallo-omni3d-studio-skill.md"
+  },
+  {
+    "slug": "2026-12-05-art-dj-dsh-blender-spacecity",
+    "title": "把开源 DSH 插件甩给大模型，在 Blender 里搭太空城",
+    "group": "bilibili",
+    "author": "Art-DJ",
+    "source_url": "https://www.bilibili.com/video/BV1zyCwzAEPJ/",
+    "published": "2026-12-05",
+    "collected": "2026-12-06",
+    "summary": "作者把流程分成三步：先别自己折腾环境，再当甲方把参考图定死，最后把质感、灯光和重复模块也提给模型，核心主体再进 Blender 手调。安装提示词只保留「帮我装好并直连 Blender」。画面没有给出建造这座太空城的完整详细提示词。",
+    "tags": [
+      "Blender",
+      "提示词",
+      "场景",
+      "工具链"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/bilibili/2026-12-05-art-dj-dsh-blender-spacecity.md"
   },
   {
     "slug": "2026-12-04-felix-forma-headless-3d-engine",

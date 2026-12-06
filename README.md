@@ -26,7 +26,7 @@
   预览阅读页：[`preview/guides/ue5-pbl-workflow/index.html`](preview/guides/ue5-pbl-workflow/index.html)。在线：<https://doctorfei.github.io/ai-modeling-kb/guides/ue5-pbl-workflow/>  
   本指南根据 Arthur Tasquin 的官方 YouTube 两集教程整理，说明什么是 Physically Based Lighting（PBL，基于物理的照明），以及如何在 Unreal Engine 5 里把它落到项目中。
 
-## 目录（首批 109 条）
+## 目录（首批 111 条）
 
 收录日期以 Asia/Shanghai 为准。下面每条都带标题、来源、日期和一句话要点。
 
@@ -313,14 +313,20 @@
 - [Blender第28课｜手把手教你做立体的五角星](cases/xiaohongshu/2026-11-28-qinglong-blender-pentagram.md)  
   来源：青龙 · [小红书笔记](https://www.xiaohongshu.com/explore/6b0ae9a80000000025008198?xsec_token=ABSLBkHshUfu_nfzkOW6HYYKDYx60AZe9Cw_gwUMDKWWM=) · 2026-11-28（Asia/Shanghai）  
   在 Blender 4.5.2 LTS 里用 10 边柱体做立体五角星：线框中选顶点，侧面把 X 和 Y 缩到 0.47，再沿 Z 轴压扁。第 5 步只写了「选中这些顶点」。
-### B站（17）
+### B站（19）
 
+- [《星环的诞生》完整提示词：纯代码做卫星解体成环](cases/bilibili/2026-12-06-eddieliugd-minimax-satellite-ring-prompt.md)  
+  来源：eddieliugd · [B站视频](https://www.bilibili.com/video/BV1joCKz6EPo/) · 2026-12-06（Asia/Shanghai）  
+  一条完整提示词要求独立完成 45 秒电影感科幻动画《星环的诞生》，交付单文件 Birth-of-a-Ring.html，断网双击能跑。正片是 M4、GPT-6.3 Astra、GPT-6.2 Astra 与 Google Neon 的四分屏对比；试玩地址无。M4 开雷霆大思考跑了三个多小时，另外三个 20～40 分钟。只截最后一帧容易误判，考点是轨道算没算对。
 - [Blender Agent Skills：给 Codex / Claude 等装上 28 个建模技能](cases/bilibili/2026-12-05-liurongyi-el4cteo-blender-skills-install.md)  
   来源：刘榕易 · [B站视频](https://www.bilibili.com/video/BV1HWkhzjEY4/) · 2026-12-05（Asia/Shanghai）  
   按 EL4CTEO/blender-skills 官方安装命令，给 Codex 或 Claude Code 装上 28 个 Blender 建模技能，要求 Blender 5.2 LTS 或更新。README 给出三条示例指令。四轮实测的完整任务提示词没有出现，这里不编造。
 - [Omni3D Studio：一个 Skill 接入 18 套三维引擎（开源仓库）](cases/bilibili/2026-12-05-holoiallo-omni3d-studio-skill.md)  
   来源：不吃苹果的赫萝 · [B站视频](https://www.bilibili.com/video/BV1cukezWExU/) · 2026-12-05（Asia/Shanghai）  
   Omni3D Studio 不是视频生成模型，而是用 Skill 驱动真实 3D 管线，接入 Blender、Houdini、UE5、Godot 4、After Effects 等。安装命令按官方 README 抄录，规划任务调用 o3d route 并带 enrich 与 tier。原片那句具体 brief 没有出现，这里不补写。
+- [把开源 DSH 插件甩给大模型，在 Blender 里搭太空城](cases/bilibili/2026-12-05-art-dj-dsh-blender-spacecity.md)  
+  来源：Art-DJ · [B站视频](https://www.bilibili.com/video/BV1zyCwzAEPJ/) · 2026-12-05（Asia/Shanghai）  
+  作者把流程分成三步：先别自己折腾环境，再当甲方把参考图定死，最后把质感、灯光和重复模块也提给模型，核心主体再进 Blender 手调。安装提示词只保留「帮我装好并直连 Blender」。画面没有给出建造这座太空城的完整详细提示词。
 - [Forma：不到 1MB 的无头 3D 建模引擎（开源）](cases/bilibili/2026-12-04-felix-forma-headless-3d-engine.md)  
   来源：AI指挥官Felix · [B站视频](https://www.bilibili.com/video/BV1EekHzmEaT/) · 2026-12-04（Asia/Shanghai）  
   开源无头引擎 forma 用一小段脚本做布尔开孔并导出 glb、png 和 svg。README 给出 npx 与 cargo 两种快速开始，以及 forma MCP 的 JSON 配置。体积以仓库文档为准：约为 1.7–1.8 MB 原生 / 约 0.8 MB WASM。
@@ -414,3 +420,4 @@ ai-modeling-kb/
 - B站视频分析助手「今日 B 站建模流程整理（2026-12-05）」收了 5 条。第 1 条（杰德哥Jed / [BV1UdkWz3EQy](https://www.bilibili.com/video/BV1UdkWz3EQy/)）四句提示词按片中对话框逐字抄录；官方单独发布的 Codex Skill 当时未找到，没有补写安装步骤，用的是 MCP 加载的 Blender 官方自带提示词；画面边角的会员充值提示没有写成付费墙。第 2 条（Happy佬 / [BV1oxk4ztE7g](https://www.bilibili.com/video/BV1oxk4ztE7g/)）未抄到修复后的完整插件源码（代码在手机截图里部分被裁切），只保留能看清的首条提示词和步骤；成品面板多出的滑动折痕和按 X/Y/Z 顶点对齐是模型额外加的，不在首条提示词里；DeepSeek 说明按「原文大意」转述，没有加引号扩写。第 3 条（不吃苹果的赫萝 / [BV1cukezWExU](https://www.bilibili.com/video/BV1cukezWExU/)）安装命令与 SKILL 调用按整理代码块逐字抄录；原片 brief 未出现，没有补写。第 4 条（刘榕易 / [BV1HWkhzjEY4](https://www.bilibili.com/video/BV1HWkhzjEY4/)）未抄到四轮实测完整提示词；仓库是 [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)，不要写成 arjun988；库中已有同仓库的 X 案例（方知微，[配方坑](cases/x/2026-12-04-superfang-el4cteo-blender-skills-recipes.md)），安装命令以本条为准、配方坑以那条为准，没有合并或覆盖。第 5 条（赛博雪豹 / [BV1WskWzYErf](https://www.bilibili.com/video/BV1WskWzYErf/)）是当天整理对昨天漏检的补录，简介原文逐字抄录，没有当成普通文生视频提示词，也没有引入整理未写的生成式工具。
 - X 建模帖助手「今晚的 3D 建模帖整理」2026-12-05 晚间收了第 1、2、3、5、6、7 条。第 4 条（Rayward，[goodspeed2011/step-to-glb](https://github.com/goodspeed2011/step-to-glb)）只有一句 `convert this .stp to glb`、仓库和丢面警告，整理未给出安装或调用命令，没有收录。第 8 条（黑箱之外）明确不是开箱即用管线，只是 13 个开源工具的工序地图，没有收录。备查 Forma 已有 B 站条目，不另开 X 条。m1ksa 的完整 CLAUDE.md 模板在长文配图里，没有补写。Alex 的完整 `render_8dir.py`、`pixelize.py` 和给 Tripo / 改脚本用的提示词在长文配图里，没有补写。Vidar 的 three.js 移植未给出仓库或着色器源码，没有补写。Lummox 没有完整 Fable 提示词，只保留分镜要点，没有编造完整 PROMPT。
 - 知乎助手 2026-12-06 的每日整理标明 12 月 1 日以来没有同时写清流程和可抄提示词的新帖，补收了 3 篇此前未推过的 9 月免费全文。诺鸭船长那篇的餐厅参考图原始建模提示词文中没有完整给出，没有补写；官方 MCP 插件的完整安装包步骤若整理未逐步写出，也没有补写。Justin 那篇整理未给出 AI Art Engine 的完整安装命令，只保留已抄步骤和仓库指针，以 README 为准。比尔获客日记只收第五节音箱规格；前四节尚未实测的出图指令、以及改路径/按报错修脚本/改 Base Color 三条未逐字抄出的提示词，没有补写；文中没有直接贴出 `build_speaker.py`，也没有编造源码。
+- B站视频分析助手「今日 B 站建模流程整理（2026-12-06，北京时间）」收了 2 条。Art-DJ 那条画面没有给出建造这座太空城的完整详细提示词，没有补写；简介提到的开源插件和 JSplacement 工具包在评论区核验时未见置顶或附件，没有编造链接。eddieliugd 那条正片和简介都没有附上提示词全文，完整提示词按整理从 UP 注明的 X 原帖长文抄录，没有另开 X 条。
