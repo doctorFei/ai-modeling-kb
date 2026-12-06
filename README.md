@@ -26,7 +26,7 @@
   预览阅读页：[`preview/guides/ue5-pbl-workflow/index.html`](preview/guides/ue5-pbl-workflow/index.html)。在线：<https://doctorfei.github.io/ai-modeling-kb/guides/ue5-pbl-workflow/>  
   本指南根据 Arthur Tasquin 的官方 YouTube 两集教程整理，说明什么是 Physically Based Lighting（PBL，基于物理的照明），以及如何在 Unreal Engine 5 里把它落到项目中。
 
-## 目录（首批 106 条）
+## 目录（首批 109 条）
 
 收录日期以 Asia/Shanghai 为准。下面每条都带标题、来源、日期和一句话要点。
 
@@ -243,7 +243,7 @@
 - [Claude + Blender MCP 做深夜洗衣店：作者原串步骤](cases/x/2026-10-10-hayashimon-late-night-laundry.md)  
   来源：ハヤシモン｜AI × 個人開発（@hayashimon1） · [原帖](https://x.com/hayashimon1/status/2108913484805406859) · 2026-10-10（Asia/Shanghai）  
   不手操 Blender，用 Claude Opus 5.5 + Blender MCP 做雨夜洗衣店短片：先出完成图再排空间，按空间→模型→质感升级，污渍做成共用节点组。
-### 知乎（9）
+### 知乎（12）
 
 - [用 Claude Code 和 Blender MCP 做低模女性法师](cases/zhihu/2026-11-29-lingyi-houzi-claude-blender-lowpoly-mage.md)  
   来源：零一猴子 · [知乎回答](https://www.zhihu.com/question/2061446997496935208/answer/2110361123396515269) · 2026-11-29（Asia/Shanghai）  
@@ -266,6 +266,15 @@
 - [用小米 MiMo 2.6 和社区版 Blender MCP 复原一小片苏州园林](cases/zhihu/2026-11-29-jackcui-mimo-blender-suzhou-garden.md)  
   来源：Jack-Cui · [知乎专栏原文](https://zhuanlan.zhihu.com/p/2086500380385473722) · 2026-09-24（Asia/Shanghai）  
   把小米 MiMo 2.6 API 接到 Codex 和社区版 Blender MCP，从宣传视频抽出多角度参考图，拆成白底组件后再按 dream-loop 的缺口清单分轮补到写实。
+- [用 Codex 和官方 Blender MCP 改当前工程，并做出网页小游戏与追逐预演](cases/zhihu/2026-09-18-nuoyachuanzhang-codex-blender-official-mcp.md)  
+  来源：诺鸭船长 · [知乎专栏原文](https://zhuanlan.zhihu.com/p/2084209805825258212) · 2026-09-18（Asia/Shanghai）  
+  Codex + GPT-6 Astra 用官方 MCP 插件 1.0.3 连上本机 Blender 5.2.1 LTS，在脚本直跑、看屏幕点界面和 MCP 接当前工程里选通路，再按整理已写清的请求做测试场景、GLB 网页小游戏和 15 秒追逐预演。
+- [用 AI Art Engine 复现 GPT Astra 的「看屏幕 + 操作 Blender」效果](cases/zhihu/2026-09-16-justin-ai-art-engine-blender-walk-cycle.md)  
+  来源：Justin · [知乎专栏原文](https://zhuanlan.zhihu.com/p/2083641474235815227) · 2026-09-16（Asia/Shanghai）  
+  开源桌面应用 AI Art Engine（Justin-sky/ai-art-engine，6.3.0+）接 Blender，从文生 3D 和三视图走到 humanoid 骨骼，再把走路循环调成接触帧与过渡帧，并渲染 GIF 和 MP4。
+- [用 bpy 脚本按规格建立演示用桌面音箱](cases/zhihu/2026-09-14-bierhuoke-blender-speaker-bpy-spec.md)  
+  来源：比尔获客日记 · [知乎专栏原文](https://zhuanlan.zhihu.com/p/2082635881568063991) · 2026-09-14（Asia/Shanghai）  
+  第五节用 Blender 4.5.3 LTS，按一份桌面音箱规格让 AI 写 bpy 脚本；脚本只在新建空白场景中运行，会清场，并导出 blend 与 GLB。
 - [Reasonix CLI + DeepSeek V4.1 flash 接入官方 Blender MCP 做低多边形地下城](cases/zhihu/2026-11-29-dongshu-reasonix-deepseek-blender-mcp.md)  
   来源：东术西算沙里万 · [知乎专栏原文](https://zhuanlan.zhihu.com/p/2081727125493760218) · 2026-09-11（Asia/Shanghai）  
   用 Blender 5.1 及以上的官方 MCP 和官方桥做三层体检，确认能读到对象后，再按一条低多边形地下城提示词分步建龙和黄金。
@@ -404,3 +413,4 @@ ai-modeling-kb/
 - X 建模帖助手「今晚的 3D 建模帖整理（2026-12-04）」十条全部收录（第 6 条蛋糕扫描版与动画对照版两帖合并为一条）。整理未给出确切发布日，文件名与 YAML published/collected 一律用收录日 2026-12-04。第 1 条（AdiiX）只抄安装命令和「提示词原文要点」，没有补写完整 PROMPT；其中 blender-skills 是 [arjun988/blender-skills](https://github.com/arjun988/blender-skills)，不要和第 2 条的 EL4CTEO/blender-skills 搞混。第 2 条（方知微）仓库是 [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)，整理未给出安装或调用命令，没有补写；长文只作相关链接。第 3 条（ileri）六步与已写出的数值按整理抄录，没有编造规则文件正文或未给出的脚本。第 4 条（Weytant）着色器 4.2 及以上，可商用，不要再分发着色器本身；没有编造下载链接或未写出的节点参数。第 5 条（ナギ｜海外AIウォッチ）工序写成了带编号的 Python 脚本，但脚本正文未抄出，没有补写；代码 MIT，模型和贴图 CC BY-NC 4.0。第 6 条（Semichenko）蛋糕 7 步按流程原文抄录，动画对照版只有流程概述，没有补写全文 PROMPT。第 7 条（ReignSwords 整理 FiniYang）图标图集提示词与 `depthNorm = clamp(1.0 - exp(-vDepth * 2.55), 0.0, 1.0)` 按整理逐字抄录，没有编造其余 7 行着色器代码；FiniYang 原帖不另建条。第 8 条（WY）没有编造未写出的提示词。第 9 条（老金）提示词代码块按整理逐字抄录，回复只作相关链接；整理指出「镜像湖面」被前山挡住，只露出一角。第 10 条（Trent Log）只抄「提示词原文要点」，没有补写完整 PROMPT。
 - B站视频分析助手「今日 B 站建模流程整理（2026-12-05）」收了 5 条。第 1 条（杰德哥Jed / [BV1UdkWz3EQy](https://www.bilibili.com/video/BV1UdkWz3EQy/)）四句提示词按片中对话框逐字抄录；官方单独发布的 Codex Skill 当时未找到，没有补写安装步骤，用的是 MCP 加载的 Blender 官方自带提示词；画面边角的会员充值提示没有写成付费墙。第 2 条（Happy佬 / [BV1oxk4ztE7g](https://www.bilibili.com/video/BV1oxk4ztE7g/)）未抄到修复后的完整插件源码（代码在手机截图里部分被裁切），只保留能看清的首条提示词和步骤；成品面板多出的滑动折痕和按 X/Y/Z 顶点对齐是模型额外加的，不在首条提示词里；DeepSeek 说明按「原文大意」转述，没有加引号扩写。第 3 条（不吃苹果的赫萝 / [BV1cukezWExU](https://www.bilibili.com/video/BV1cukezWExU/)）安装命令与 SKILL 调用按整理代码块逐字抄录；原片 brief 未出现，没有补写。第 4 条（刘榕易 / [BV1HWkhzjEY4](https://www.bilibili.com/video/BV1HWkhzjEY4/)）未抄到四轮实测完整提示词；仓库是 [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)，不要写成 arjun988；库中已有同仓库的 X 案例（方知微，[配方坑](cases/x/2026-12-04-superfang-el4cteo-blender-skills-recipes.md)），安装命令以本条为准、配方坑以那条为准，没有合并或覆盖。第 5 条（赛博雪豹 / [BV1WskWzYErf](https://www.bilibili.com/video/BV1WskWzYErf/)）是当天整理对昨天漏检的补录，简介原文逐字抄录，没有当成普通文生视频提示词，也没有引入整理未写的生成式工具。
 - X 建模帖助手「今晚的 3D 建模帖整理」2026-12-05 晚间收了第 1、2、3、5、6、7 条。第 4 条（Rayward，[goodspeed2011/step-to-glb](https://github.com/goodspeed2011/step-to-glb)）只有一句 `convert this .stp to glb`、仓库和丢面警告，整理未给出安装或调用命令，没有收录。第 8 条（黑箱之外）明确不是开箱即用管线，只是 13 个开源工具的工序地图，没有收录。备查 Forma 已有 B 站条目，不另开 X 条。m1ksa 的完整 CLAUDE.md 模板在长文配图里，没有补写。Alex 的完整 `render_8dir.py`、`pixelize.py` 和给 Tripo / 改脚本用的提示词在长文配图里，没有补写。Vidar 的 three.js 移植未给出仓库或着色器源码，没有补写。Lummox 没有完整 Fable 提示词，只保留分镜要点，没有编造完整 PROMPT。
+- 知乎助手 2026-12-06 的每日整理标明 12 月 1 日以来没有同时写清流程和可抄提示词的新帖，补收了 3 篇此前未推过的 9 月免费全文。诺鸭船长那篇的餐厅参考图原始建模提示词文中没有完整给出，没有补写；官方 MCP 插件的完整安装包步骤若整理未逐步写出，也没有补写。Justin 那篇整理未给出 AI Art Engine 的完整安装命令，只保留已抄步骤和仓库指针，以 README 为准。比尔获客日记只收第五节音箱规格；前四节尚未实测的出图指令、以及改路径/按报错修脚本/改 Base Color 三条未逐字抄出的提示词，没有补写；文中没有直接贴出 `build_speaker.py`，也没有编造源码。

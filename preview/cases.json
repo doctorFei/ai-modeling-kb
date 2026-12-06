@@ -1656,6 +1656,68 @@
     "markdown": "cases/zhihu/2026-11-29-jackcui-mimo-blender-suzhou-garden.md"
   },
   {
+    "slug": "2026-09-18-nuoyachuanzhang-codex-blender-official-mcp",
+    "title": "用 Codex 和官方 Blender MCP 改当前工程，并做出网页小游戏与追逐预演",
+    "group": "zhihu",
+    "author": "诺鸭船长",
+    "source_url": "https://zhuanlan.zhihu.com/p/2084209805825258212",
+    "published": "2026-09-18",
+    "collected": "2026-12-06",
+    "summary": "Codex + GPT-6 Astra 用官方 MCP 插件 1.0.3 连上本机 Blender 5.2.1 LTS，在脚本直跑、看屏幕点界面和 MCP 接当前工程里选通路，再按整理已写清的请求做测试场景、GLB 网页小游戏和 15 秒追逐预演。",
+    "tags": [
+      "Blender",
+      "Blender MCP",
+      "Codex",
+      "GPT-6 Astra",
+      "提示词"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/zhihu/2026-09-18-nuoyachuanzhang-codex-blender-official-mcp.md"
+  },
+  {
+    "slug": "2026-09-16-justin-ai-art-engine-blender-walk-cycle",
+    "title": "用 AI Art Engine 复现 GPT Astra 的「看屏幕 + 操作 Blender」效果",
+    "group": "zhihu",
+    "author": "Justin",
+    "source_url": "https://zhuanlan.zhihu.com/p/2083641474235815227",
+    "published": "2026-09-16",
+    "collected": "2026-12-06",
+    "summary": "开源桌面应用 AI Art Engine（Justin-sky/ai-art-engine，6.3.0+）接 Blender，从文生 3D 和三视图走到 humanoid 骨骼，再把走路循环调成接触帧与过渡帧，并渲染 GIF 和 MP4。",
+    "tags": [
+      "Blender",
+      "Blender MCP",
+      "角色",
+      "提示词",
+      "工作流"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/zhihu/2026-09-16-justin-ai-art-engine-blender-walk-cycle.md"
+  },
+  {
+    "slug": "2026-09-14-bierhuoke-blender-speaker-bpy-spec",
+    "title": "用 bpy 脚本按规格建立演示用桌面音箱",
+    "group": "zhihu",
+    "author": "比尔获客日记",
+    "source_url": "https://zhuanlan.zhihu.com/p/2082635881568063991",
+    "published": "2026-09-14",
+    "collected": "2026-12-06",
+    "summary": "第五节用 Blender 4.5.3 LTS，按一份桌面音箱规格让 AI 写 bpy 脚本；脚本只在新建空白场景中运行，会清场，并导出 blend 与 GLB。",
+    "tags": [
+      "Blender",
+      "bpy",
+      "提示词",
+      "工作流"
+    ],
+    "cover": "",
+    "images": [],
+    "video": "",
+    "markdown": "cases/zhihu/2026-09-14-bierhuoke-blender-speaker-bpy-spec.md"
+  },
+  {
     "slug": "2026-11-29-dongshu-reasonix-deepseek-blender-mcp",
     "title": "Reasonix CLI + DeepSeek V4.1 flash 接入官方 Blender MCP 做低多边形地下城",
     "group": "zhihu",

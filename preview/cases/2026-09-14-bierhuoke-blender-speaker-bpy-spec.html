@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>用 bpy 脚本按规格建立演示用桌面音箱 · AI 建模案例库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner wrap">
+      <a class="logo" href="../index.html">AI 建模案例库</a>
+      <nav class="nav">
+        <a href="../index.html#guides">指南</a>
+        <a href="../index.html#how">怎么用</a>
+        <a href="../index.html#catalog">浏览案例</a>
+      </nav>
+    </div>
+  </header>
+  
+  <main class="case-page">
+    <div class="reading">
+      <nav class="crumb">
+        <a href="../index.html">案例库</a>
+        <span>/</span>
+        <a href="../index.html#catalog">知乎</a>
+        <span>/</span>
+        <span>用 bpy 脚本按规格建立演示用桌面音箱</span>
+      </nav>
+      <p class="eyebrow">知乎 · 2026-09-14 发布</p>
+      <h1>用 bpy 脚本按规格建立演示用桌面音箱</h1>
+      <p class="result-missing">这条原帖没有可放入页面的结果图。请<a href="https://zhuanlan.zhihu.com/p/2082635881568063991">打开原文</a>查看作者发布的内容。</p>
+      <p class="summary">第五节用 Blender 4.5.3 LTS，按一份桌面音箱规格让 AI 写 bpy 脚本；脚本只在新建空白场景中运行，会清场，并导出 blend 与 GLB。</p>
+      <div class="case-actions"><a class="btn btn-primary" href="https://zhuanlan.zhihu.com/p/2082635881568063991" target="_blank" rel="noopener">打开原文</a><a class="btn" href="../index.html#catalog">返回目录</a></div>
+      <div class="prose">
+        <h2>来源信息</h2>
+<ul>
+<li><strong>来源链接：</strong> <a href="https://zhuanlan.zhihu.com/p/2082635881568063991">知乎专栏原文</a></li>
+<li><strong>作者：</strong> 比尔获客日记</li>
+<li><strong>发布日期：</strong> 2026-09-14（Asia/Shanghai）</li>
+<li><strong>收录日期：</strong> 2026-12-06（Asia/Shanghai）</li>
+<li><strong>收录来自：</strong> 知乎助手「2026-12-06 每日整理」第 3 条</li>
+<li><strong>适用场景：</strong> 在新建空白场景里按写明的机身尺寸、圆角、单元和按钮位置生成可编辑的桌面音箱外观，再导出 blend 与 GLB。不要把脚本丢进正在做的工程。</li>
+<li><strong>标签：</strong> <code>Blender</code> · <code>bpy</code> · <code>提示词</code> · <code>工作流</code></li>
+</ul>
+<h2>版权与出处</h2>
+<p>本文整理自作者的公开内容，仅供学习与参考，<strong>不是本仓库作者的原创作品</strong>。转载、改编或商用请遵守原作者和平台的许可；完整原文以源链接为准。</p>
+<h2>可复制的提示词或关键步骤</h2>
+<p>知乎助手 2026-12-06 的每日整理请直接看第五节。作者写明「AI 写脚本、Blender 建模，不是 Images 2.5 原生建模」。前四节出图指令标明尚未实测，整理未抄全文，下面不补写。用的是 Blender 4.5.3 LTS。下面这条需求模板按整理逐字抄出。</p>
+<pre><code class="language-text">请为 Blender 4.5 编写 Python bpy 脚本，建立演示用桌面音箱。使用 Blender 单位，机身宽 2.5、深 1.55、高 2.7，圆角宽度 0.22。正面包含独立面板、低音单元与高音单元，顶部放三个独立按钮，横向坐标为 -0.46、0、0.46，底部两个脚垫。背面提供接口和通风条的外观示意，不宣称有真实开孔。物体分别命名，添加材质、相机和灯光。脚本只在新建空白场景中运行，明确说明是否会清场。保留可编辑部件，并导出 blend 与 GLB。
+</code></pre>
+<p>后台跑 <code>Blender -b --python build_speaker.py</code>，或先新建空白文件再在界面里跑——脚本会清场，不要丢进正在做的工程。</p>
+<p>整理还写到文中有三条提示词：改成文本编辑器绝对路径、按完整报错修脚本、只改外壳 Base Color 并另存对照图。这三条没有逐字抄出全文，下面不补写。文中没有直接贴出 <code>build_speaker.py</code>，这里不编造源码。</p>
+<h2>备注</h2>
+<ul>
+<li>原文标题是「ChatGPT Images 2.5 更新了，这波又冲击了哪些行业？」。正文前半是行业观察。本篇只收第五节音箱建模，不把全文写成 Images 2.5 生图教程。前四节出图指令标明尚未实测，整理未抄全文，没有补写。</li>
+<li>改成文本编辑器绝对路径、按完整报错修脚本、只改外壳 Base Color 并另存对照图：整理只写明有这三条，没有逐字抄出全文，没有补写。</li>
+<li>文中没有直接贴出 <code>build_speaker.py</code>，没有编造源码。需要按这份规格让 AI 生成后再自己运行检查。</li>
+<li>边界：这是外观概念模型，单位不是毫米工程规格；背面接口只是示意，没有真实开孔。</li>
+</ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>案例均整理自原作者的公开内容，供学习参考，不是本库作者的作品。转载或商用请遵守原作者和平台许可。</p>
+      <p>预览页生成于 2026-12-06（Asia/Shanghai）。打开本文件夹中的 index.html 即可浏览，无需启动服务器。</p>
+    </div>
+  </footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
